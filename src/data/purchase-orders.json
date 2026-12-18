@@ -1,0 +1,1177 @@
+[
+  {
+    "id": "PO-1021",
+    "vendorId": "v-harbor",
+    "issuedOn": "2025-12-03",
+    "status": "closed",
+    "lines": [
+      {
+        "sku": "HM-FUR80",
+        "description": "Gas furnace, 80k BTU, 96% AFUE",
+        "unit": "ea",
+        "qty": 3,
+        "unitPriceCents": 158000
+      },
+      {
+        "sku": "HM-COIL36",
+        "description": "Evaporator coil, 3 ton, cased",
+        "unit": "ea",
+        "qty": 3,
+        "unitPriceCents": 61200
+      },
+      {
+        "sku": "HM-CPUMP",
+        "description": "Condensate pump, 1/30 HP",
+        "unit": "ea",
+        "qty": 2,
+        "unitPriceCents": 9000
+      }
+    ],
+    "totalCents": 675600
+  },
+  {
+    "id": "PO-1022",
+    "vendorId": "v-allied",
+    "issuedOn": "2026-01-14",
+    "status": "closed",
+    "lines": [
+      {
+        "sku": "AS-HP48",
+        "description": "Heat pump condenser, 4 ton, 16 SEER2",
+        "unit": "ea",
+        "qty": 1,
+        "unitPriceCents": 438500
+      },
+      {
+        "sku": "AS-AH48",
+        "description": "Air handler, 4 ton, variable speed",
+        "unit": "ea",
+        "qty": 1,
+        "unitPriceCents": 261500
+      },
+      {
+        "sku": "AS-HKT10",
+        "description": "Heat kit, 10 kW",
+        "unit": "ea",
+        "qty": 1,
+        "unitPriceCents": 40000
+      },
+      {
+        "sku": "AS-LS50",
+        "description": "Line set 3/8 x 3/4, 50 ft",
+        "unit": "ea",
+        "qty": 1,
+        "unitPriceCents": 18750
+      },
+      {
+        "sku": "AS-PAD36",
+        "description": "Condenser pad 36 x 36",
+        "unit": "ea",
+        "qty": 1,
+        "unitPriceCents": 9600
+      },
+      {
+        "sku": "AS-DSC60",
+        "description": "Disconnect, 60A non-fused",
+        "unit": "ea",
+        "qty": 1,
+        "unitPriceCents": 3950
+      }
+    ],
+    "totalCents": 772300
+  },
+  {
+    "id": "PO-1023",
+    "vendorId": "v-pioneer",
+    "issuedOn": "2026-02-11",
+    "status": "closed",
+    "lines": [
+      {
+        "sku": "PRS-410A-25",
+        "description": "R-410A refrigerant, 25 lb cylinder",
+        "unit": "ea",
+        "qty": 6,
+        "unitPriceCents": 31200
+      },
+      {
+        "sku": "PRS-454B-25",
+        "description": "R-454B refrigerant, 25 lb cylinder",
+        "unit": "ea",
+        "qty": 4,
+        "unitPriceCents": 46800
+      },
+      {
+        "sku": "PRS-RCV50",
+        "description": "Recovery cylinder, 50 lb",
+        "unit": "ea",
+        "qty": 2,
+        "unitPriceCents": 13900
+      },
+      {
+        "sku": "PRS-N2-80",
+        "description": "Dry nitrogen, 80 cu ft cylinder exchange",
+        "unit": "ea",
+        "qty": 2,
+        "unitPriceCents": 4100
+      }
+    ],
+    "totalCents": 410400
+  },
+  {
+    "id": "PO-1024",
+    "vendorId": "v-metro",
+    "issuedOn": "2026-03-16",
+    "status": "closed",
+    "lines": [
+      {
+        "sku": "MSM-TRUNK8",
+        "description": "Trunk duct 8 x 16 x 5ft",
+        "unit": "ea",
+        "qty": 24,
+        "unitPriceCents": 3880
+      },
+      {
+        "sku": "MSM-TO8",
+        "description": "8in round takeoff with damper",
+        "unit": "ea",
+        "qty": 30,
+        "unitPriceCents": 1475
+      },
+      {
+        "sku": "MSM-BOOT-C10",
+        "description": "Register boot 4 x 10 x 6, case of 10",
+        "unit": "case",
+        "qty": 4,
+        "unitPriceCents": 9850,
+        "packSize": 10
+      },
+      {
+        "sku": "MSM-PLN20",
+        "description": "Supply plenum 20 x 20 x 36",
+        "unit": "ea",
+        "qty": 3,
+        "unitPriceCents": 8600
+      },
+      {
+        "sku": "MSM-TAPE-C24",
+        "description": "Foil tape 2.5in x 60yd, case of 24",
+        "unit": "case",
+        "qty": 1,
+        "unitPriceCents": 21000,
+        "packSize": 24
+      },
+      {
+        "sku": "MSM-EL6-C12",
+        "description": "6in galvanized elbow, case of 12",
+        "unit": "case",
+        "qty": 2,
+        "unitPriceCents": 20400,
+        "packSize": 12
+      }
+    ],
+    "totalCents": 264370
+  },
+  {
+    "id": "PO-1025",
+    "vendorId": "v-harbor",
+    "issuedOn": "2026-04-13",
+    "status": "closed",
+    "lines": [
+      {
+        "sku": "HM-AC24",
+        "description": "AC condensing unit, 2 ton, 15.2 SEER2",
+        "unit": "ea",
+        "qty": 2,
+        "unitPriceCents": 198500
+      },
+      {
+        "sku": "HM-AC36",
+        "description": "AC condensing unit, 3 ton, 15.2 SEER2",
+        "unit": "ea",
+        "qty": 2,
+        "unitPriceCents": 237500
+      },
+      {
+        "sku": "HM-HP36",
+        "description": "Heat pump, 3 ton, 16 SEER2",
+        "unit": "ea",
+        "qty": 1,
+        "unitPriceCents": 289000
+      },
+      {
+        "sku": "HM-LS35",
+        "description": "Line set 3/8 x 3/4, 35 ft",
+        "unit": "ea",
+        "qty": 5,
+        "unitPriceCents": 14200
+      },
+      {
+        "sku": "HM-PAD32",
+        "description": "Equipment pad 32 x 32",
+        "unit": "ea",
+        "qty": 5,
+        "unitPriceCents": 6400
+      }
+    ],
+    "totalCents": 1264000
+  },
+  {
+    "id": "PO-1026",
+    "vendorId": "v-windlass",
+    "issuedOn": "2026-05-11",
+    "status": "closed",
+    "lines": [
+      {
+        "sku": "WCR-CRANE35",
+        "description": "35-ton crane with operator",
+        "unit": "hr",
+        "qty": 5,
+        "unitPriceCents": 24500
+      },
+      {
+        "sku": "WCR-RIGGER",
+        "description": "Rigger",
+        "unit": "hr",
+        "qty": 8,
+        "unitPriceCents": 9500
+      },
+      {
+        "sku": "WCR-MOB",
+        "description": "Mobilization and travel",
+        "unit": "ea",
+        "qty": 1,
+        "unitPriceCents": 35000
+      }
+    ],
+    "totalCents": 233500
+  },
+  {
+    "id": "PO-1027",
+    "vendorId": "v-copperwick",
+    "issuedOn": "2026-06-15",
+    "status": "closed",
+    "lines": [
+      {
+        "sku": "CWC-ZP3",
+        "description": "Zone panel, 3 zone",
+        "unit": "ea",
+        "qty": 2,
+        "unitPriceCents": 41200
+      },
+      {
+        "sku": "CWC-ZD8",
+        "description": "Zone damper, 8in round",
+        "unit": "ea",
+        "qty": 6,
+        "unitPriceCents": 11800
+      },
+      {
+        "sku": "CWC-T900W",
+        "description": "Wi-Fi thermostat, model T900W",
+        "unit": "ea",
+        "qty": 4,
+        "unitPriceCents": 16800
+      },
+      {
+        "sku": "CWC-RS",
+        "description": "Remote temperature sensor",
+        "unit": "ea",
+        "qty": 4,
+        "unitPriceCents": 3850
+      }
+    ],
+    "totalCents": 235800
+  },
+  {
+    "id": "PO-1028",
+    "vendorId": "v-tallgrass",
+    "issuedOn": "2026-07-20",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "description": "Pleated filter 16x25x1 MERV 8, case of 12",
+        "unit": "case",
+        "qty": 125,
+        "unitPriceCents": 5400,
+        "packSize": 12
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "description": "Pleated filter 20x25x1 MERV 8, case of 12",
+        "unit": "case",
+        "qty": 100,
+        "unitPriceCents": 6000,
+        "packSize": 12
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "description": "Pleated filter 14x20x1 MERV 8, case of 12",
+        "unit": "case",
+        "qty": 30,
+        "unitPriceCents": 4920,
+        "packSize": 12
+      },
+      {
+        "sku": "TFS-16254",
+        "description": "Media filter 16x25x4 MERV 11",
+        "unit": "ea",
+        "qty": 20,
+        "unitPriceCents": 2850
+      },
+      {
+        "sku": "TFS-20255",
+        "description": "Media filter 20x25x5 MERV 13",
+        "unit": "ea",
+        "qty": 25,
+        "unitPriceCents": 3600
+      }
+    ],
+    "totalCents": 1569600
+  },
+  {
+    "id": "PO-1029",
+    "vendorId": "v-bramblecrest",
+    "issuedOn": "2026-08-17",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "BES-NM122",
+        "description": "12/2 NM-B wire, 250 ft roll",
+        "unit": "roll",
+        "qty": 55,
+        "unitPriceCents": 11800
+      },
+      {
+        "sku": "BES-DSC30F",
+        "description": "Fused disconnect, 30A",
+        "unit": "ea",
+        "qty": 45,
+        "unitPriceCents": 4600
+      },
+      {
+        "sku": "BES-WHIP34",
+        "description": "Whip 3/4in x 6ft",
+        "unit": "ea",
+        "qty": 60,
+        "unitPriceCents": 1680
+      },
+      {
+        "sku": "BES-BRK30",
+        "description": "30A double-pole breaker",
+        "unit": "ea",
+        "qty": 45,
+        "unitPriceCents": 2150
+      },
+      {
+        "sku": "BES-CONT30",
+        "description": "Contactor, 30A 2-pole",
+        "unit": "ea",
+        "qty": 50,
+        "unitPriceCents": 1825
+      },
+      {
+        "sku": "BES-CAP455",
+        "description": "Run capacitor 45/5 MFD",
+        "unit": "ea",
+        "qty": 85,
+        "unitPriceCents": 1290
+      }
+    ],
+    "totalCents": 1254450
+  },
+  {
+    "id": "PO-1030",
+    "vendorId": "v-lakemont",
+    "issuedOn": "2026-09-08",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "LMB-ECM12",
+        "description": "ECM blower motor, 1/2 HP",
+        "unit": "ea",
+        "qty": 30,
+        "unitPriceCents": 28600
+      },
+      {
+        "sku": "LMB-IND",
+        "description": "Inducer motor assembly",
+        "unit": "ea",
+        "qty": 10,
+        "unitPriceCents": 21400
+      },
+      {
+        "sku": "LMB-CFM14",
+        "description": "Condenser fan motor, 1/4 HP",
+        "unit": "ea",
+        "qty": 20,
+        "unitPriceCents": 11850
+      },
+      {
+        "sku": "LMB-BW108",
+        "description": "Blower wheel 10 x 8",
+        "unit": "ea",
+        "qty": 15,
+        "unitPriceCents": 7400
+      },
+      {
+        "sku": "LMB-CAP10-B10",
+        "description": "Motor run capacitor 10 MFD, box of 10",
+        "unit": "box",
+        "qty": 20,
+        "unitPriceCents": 6400,
+        "packSize": 10
+      }
+    ],
+    "totalCents": 1548000
+  },
+  {
+    "id": "PO-1031",
+    "vendorId": "v-metro",
+    "issuedOn": "2026-10-05",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "MSM-EL6-C12",
+        "description": "6in galvanized elbow, case of 12",
+        "unit": "case",
+        "qty": 10,
+        "unitPriceCents": 20400,
+        "packSize": 12
+      },
+      {
+        "sku": "MSM-PIPE6",
+        "description": "6in x 5ft galvanized pipe",
+        "unit": "ea",
+        "qty": 40,
+        "unitPriceCents": 1150
+      }
+    ],
+    "totalCents": 250000
+  },
+  {
+    "id": "PO-1032",
+    "vendorId": "v-quarrylane",
+    "issuedOn": "2026-10-07",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "QLP-BLK34",
+        "description": "3/4in black iron pipe, 21 ft",
+        "unit": "ea",
+        "qty": 40,
+        "unitPriceCents": 3840
+      },
+      {
+        "sku": "QLP-CSST34",
+        "description": "3/4in CSST gas line, 50 ft",
+        "unit": "ea",
+        "qty": 15,
+        "unitPriceCents": 21200
+      },
+      {
+        "sku": "QLP-BV34",
+        "description": "3/4in gas ball valve",
+        "unit": "ea",
+        "qty": 25,
+        "unitPriceCents": 1460
+      },
+      {
+        "sku": "QLP-FLEX48",
+        "description": "Appliance gas connector, 48in",
+        "unit": "ea",
+        "qty": 25,
+        "unitPriceCents": 2280
+      },
+      {
+        "sku": "QLP-SDT34",
+        "description": "Sediment trap kit, 3/4in",
+        "unit": "ea",
+        "qty": 20,
+        "unitPriceCents": 1120
+      },
+      {
+        "sku": "QLP-FIT-B25",
+        "description": "3/4in black iron fittings, box of 25",
+        "unit": "box",
+        "qty": 15,
+        "unitPriceCents": 4750,
+        "packSize": 25
+      }
+    ],
+    "totalCents": 658750
+  },
+  {
+    "id": "PO-1033",
+    "vendorId": "v-allied",
+    "issuedOn": "2026-10-12",
+    "status": "closed",
+    "lines": [
+      {
+        "sku": "AS-MS12",
+        "description": "Ductless mini-split, 12k BTU, single zone",
+        "unit": "ea",
+        "qty": 3,
+        "unitPriceCents": 136500
+      },
+      {
+        "sku": "AS-MSLS",
+        "description": "Mini-split line set kit, 25 ft",
+        "unit": "ea",
+        "qty": 3,
+        "unitPriceCents": 11800
+      },
+      {
+        "sku": "AS-WALL",
+        "description": "Wall bracket for mini-split condenser",
+        "unit": "ea",
+        "qty": 3,
+        "unitPriceCents": 6200
+      }
+    ],
+    "totalCents": 463500
+  },
+  {
+    "id": "PO-1034",
+    "vendorId": "v-sablecrest",
+    "issuedOn": "2026-10-19",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "SIS-FD8",
+        "description": "Insulated flex duct 8in x 25ft, R8",
+        "unit": "ea",
+        "qty": 50,
+        "unitPriceCents": 6450
+      },
+      {
+        "sku": "SIS-FD6",
+        "description": "Insulated flex duct 6in x 25ft, R8",
+        "unit": "ea",
+        "qty": 50,
+        "unitPriceCents": 5200
+      },
+      {
+        "sku": "SIS-WRAP6",
+        "description": "Duct wrap R6, 75 sq ft roll",
+        "unit": "roll",
+        "qty": 30,
+        "unitPriceCents": 4100
+      },
+      {
+        "sku": "SIS-PI78-B30",
+        "description": "Pipe insulation 7/8in x 6ft, box of 30",
+        "unit": "box",
+        "qty": 10,
+        "unitPriceCents": 9600,
+        "packSize": 30
+      }
+    ],
+    "totalCents": 801500
+  },
+  {
+    "id": "PO-1035",
+    "vendorId": "v-harbor",
+    "issuedOn": "2026-10-21",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "HM-FUR60",
+        "description": "Gas furnace, 60k BTU, 96% AFUE",
+        "unit": "ea",
+        "qty": 4,
+        "unitPriceCents": 142000
+      },
+      {
+        "sku": "HM-COIL36",
+        "description": "Evaporator coil, 3 ton, cased",
+        "unit": "ea",
+        "qty": 4,
+        "unitPriceCents": 61200
+      },
+      {
+        "sku": "HM-CPUMP",
+        "description": "Condensate pump, 1/30 HP",
+        "unit": "ea",
+        "qty": 4,
+        "unitPriceCents": 9000
+      }
+    ],
+    "totalCents": 848800
+  },
+  {
+    "id": "PO-1036",
+    "vendorId": "v-copperwick",
+    "issuedOn": "2026-10-26",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "CWC-T400",
+        "description": "Programmable thermostat, 7-day",
+        "unit": "ea",
+        "qty": 20,
+        "unitPriceCents": 9600
+      },
+      {
+        "sku": "CWC-T900W",
+        "description": "Wi-Fi thermostat, model T900W",
+        "unit": "ea",
+        "qty": 20,
+        "unitPriceCents": 16800
+      },
+      {
+        "sku": "CWC-RS",
+        "description": "Remote temperature sensor",
+        "unit": "ea",
+        "qty": 15,
+        "unitPriceCents": 3850
+      },
+      {
+        "sku": "CWC-ZD8",
+        "description": "Zone damper, 8in round",
+        "unit": "ea",
+        "qty": 15,
+        "unitPriceCents": 11800
+      }
+    ],
+    "totalCents": 762750
+  },
+  {
+    "id": "PO-1037",
+    "vendorId": "v-pioneer",
+    "issuedOn": "2026-10-28",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "PRS-454B-25",
+        "description": "R-454B refrigerant, 25 lb cylinder",
+        "unit": "ea",
+        "qty": 20,
+        "unitPriceCents": 46800
+      },
+      {
+        "sku": "PRS-410A-25",
+        "description": "R-410A refrigerant, 25 lb cylinder",
+        "unit": "ea",
+        "qty": 10,
+        "unitPriceCents": 31200
+      },
+      {
+        "sku": "PRS-RCV50",
+        "description": "Recovery cylinder, 50 lb",
+        "unit": "ea",
+        "qty": 5,
+        "unitPriceCents": 13900
+      },
+      {
+        "sku": "PRS-N2-80",
+        "description": "Dry nitrogen, 80 cu ft cylinder exchange",
+        "unit": "ea",
+        "qty": 15,
+        "unitPriceCents": 4100
+      },
+      {
+        "sku": "PRS-FD38-B12",
+        "description": "Liquid line filter drier 3/8in, box of 12",
+        "unit": "box",
+        "qty": 10,
+        "unitPriceCents": 19800,
+        "packSize": 12
+      }
+    ],
+    "totalCents": 1577000
+  },
+  {
+    "id": "PO-1038",
+    "vendorId": "v-allied",
+    "issuedOn": "2026-11-02",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "AS-HP48",
+        "description": "Heat pump condenser, 4 ton, 16 SEER2",
+        "unit": "ea",
+        "qty": 1,
+        "unitPriceCents": 438500
+      },
+      {
+        "sku": "AS-AH48",
+        "description": "Air handler, 4 ton, variable speed",
+        "unit": "ea",
+        "qty": 1,
+        "unitPriceCents": 261500
+      },
+      {
+        "sku": "AS-HKT10",
+        "description": "Heat kit, 10 kW",
+        "unit": "ea",
+        "qty": 1,
+        "unitPriceCents": 40000
+      },
+      {
+        "sku": "AS-LS50",
+        "description": "Line set 3/8 x 3/4, 50 ft",
+        "unit": "ea",
+        "qty": 2,
+        "unitPriceCents": 18750
+      },
+      {
+        "sku": "AS-PAD36",
+        "description": "Condenser pad 36 x 36",
+        "unit": "ea",
+        "qty": 1,
+        "unitPriceCents": 9600
+      },
+      {
+        "sku": "AS-DSC60",
+        "description": "Disconnect, 60A non-fused",
+        "unit": "ea",
+        "qty": 2,
+        "unitPriceCents": 3950
+      },
+      {
+        "sku": "AS-CT900",
+        "description": "Communicating thermostat",
+        "unit": "ea",
+        "qty": 1,
+        "unitPriceCents": 64400
+      }
+    ],
+    "totalCents": 859400
+  },
+  {
+    "id": "PO-1039",
+    "vendorId": "v-metro",
+    "issuedOn": "2026-11-04",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "MSM-EL4-C12",
+        "description": "4in galvanized elbow, case of 12",
+        "unit": "case",
+        "qty": 15,
+        "unitPriceCents": 13200,
+        "packSize": 12
+      },
+      {
+        "sku": "MSM-BOOT-C10",
+        "description": "Register boot 4 x 10 x 6, case of 10",
+        "unit": "case",
+        "qty": 15,
+        "unitPriceCents": 9850,
+        "packSize": 10
+      },
+      {
+        "sku": "MSM-TO8",
+        "description": "8in round takeoff with damper",
+        "unit": "ea",
+        "qty": 65,
+        "unitPriceCents": 1475
+      },
+      {
+        "sku": "MSM-TRUNK8",
+        "description": "Trunk duct 8 x 16 x 5ft",
+        "unit": "ea",
+        "qty": 50,
+        "unitPriceCents": 3880
+      },
+      {
+        "sku": "MSM-TAPE-C24",
+        "description": "Foil tape 2.5in x 60yd, case of 24",
+        "unit": "case",
+        "qty": 5,
+        "unitPriceCents": 21000,
+        "packSize": 24
+      },
+      {
+        "sku": "MSM-PLN20",
+        "description": "Supply plenum 20 x 20 x 36",
+        "unit": "ea",
+        "qty": 5,
+        "unitPriceCents": 8600
+      }
+    ],
+    "totalCents": 783625
+  },
+  {
+    "id": "PO-1040",
+    "vendorId": "v-windlass",
+    "issuedOn": "2026-11-06",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "WCR-CRANE35",
+        "description": "35-ton crane with operator",
+        "unit": "hr",
+        "qty": 14,
+        "unitPriceCents": 24500
+      },
+      {
+        "sku": "WCR-RIGGER",
+        "description": "Rigger",
+        "unit": "hr",
+        "qty": 28,
+        "unitPriceCents": 9500
+      },
+      {
+        "sku": "WCR-MOB",
+        "description": "Mobilization and travel",
+        "unit": "ea",
+        "qty": 3,
+        "unitPriceCents": 35000
+      }
+    ],
+    "totalCents": 714000
+  },
+  {
+    "id": "PO-1041",
+    "vendorId": "v-tallgrass",
+    "issuedOn": "2026-11-09",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "TFS-16254",
+        "description": "Media filter 16x25x4 MERV 11",
+        "unit": "ea",
+        "qty": 20,
+        "unitPriceCents": 2850
+      },
+      {
+        "sku": "TFS-20255",
+        "description": "Media filter 20x25x5 MERV 13",
+        "unit": "ea",
+        "qty": 20,
+        "unitPriceCents": 3600
+      }
+    ],
+    "totalCents": 129000
+  },
+  {
+    "id": "PO-1042",
+    "vendorId": "v-harbor",
+    "issuedOn": "2026-11-12",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "HM-AC36",
+        "description": "AC condensing unit, 3 ton, 15.2 SEER2",
+        "unit": "ea",
+        "qty": 2,
+        "unitPriceCents": 237500
+      },
+      {
+        "sku": "HM-FUR80",
+        "description": "Gas furnace, 80k BTU, 96% AFUE",
+        "unit": "ea",
+        "qty": 2,
+        "unitPriceCents": 158000
+      },
+      {
+        "sku": "HM-LS35",
+        "description": "Line set 3/8 x 3/4, 35 ft",
+        "unit": "ea",
+        "qty": 2,
+        "unitPriceCents": 14200
+      },
+      {
+        "sku": "HM-PAD32",
+        "description": "Equipment pad 32 x 32",
+        "unit": "ea",
+        "qty": 2,
+        "unitPriceCents": 6400
+      },
+      {
+        "sku": "HM-CPUMP",
+        "description": "Condensate pump, 1/30 HP",
+        "unit": "ea",
+        "qty": 1,
+        "unitPriceCents": 9000
+      }
+    ],
+    "totalCents": 841200
+  },
+  {
+    "id": "PO-1043",
+    "vendorId": "v-harbor",
+    "issuedOn": "2026-11-16",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "HM-HP36",
+        "description": "Heat pump, 3 ton, 16 SEER2",
+        "unit": "ea",
+        "qty": 3,
+        "unitPriceCents": 289000
+      },
+      {
+        "sku": "HM-AH36",
+        "description": "Air handler, 3 ton, multi-position",
+        "unit": "ea",
+        "qty": 3,
+        "unitPriceCents": 174000
+      },
+      {
+        "sku": "HM-LS35",
+        "description": "Line set 3/8 x 3/4, 35 ft",
+        "unit": "ea",
+        "qty": 3,
+        "unitPriceCents": 14200
+      },
+      {
+        "sku": "HM-PAD32",
+        "description": "Equipment pad 32 x 32",
+        "unit": "ea",
+        "qty": 3,
+        "unitPriceCents": 6400
+      }
+    ],
+    "totalCents": 1450800
+  },
+  {
+    "id": "PO-1044",
+    "vendorId": "v-bramblecrest",
+    "issuedOn": "2026-11-18",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "BES-DSC30F",
+        "description": "Fused disconnect, 30A",
+        "unit": "ea",
+        "qty": 6,
+        "unitPriceCents": 4600
+      },
+      {
+        "sku": "BES-WHIP34",
+        "description": "Whip 3/4in x 6ft",
+        "unit": "ea",
+        "qty": 6,
+        "unitPriceCents": 1680
+      },
+      {
+        "sku": "BES-BRK30",
+        "description": "30A double-pole breaker",
+        "unit": "ea",
+        "qty": 6,
+        "unitPriceCents": 2150
+      },
+      {
+        "sku": "BES-NM122",
+        "description": "12/2 NM-B wire, 250 ft roll",
+        "unit": "roll",
+        "qty": 4,
+        "unitPriceCents": 11800
+      }
+    ],
+    "totalCents": 97780
+  },
+  {
+    "id": "PO-1045",
+    "vendorId": "v-allied",
+    "issuedOn": "2026-11-19",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "AS-MS12",
+        "description": "Ductless mini-split, 12k BTU, single zone",
+        "unit": "ea",
+        "qty": 4,
+        "unitPriceCents": 136500
+      },
+      {
+        "sku": "AS-MSLS",
+        "description": "Mini-split line set kit, 25 ft",
+        "unit": "ea",
+        "qty": 4,
+        "unitPriceCents": 11800
+      },
+      {
+        "sku": "AS-WALL",
+        "description": "Wall bracket for mini-split condenser",
+        "unit": "ea",
+        "qty": 4,
+        "unitPriceCents": 6200
+      },
+      {
+        "sku": "AS-DSC60",
+        "description": "Disconnect, 60A non-fused",
+        "unit": "ea",
+        "qty": 4,
+        "unitPriceCents": 3950
+      }
+    ],
+    "totalCents": 633800
+  },
+  {
+    "id": "PO-1046",
+    "vendorId": "v-lakemont",
+    "issuedOn": "2026-11-23",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "LMB-ECM12",
+        "description": "ECM blower motor, 1/2 HP",
+        "unit": "ea",
+        "qty": 4,
+        "unitPriceCents": 28600
+      },
+      {
+        "sku": "LMB-CAP10-B10",
+        "description": "Motor run capacitor 10 MFD, box of 10",
+        "unit": "box",
+        "qty": 2,
+        "unitPriceCents": 6400,
+        "packSize": 10
+      }
+    ],
+    "totalCents": 127200
+  },
+  {
+    "id": "PO-1047",
+    "vendorId": "v-pioneer",
+    "issuedOn": "2026-11-25",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "PRS-454B-25",
+        "description": "R-454B refrigerant, 25 lb cylinder",
+        "unit": "ea",
+        "qty": 5,
+        "unitPriceCents": 46800
+      },
+      {
+        "sku": "PRS-RCV50",
+        "description": "Recovery cylinder, 50 lb",
+        "unit": "ea",
+        "qty": 2,
+        "unitPriceCents": 13900
+      },
+      {
+        "sku": "PRS-FD38-B12",
+        "description": "Liquid line filter drier 3/8in, box of 12",
+        "unit": "box",
+        "qty": 1,
+        "unitPriceCents": 19800,
+        "packSize": 12
+      },
+      {
+        "sku": "PRS-N2-80",
+        "description": "Dry nitrogen, 80 cu ft cylinder exchange",
+        "unit": "ea",
+        "qty": 4,
+        "unitPriceCents": 4100
+      }
+    ],
+    "totalCents": 298000
+  },
+  {
+    "id": "PO-1048",
+    "vendorId": "v-copperwick",
+    "issuedOn": "2026-11-30",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "CWC-ZP3",
+        "description": "Zone panel, 3 zone",
+        "unit": "ea",
+        "qty": 3,
+        "unitPriceCents": 41200
+      },
+      {
+        "sku": "CWC-ZD8",
+        "description": "Zone damper, 8in round",
+        "unit": "ea",
+        "qty": 9,
+        "unitPriceCents": 11800
+      },
+      {
+        "sku": "CWC-T900W",
+        "description": "Wi-Fi thermostat, model T900W",
+        "unit": "ea",
+        "qty": 3,
+        "unitPriceCents": 16800
+      },
+      {
+        "sku": "CWC-RS",
+        "description": "Remote temperature sensor",
+        "unit": "ea",
+        "qty": 3,
+        "unitPriceCents": 3850
+      }
+    ],
+    "totalCents": 291750
+  },
+  {
+    "id": "PO-1049",
+    "vendorId": "v-quarrylane",
+    "issuedOn": "2026-12-02",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "QLP-CSST34",
+        "description": "3/4in CSST gas line, 50 ft",
+        "unit": "ea",
+        "qty": 4,
+        "unitPriceCents": 21200
+      },
+      {
+        "sku": "QLP-BV34",
+        "description": "3/4in gas ball valve",
+        "unit": "ea",
+        "qty": 6,
+        "unitPriceCents": 1460
+      },
+      {
+        "sku": "QLP-FLEX48",
+        "description": "Appliance gas connector, 48in",
+        "unit": "ea",
+        "qty": 4,
+        "unitPriceCents": 2280
+      },
+      {
+        "sku": "QLP-SDT34",
+        "description": "Sediment trap kit, 3/4in",
+        "unit": "ea",
+        "qty": 4,
+        "unitPriceCents": 1120
+      },
+      {
+        "sku": "QLP-BLK34",
+        "description": "3/4in black iron pipe, 21 ft",
+        "unit": "ea",
+        "qty": 10,
+        "unitPriceCents": 3840
+      }
+    ],
+    "totalCents": 145560
+  },
+  {
+    "id": "PO-1050",
+    "vendorId": "v-harbor",
+    "issuedOn": "2026-12-09",
+    "status": "open",
+    "lines": [
+      {
+        "sku": "HM-AC36",
+        "description": "AC condensing unit, 3 ton, 15.2 SEER2",
+        "unit": "ea",
+        "qty": 1,
+        "unitPriceCents": 237500
+      },
+      {
+        "sku": "HM-FUR80",
+        "description": "Gas furnace, 80k BTU, 96% AFUE",
+        "unit": "ea",
+        "qty": 1,
+        "unitPriceCents": 158000
+      },
+      {
+        "sku": "HM-COIL36",
+        "description": "Evaporator coil, 3 ton, cased",
+        "unit": "ea",
+        "qty": 1,
+        "unitPriceCents": 61200
+      }
+    ],
+    "totalCents": 456700
+  }
+]

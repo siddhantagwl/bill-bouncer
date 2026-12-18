@@ -1,0 +1,6377 @@
+[
+  {
+    "id": "pb-0001",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3712",
+    "invoiceDate": "2025-11-21",
+    "amountCents": 13985,
+    "poId": null,
+    "paidOn": "2025-12-19",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0002",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-3414",
+    "invoiceDate": "2025-11-21",
+    "amountCents": 19800,
+    "poId": null,
+    "paidOn": "2025-12-19",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0003",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5251",
+    "invoiceDate": "2025-11-24",
+    "amountCents": 68350,
+    "poId": null,
+    "paidOn": "2025-12-19",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0004",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5252",
+    "invoiceDate": "2025-11-25",
+    "amountCents": 24825,
+    "poId": null,
+    "paidOn": "2025-12-19",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0005",
+    "vendorId": "v-tallgrass",
+    "invoiceNumber": "TFS-9296",
+    "invoiceDate": "2025-11-25",
+    "amountCents": 21600,
+    "poId": null,
+    "paidOn": "2025-12-19",
+    "accountFingerprint": "108bcd6fb515494d"
+  },
+  {
+    "id": "pb-0006",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-83081",
+    "invoiceDate": "2025-11-26",
+    "amountCents": 280250,
+    "poId": null,
+    "paidOn": "2025-12-26",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0007",
+    "vendorId": "v-gristmill",
+    "invoiceNumber": "GP-1135",
+    "invoiceDate": "2025-11-26",
+    "amountCents": 45045,
+    "poId": null,
+    "paidOn": "2025-12-26",
+    "accountFingerprint": "6d2f0e5acd308d2f"
+  },
+  {
+    "id": "pb-0008",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-17459",
+    "invoiceDate": "2025-11-26",
+    "amountCents": 211300,
+    "poId": null,
+    "paidOn": "2025-12-26",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0009",
+    "vendorId": "v-silverbirch",
+    "invoiceNumber": "SB-30060",
+    "invoiceDate": "2025-11-26",
+    "amountCents": 31283,
+    "poId": null,
+    "paidOn": "2025-12-26",
+    "accountFingerprint": "880adfb2924ebd60"
+  },
+  {
+    "id": "pb-0010",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-83109",
+    "invoiceDate": "2025-11-28",
+    "amountCents": 155700,
+    "poId": null,
+    "paidOn": "2025-12-26",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0011",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-73236",
+    "invoiceDate": "2025-11-28",
+    "amountCents": 15079,
+    "poId": null,
+    "paidOn": "2025-12-26",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0012",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-17477",
+    "invoiceDate": "2025-11-28",
+    "amountCents": 212000,
+    "poId": null,
+    "paidOn": "2025-12-26",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0013",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-3434",
+    "invoiceDate": "2025-11-28",
+    "amountCents": 142800,
+    "poId": null,
+    "paidOn": "2025-12-26",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0014",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-17505",
+    "invoiceDate": "2025-12-01",
+    "amountCents": 28200,
+    "poId": null,
+    "paidOn": "2025-12-26",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0015",
+    "vendorId": "v-kestrel",
+    "invoiceNumber": "K-41556",
+    "invoiceDate": "2025-12-01",
+    "amountCents": 30453,
+    "poId": null,
+    "paidOn": "2025-12-19",
+    "accountFingerprint": "21ac6da7a21a7147"
+  },
+  {
+    "id": "pb-0016",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-3444",
+    "invoiceDate": "2025-12-01",
+    "amountCents": 13900,
+    "poId": null,
+    "paidOn": "2025-12-26",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0017",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-39614",
+    "invoiceDate": "2025-12-02",
+    "amountCents": 4600,
+    "poId": null,
+    "paidOn": "2025-12-26",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0018",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-17516",
+    "invoiceDate": "2025-12-02",
+    "amountCents": 69600,
+    "poId": null,
+    "paidOn": "2025-12-26",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0019",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-17527",
+    "invoiceDate": "2025-12-03",
+    "amountCents": 376400,
+    "poId": null,
+    "paidOn": "2026-01-02",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0020",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-73298",
+    "invoiceDate": "2025-12-04",
+    "amountCents": 47791,
+    "poId": null,
+    "paidOn": "2026-01-02",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0021",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3722",
+    "invoiceDate": "2025-12-04",
+    "amountCents": 18399,
+    "poId": null,
+    "paidOn": "2026-01-02",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0022",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-3454",
+    "invoiceDate": "2025-12-04",
+    "amountCents": 166500,
+    "poId": null,
+    "paidOn": "2026-01-02",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0023",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7445",
+    "invoiceDate": "2025-12-04",
+    "amountCents": 38325,
+    "poId": null,
+    "paidOn": "2025-12-19",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0024",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-23877",
+    "invoiceDate": "2025-12-05",
+    "amountCents": 40930,
+    "poId": null,
+    "paidOn": "2025-12-19",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0025",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-23878",
+    "invoiceDate": "2025-12-05",
+    "amountCents": 36103,
+    "poId": null,
+    "paidOn": "2025-12-19",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0026",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14002",
+    "invoiceDate": "2025-12-08",
+    "amountCents": 19332,
+    "poId": null,
+    "paidOn": "2025-12-19",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0027",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-17574",
+    "invoiceDate": "2025-12-08",
+    "amountCents": 606400,
+    "poId": null,
+    "paidOn": "2026-01-02",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0028",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-83265",
+    "invoiceDate": "2025-12-09",
+    "amountCents": 442450,
+    "poId": null,
+    "paidOn": "2026-01-02",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0029",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-39657",
+    "invoiceDate": "2025-12-09",
+    "amountCents": 47200,
+    "poId": null,
+    "paidOn": "2026-01-02",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0030",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5262",
+    "invoiceDate": "2025-12-09",
+    "amountCents": 91050,
+    "poId": null,
+    "paidOn": "2026-01-02",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0031",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-83279",
+    "invoiceDate": "2025-12-10",
+    "amountCents": 140450,
+    "poId": null,
+    "paidOn": "2026-01-09",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0032",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-17603",
+    "invoiceDate": "2025-12-11",
+    "amountCents": 675600,
+    "poId": "PO-1021",
+    "paidOn": "2026-01-09",
+    "accountFingerprint": "a332aace4aa0d8d1",
+    "lines": [
+      {
+        "sku": "HM-FUR80",
+        "qty": 3,
+        "unitPriceCents": 158000
+      },
+      {
+        "sku": "HM-COIL36",
+        "qty": 3,
+        "unitPriceCents": 61200
+      },
+      {
+        "sku": "HM-CPUMP",
+        "qty": 2,
+        "unitPriceCents": 9000
+      }
+    ]
+  },
+  {
+    "id": "pb-0033",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-83295",
+    "invoiceDate": "2025-12-11",
+    "amountCents": 56100,
+    "poId": null,
+    "paidOn": "2026-01-09",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0034",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-3472",
+    "invoiceDate": "2025-12-11",
+    "amountCents": 198100,
+    "poId": null,
+    "paidOn": "2026-01-09",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0035",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-39675",
+    "invoiceDate": "2025-12-12",
+    "amountCents": 43360,
+    "poId": null,
+    "paidOn": "2026-01-09",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0036",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-53977",
+    "invoiceDate": "2025-12-12",
+    "amountCents": 18345,
+    "poId": null,
+    "paidOn": "2025-12-26",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0037",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-29579",
+    "invoiceDate": "2025-12-12",
+    "amountCents": 31160,
+    "poId": null,
+    "paidOn": "2026-01-09",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0038",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14032",
+    "invoiceDate": "2025-12-15",
+    "amountCents": 18456,
+    "poId": null,
+    "paidOn": "2025-12-26",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0039",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-39695",
+    "invoiceDate": "2025-12-15",
+    "amountCents": 24970,
+    "poId": null,
+    "paidOn": "2026-01-09",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0040",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-17658",
+    "invoiceDate": "2025-12-17",
+    "amountCents": 226900,
+    "poId": null,
+    "paidOn": "2026-01-16",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0041",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-83393",
+    "invoiceDate": "2025-12-18",
+    "amountCents": 280900,
+    "poId": null,
+    "paidOn": "2026-01-16",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0042",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7459",
+    "invoiceDate": "2025-12-18",
+    "amountCents": 40450,
+    "poId": null,
+    "paidOn": "2026-01-02",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0043",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-83407",
+    "invoiceDate": "2025-12-19",
+    "amountCents": 15800,
+    "poId": null,
+    "paidOn": "2026-01-16",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0044",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-73449",
+    "invoiceDate": "2025-12-19",
+    "amountCents": 16163,
+    "poId": null,
+    "paidOn": "2026-01-16",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0045",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-17678",
+    "invoiceDate": "2025-12-19",
+    "amountCents": 312400,
+    "poId": null,
+    "paidOn": "2026-01-16",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0046",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14061",
+    "invoiceDate": "2025-12-22",
+    "amountCents": 20415,
+    "poId": null,
+    "paidOn": "2026-01-02",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0047",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-17705",
+    "invoiceDate": "2025-12-22",
+    "amountCents": 246500,
+    "poId": null,
+    "paidOn": "2026-01-16",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0048",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-73499",
+    "invoiceDate": "2025-12-24",
+    "amountCents": 15380,
+    "poId": null,
+    "paidOn": "2026-01-23",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0049",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-29605",
+    "invoiceDate": "2025-12-24",
+    "amountCents": 30400,
+    "poId": null,
+    "paidOn": "2026-01-23",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0050",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-83491",
+    "invoiceDate": "2025-12-25",
+    "amountCents": 284800,
+    "poId": null,
+    "paidOn": "2026-01-23",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0051",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-83506",
+    "invoiceDate": "2025-12-26",
+    "amountCents": 450900,
+    "poId": null,
+    "paidOn": "2026-01-23",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0052",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14091",
+    "invoiceDate": "2025-12-29",
+    "amountCents": 20535,
+    "poId": null,
+    "paidOn": "2026-01-09",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0053",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-39779",
+    "invoiceDate": "2025-12-29",
+    "amountCents": 13090,
+    "poId": null,
+    "paidOn": "2026-01-23",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0054",
+    "vendorId": "v-tallgrass",
+    "invoiceNumber": "TFS-9398",
+    "invoiceDate": "2025-12-29",
+    "amountCents": 8550,
+    "poId": null,
+    "paidOn": "2026-01-23",
+    "accountFingerprint": "108bcd6fb515494d"
+  },
+  {
+    "id": "pb-0055",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3743",
+    "invoiceDate": "2025-12-30",
+    "amountCents": 11663,
+    "poId": null,
+    "paidOn": "2026-01-23",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0056",
+    "vendorId": "v-northgate",
+    "invoiceNumber": "NLR-8336",
+    "invoiceDate": "2025-12-30",
+    "amountCents": 29708,
+    "poId": null,
+    "paidOn": "2026-01-09",
+    "accountFingerprint": "8421051c9bbbc79c"
+  },
+  {
+    "id": "pb-0057",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-39798",
+    "invoiceDate": "2026-01-01",
+    "amountCents": 20250,
+    "poId": null,
+    "paidOn": "2026-01-30",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0058",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-17797",
+    "invoiceDate": "2026-01-01",
+    "amountCents": 151000,
+    "poId": null,
+    "paidOn": "2026-01-30",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0059",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3745",
+    "invoiceDate": "2026-01-01",
+    "amountCents": 23257,
+    "poId": null,
+    "paidOn": "2026-01-30",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0060",
+    "vendorId": "v-kestrel",
+    "invoiceNumber": "K-42177",
+    "invoiceDate": "2026-01-01",
+    "amountCents": 32066,
+    "poId": null,
+    "paidOn": "2026-01-16",
+    "accountFingerprint": "21ac6da7a21a7147"
+  },
+  {
+    "id": "pb-0061",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7473",
+    "invoiceDate": "2026-01-01",
+    "amountCents": 43050,
+    "poId": null,
+    "paidOn": "2026-01-16",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0062",
+    "vendorId": "v-gristmill",
+    "invoiceNumber": "GP-1150",
+    "invoiceDate": "2026-01-02",
+    "amountCents": 40541,
+    "poId": null,
+    "paidOn": "2026-01-30",
+    "accountFingerprint": "6d2f0e5acd308d2f"
+  },
+  {
+    "id": "pb-0063",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-17807",
+    "invoiceDate": "2026-01-02",
+    "amountCents": 151000,
+    "poId": null,
+    "paidOn": "2026-01-30",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0064",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14119",
+    "invoiceDate": "2026-01-05",
+    "amountCents": 18318,
+    "poId": null,
+    "paidOn": "2026-01-16",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0065",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-24498",
+    "invoiceDate": "2026-01-05",
+    "amountCents": 40312,
+    "poId": null,
+    "paidOn": "2026-01-23",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0066",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-24500",
+    "invoiceDate": "2026-01-05",
+    "amountCents": 41328,
+    "poId": null,
+    "paidOn": "2026-01-23",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0067",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-39829",
+    "invoiceDate": "2026-01-06",
+    "amountCents": 7230,
+    "poId": null,
+    "paidOn": "2026-01-30",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0068",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-17853",
+    "invoiceDate": "2026-01-07",
+    "amountCents": 160000,
+    "poId": null,
+    "paidOn": "2026-02-06",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0069",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-83702",
+    "invoiceDate": "2026-01-09",
+    "amountCents": 310500,
+    "poId": null,
+    "paidOn": "2026-02-06",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0070",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14147",
+    "invoiceDate": "2026-01-12",
+    "amountCents": 20466,
+    "poId": null,
+    "paidOn": "2026-01-23",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0071",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7487",
+    "invoiceDate": "2026-01-15",
+    "amountCents": 38400,
+    "poId": null,
+    "paidOn": "2026-01-30",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0072",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-83800",
+    "invoiceDate": "2026-01-16",
+    "amountCents": 148300,
+    "poId": null,
+    "paidOn": "2026-02-13",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0073",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-29653",
+    "invoiceDate": "2026-01-16",
+    "amountCents": 15070,
+    "poId": null,
+    "paidOn": "2026-02-13",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0074",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14175",
+    "invoiceDate": "2026-01-19",
+    "amountCents": 18352,
+    "poId": null,
+    "paidOn": "2026-01-30",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0075",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-39915",
+    "invoiceDate": "2026-01-20",
+    "amountCents": 3870,
+    "poId": null,
+    "paidOn": "2026-02-13",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0076",
+    "vendorId": "v-silverbirch",
+    "invoiceNumber": "SB-30509",
+    "invoiceDate": "2026-01-21",
+    "amountCents": 4022,
+    "poId": null,
+    "paidOn": "2026-02-20",
+    "accountFingerprint": "880adfb2924ebd60"
+  },
+  {
+    "id": "pb-0077",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-59110",
+    "invoiceDate": "2026-01-22",
+    "amountCents": 157200,
+    "poId": null,
+    "paidOn": "2026-02-20",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0078",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54102",
+    "invoiceDate": "2026-01-22",
+    "amountCents": 24745,
+    "poId": null,
+    "paidOn": "2026-02-06",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0079",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-83900",
+    "invoiceDate": "2026-01-23",
+    "amountCents": 772300,
+    "poId": "PO-1022",
+    "paidOn": "2026-02-20",
+    "accountFingerprint": "9e40386f96a260f9",
+    "lines": [
+      {
+        "sku": "AS-HP48",
+        "qty": 1,
+        "unitPriceCents": 438500
+      },
+      {
+        "sku": "AS-AH48",
+        "qty": 1,
+        "unitPriceCents": 261500
+      },
+      {
+        "sku": "AS-HKT10",
+        "qty": 1,
+        "unitPriceCents": 40000
+      },
+      {
+        "sku": "AS-LS50",
+        "qty": 1,
+        "unitPriceCents": 18750
+      },
+      {
+        "sku": "AS-PAD36",
+        "qty": 1,
+        "unitPriceCents": 9600
+      },
+      {
+        "sku": "AS-DSC60",
+        "qty": 1,
+        "unitPriceCents": 3950
+      }
+    ]
+  },
+  {
+    "id": "pb-0080",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-83901",
+    "invoiceDate": "2026-01-23",
+    "amountCents": 322400,
+    "poId": null,
+    "paidOn": "2026-02-20",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0081",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14204",
+    "invoiceDate": "2026-01-26",
+    "amountCents": 19366,
+    "poId": null,
+    "paidOn": "2026-02-06",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0082",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-83987",
+    "invoiceDate": "2026-01-29",
+    "amountCents": 446400,
+    "poId": null,
+    "paidOn": "2026-02-27",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0083",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18051",
+    "invoiceDate": "2026-01-29",
+    "amountCents": 403400,
+    "poId": null,
+    "paidOn": "2026-02-27",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0084",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7501",
+    "invoiceDate": "2026-01-29",
+    "amountCents": 41275,
+    "poId": null,
+    "paidOn": "2026-02-13",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0085",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-39975",
+    "invoiceDate": "2026-01-30",
+    "amountCents": 47200,
+    "poId": null,
+    "paidOn": "2026-02-27",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0086",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18062",
+    "invoiceDate": "2026-01-30",
+    "amountCents": 403400,
+    "poId": null,
+    "paidOn": "2026-02-27",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0087",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5298",
+    "invoiceDate": "2026-01-30",
+    "amountCents": 91350,
+    "poId": null,
+    "paidOn": "2026-02-27",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0088",
+    "vendorId": "v-kestrel",
+    "invoiceNumber": "K-42797",
+    "invoiceDate": "2026-02-01",
+    "amountCents": 31201,
+    "poId": null,
+    "paidOn": "2026-02-20",
+    "accountFingerprint": "21ac6da7a21a7147"
+  },
+  {
+    "id": "pb-0089",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14232",
+    "invoiceDate": "2026-02-02",
+    "amountCents": 20449,
+    "poId": null,
+    "paidOn": "2026-02-13",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0090",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18089",
+    "invoiceDate": "2026-02-02",
+    "amountCents": 154800,
+    "poId": null,
+    "paidOn": "2026-02-27",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0091",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54135",
+    "invoiceDate": "2026-02-02",
+    "amountCents": 24895,
+    "poId": null,
+    "paidOn": "2026-02-13",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0092",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18100",
+    "invoiceDate": "2026-02-03",
+    "amountCents": 246500,
+    "poId": null,
+    "paidOn": "2026-02-27",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0093",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-59167",
+    "invoiceDate": "2026-02-05",
+    "amountCents": 95300,
+    "poId": null,
+    "paidOn": "2026-03-06",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0094",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-25122",
+    "invoiceDate": "2026-02-05",
+    "amountCents": 41125,
+    "poId": null,
+    "paidOn": "2026-02-20",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0095",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-25123",
+    "invoiceDate": "2026-02-05",
+    "amountCents": 33615,
+    "poId": null,
+    "paidOn": "2026-02-20",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0096",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-84100",
+    "invoiceDate": "2026-02-06",
+    "amountCents": 462100,
+    "poId": null,
+    "paidOn": "2026-03-06",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0097",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14261",
+    "invoiceDate": "2026-02-09",
+    "amountCents": 23801,
+    "poId": null,
+    "paidOn": "2026-02-20",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0098",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5306",
+    "invoiceDate": "2026-02-10",
+    "amountCents": 61600,
+    "poId": null,
+    "paidOn": "2026-03-06",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0099",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18173",
+    "invoiceDate": "2026-02-11",
+    "amountCents": 255500,
+    "poId": null,
+    "paidOn": "2026-03-13",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0100",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-59191",
+    "invoiceDate": "2026-02-11",
+    "amountCents": 85000,
+    "poId": null,
+    "paidOn": "2026-03-13",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0101",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-3628",
+    "invoiceDate": "2026-02-11",
+    "amountCents": 41700,
+    "poId": null,
+    "paidOn": "2026-03-13",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0102",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5307",
+    "invoiceDate": "2026-02-12",
+    "amountCents": 40800,
+    "poId": null,
+    "paidOn": "2026-03-13",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0103",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7515",
+    "invoiceDate": "2026-02-12",
+    "amountCents": 38000,
+    "poId": null,
+    "paidOn": "2026-02-27",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0104",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-40059",
+    "invoiceDate": "2026-02-13",
+    "amountCents": 39080,
+    "poId": null,
+    "paidOn": "2026-03-13",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0105",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-3634",
+    "invoiceDate": "2026-02-13",
+    "amountCents": 128900,
+    "poId": null,
+    "paidOn": "2026-03-13",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0106",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-29711",
+    "invoiceDate": "2026-02-13",
+    "amountCents": 29120,
+    "poId": null,
+    "paidOn": "2026-03-13",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0107",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-84240",
+    "invoiceDate": "2026-02-16",
+    "amountCents": 51200,
+    "poId": null,
+    "paidOn": "2026-03-13",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0108",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14291",
+    "invoiceDate": "2026-02-16",
+    "amountCents": 24884,
+    "poId": null,
+    "paidOn": "2026-02-27",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0109",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18229",
+    "invoiceDate": "2026-02-17",
+    "amountCents": 160000,
+    "poId": null,
+    "paidOn": "2026-03-13",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0110",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-3648",
+    "invoiceDate": "2026-02-18",
+    "amountCents": 223200,
+    "poId": "PO-1023",
+    "paidOn": "2026-03-20",
+    "accountFingerprint": "d2fe51672e170aef",
+    "lines": [
+      {
+        "sku": "PRS-410A-25",
+        "qty": 6,
+        "unitPriceCents": 31200
+      },
+      {
+        "sku": "PRS-RCV50",
+        "qty": 2,
+        "unitPriceCents": 13900
+      },
+      {
+        "sku": "PRS-N2-80",
+        "qty": 2,
+        "unitPriceCents": 4100
+      }
+    ]
+  },
+  {
+    "id": "pb-0111",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-84270",
+    "invoiceDate": "2026-02-18",
+    "amountCents": 285100,
+    "poId": null,
+    "paidOn": "2026-03-20",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0112",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5311",
+    "invoiceDate": "2026-02-18",
+    "amountCents": 70760,
+    "poId": null,
+    "paidOn": "2026-03-20",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0113",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-84300",
+    "invoiceDate": "2026-02-20",
+    "amountCents": 75000,
+    "poId": null,
+    "paidOn": "2026-03-20",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0114",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18258",
+    "invoiceDate": "2026-02-20",
+    "amountCents": 211300,
+    "poId": null,
+    "paidOn": "2026-03-20",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0115",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14319",
+    "invoiceDate": "2026-02-23",
+    "amountCents": 21687,
+    "poId": null,
+    "paidOn": "2026-03-06",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0116",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5315",
+    "invoiceDate": "2026-02-23",
+    "amountCents": 76950,
+    "poId": null,
+    "paidOn": "2026-03-20",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0117",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-29734",
+    "invoiceDate": "2026-02-24",
+    "amountCents": 14250,
+    "poId": null,
+    "paidOn": "2026-03-20",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0118",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-84372",
+    "invoiceDate": "2026-02-25",
+    "amountCents": 64800,
+    "poId": null,
+    "paidOn": "2026-03-27",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0119",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-40131",
+    "invoiceDate": "2026-02-25",
+    "amountCents": 9445,
+    "poId": null,
+    "paidOn": "2026-03-27",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0120",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-59248",
+    "invoiceDate": "2026-02-25",
+    "amountCents": 6400,
+    "poId": null,
+    "paidOn": "2026-03-27",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0121",
+    "vendorId": "v-northgate",
+    "invoiceNumber": "NLR-8452",
+    "invoiceDate": "2026-02-25",
+    "amountCents": 34481,
+    "poId": null,
+    "paidOn": "2026-03-06",
+    "accountFingerprint": "8421051c9bbbc79c"
+  },
+  {
+    "id": "pb-0122",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-84387",
+    "invoiceDate": "2026-02-26",
+    "amountCents": 535400,
+    "poId": null,
+    "paidOn": "2026-03-27",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0123",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18314",
+    "invoiceDate": "2026-02-26",
+    "amountCents": 376400,
+    "poId": null,
+    "paidOn": "2026-03-27",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0124",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-59253",
+    "invoiceDate": "2026-02-26",
+    "amountCents": 34000,
+    "poId": null,
+    "paidOn": "2026-03-27",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0125",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-29740",
+    "invoiceDate": "2026-02-26",
+    "amountCents": 33880,
+    "poId": null,
+    "paidOn": "2026-03-27",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0126",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7529",
+    "invoiceDate": "2026-02-26",
+    "amountCents": 42850,
+    "poId": null,
+    "paidOn": "2026-03-13",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0127",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18325",
+    "invoiceDate": "2026-02-27",
+    "amountCents": 403400,
+    "poId": null,
+    "paidOn": "2026-03-27",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0128",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3791",
+    "invoiceDate": "2026-02-27",
+    "amountCents": 17117,
+    "poId": null,
+    "paidOn": "2026-03-27",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0129",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-29742",
+    "invoiceDate": "2026-02-27",
+    "amountCents": 91720,
+    "poId": null,
+    "paidOn": "2026-03-27",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0130",
+    "vendorId": "v-kestrel",
+    "invoiceNumber": "K-43358",
+    "invoiceDate": "2026-03-01",
+    "amountCents": 31886,
+    "poId": null,
+    "paidOn": "2026-03-20",
+    "accountFingerprint": "21ac6da7a21a7147"
+  },
+  {
+    "id": "pb-0131",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14348",
+    "invoiceDate": "2026-03-02",
+    "amountCents": 25038,
+    "poId": null,
+    "paidOn": "2026-03-13",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0132",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3793",
+    "invoiceDate": "2026-03-02",
+    "amountCents": 35065,
+    "poId": null,
+    "paidOn": "2026-03-27",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0133",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-29750",
+    "invoiceDate": "2026-03-02",
+    "amountCents": 15370,
+    "poId": null,
+    "paidOn": "2026-03-27",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0134",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-59275",
+    "invoiceDate": "2026-03-03",
+    "amountCents": 7400,
+    "poId": null,
+    "paidOn": "2026-03-27",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0135",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-3685",
+    "invoiceDate": "2026-03-04",
+    "amountCents": 187200,
+    "poId": "PO-1023",
+    "paidOn": "2026-04-03",
+    "accountFingerprint": "d2fe51672e170aef",
+    "lines": [
+      {
+        "sku": "PRS-454B-25",
+        "qty": 4,
+        "unitPriceCents": 46800
+      }
+    ]
+  },
+  {
+    "id": "pb-0136",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-40174",
+    "invoiceDate": "2026-03-04",
+    "amountCents": 51500,
+    "poId": null,
+    "paidOn": "2026-04-03",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0137",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-74200",
+    "invoiceDate": "2026-03-04",
+    "amountCents": 38417,
+    "poId": null,
+    "paidOn": "2026-04-03",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0138",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18371",
+    "invoiceDate": "2026-03-04",
+    "amountCents": 403400,
+    "poId": null,
+    "paidOn": "2026-04-03",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0139",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-3686",
+    "invoiceDate": "2026-03-04",
+    "amountCents": 63200,
+    "poId": null,
+    "paidOn": "2026-04-03",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0140",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-84486",
+    "invoiceDate": "2026-03-05",
+    "amountCents": 530900,
+    "poId": null,
+    "paidOn": "2026-04-03",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0141",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18381",
+    "invoiceDate": "2026-03-05",
+    "amountCents": 295400,
+    "poId": null,
+    "paidOn": "2026-04-03",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0142",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-25683",
+    "invoiceDate": "2026-03-05",
+    "amountCents": 38542,
+    "poId": null,
+    "paidOn": "2026-03-20",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0143",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-25684",
+    "invoiceDate": "2026-03-05",
+    "amountCents": 38013,
+    "poId": null,
+    "paidOn": "2026-03-20",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0144",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-84500",
+    "invoiceDate": "2026-03-06",
+    "amountCents": 886600,
+    "poId": null,
+    "paidOn": "2026-04-03",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0145",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18392",
+    "invoiceDate": "2026-03-06",
+    "amountCents": 81800,
+    "poId": null,
+    "paidOn": "2026-04-03",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0146",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3796",
+    "invoiceDate": "2026-03-06",
+    "amountCents": 13985,
+    "poId": null,
+    "paidOn": "2026-04-03",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0147",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14378",
+    "invoiceDate": "2026-03-09",
+    "amountCents": 21446,
+    "poId": null,
+    "paidOn": "2026-03-20",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0148",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18419",
+    "invoiceDate": "2026-03-09",
+    "amountCents": 344400,
+    "poId": null,
+    "paidOn": "2026-04-03",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0149",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-29764",
+    "invoiceDate": "2026-03-09",
+    "amountCents": 6760,
+    "poId": null,
+    "paidOn": "2026-04-03",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0150",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-84558",
+    "invoiceDate": "2026-03-10",
+    "amountCents": 273900,
+    "poId": null,
+    "paidOn": "2026-04-03",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0151",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-74260",
+    "invoiceDate": "2026-03-10",
+    "amountCents": 29891,
+    "poId": null,
+    "paidOn": "2026-04-03",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0152",
+    "vendorId": "v-tinwhistle",
+    "invoiceNumber": "TWS-7972",
+    "invoiceDate": "2026-03-10",
+    "amountCents": 34000,
+    "poId": null,
+    "paidOn": "2026-03-20",
+    "accountFingerprint": "8d095479c480b66c"
+  },
+  {
+    "id": "pb-0153",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-84588",
+    "invoiceDate": "2026-03-12",
+    "amountCents": 282400,
+    "poId": null,
+    "paidOn": "2026-04-10",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0154",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5327",
+    "invoiceDate": "2026-03-12",
+    "amountCents": 53370,
+    "poId": null,
+    "paidOn": "2026-04-10",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0155",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7543",
+    "invoiceDate": "2026-03-12",
+    "amountCents": 39575,
+    "poId": null,
+    "paidOn": "2026-03-27",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0156",
+    "vendorId": "v-gristmill",
+    "invoiceNumber": "GP-1178",
+    "invoiceDate": "2026-03-13",
+    "amountCents": 45045,
+    "poId": null,
+    "paidOn": "2026-04-10",
+    "accountFingerprint": "6d2f0e5acd308d2f"
+  },
+  {
+    "id": "pb-0157",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14406",
+    "invoiceDate": "2026-03-16",
+    "amountCents": 22615,
+    "poId": null,
+    "paidOn": "2026-03-27",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0158",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54262",
+    "invoiceDate": "2026-03-16",
+    "amountCents": 24035,
+    "poId": null,
+    "paidOn": "2026-03-27",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0159",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18493",
+    "invoiceDate": "2026-03-17",
+    "amountCents": 484000,
+    "poId": null,
+    "paidOn": "2026-04-10",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0160",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-74340",
+    "invoiceDate": "2026-03-18",
+    "amountCents": 19187,
+    "poId": null,
+    "paidOn": "2026-04-17",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0161",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-59341",
+    "invoiceDate": "2026-03-19",
+    "amountCents": 60650,
+    "poId": null,
+    "paidOn": "2026-04-17",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0162",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-40270",
+    "invoiceDate": "2026-03-20",
+    "amountCents": 13800,
+    "poId": null,
+    "paidOn": "2026-04-17",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0163",
+    "vendorId": "v-northgate",
+    "invoiceNumber": "NLR-8498",
+    "invoiceDate": "2026-03-20",
+    "amountCents": 27563,
+    "poId": null,
+    "paidOn": "2026-04-03",
+    "accountFingerprint": "8421051c9bbbc79c"
+  },
+  {
+    "id": "pb-0164",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54276",
+    "invoiceDate": "2026-03-20",
+    "amountCents": 153000,
+    "poId": null,
+    "paidOn": "2026-04-03",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0165",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-29787",
+    "invoiceDate": "2026-03-20",
+    "amountCents": 50480,
+    "poId": null,
+    "paidOn": "2026-04-17",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0166",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5335",
+    "invoiceDate": "2026-03-23",
+    "amountCents": 264370,
+    "poId": "PO-1024",
+    "paidOn": "2026-04-17",
+    "accountFingerprint": "cdf827e666ad2ecc",
+    "lines": [
+      {
+        "sku": "MSM-TRUNK8",
+        "qty": 24,
+        "unitPriceCents": 3880
+      },
+      {
+        "sku": "MSM-TO8",
+        "qty": 30,
+        "unitPriceCents": 1475
+      },
+      {
+        "sku": "MSM-BOOT-C10",
+        "qty": 4,
+        "unitPriceCents": 9850
+      },
+      {
+        "sku": "MSM-PLN20",
+        "qty": 3,
+        "unitPriceCents": 8600
+      },
+      {
+        "sku": "MSM-TAPE-C24",
+        "qty": 1,
+        "unitPriceCents": 21000
+      },
+      {
+        "sku": "MSM-EL6-C12",
+        "qty": 2,
+        "unitPriceCents": 20400
+      }
+    ]
+  },
+  {
+    "id": "pb-0167",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14434",
+    "invoiceDate": "2026-03-23",
+    "amountCents": 25932,
+    "poId": null,
+    "paidOn": "2026-04-03",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0168",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54285",
+    "invoiceDate": "2026-03-23",
+    "amountCents": 179200,
+    "poId": null,
+    "paidOn": "2026-04-03",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0169",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-3741",
+    "invoiceDate": "2026-03-25",
+    "amountCents": 90900,
+    "poId": null,
+    "paidOn": "2026-04-24",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0170",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7557",
+    "invoiceDate": "2026-03-26",
+    "amountCents": 43875,
+    "poId": null,
+    "paidOn": "2026-04-10",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0171",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14464",
+    "invoiceDate": "2026-03-30",
+    "amountCents": 21721,
+    "poId": null,
+    "paidOn": "2026-04-10",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0172",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-84869",
+    "invoiceDate": "2026-04-01",
+    "amountCents": 273900,
+    "poId": null,
+    "paidOn": "2026-05-01",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0173",
+    "vendorId": "v-kestrel",
+    "invoiceNumber": "K-43979",
+    "invoiceDate": "2026-04-01",
+    "amountCents": 31884,
+    "poId": null,
+    "paidOn": "2026-04-17",
+    "accountFingerprint": "21ac6da7a21a7147"
+  },
+  {
+    "id": "pb-0174",
+    "vendorId": "v-silverbirch",
+    "invoiceNumber": "SB-31078",
+    "invoiceDate": "2026-04-02",
+    "amountCents": 33671,
+    "poId": null,
+    "paidOn": "2026-05-01",
+    "accountFingerprint": "880adfb2924ebd60"
+  },
+  {
+    "id": "pb-0175",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5343",
+    "invoiceDate": "2026-04-03",
+    "amountCents": 99240,
+    "poId": null,
+    "paidOn": "2026-05-01",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0176",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-26305",
+    "invoiceDate": "2026-04-05",
+    "amountCents": 41490,
+    "poId": null,
+    "paidOn": "2026-04-24",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0177",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-26306",
+    "invoiceDate": "2026-04-05",
+    "amountCents": 32550,
+    "poId": null,
+    "paidOn": "2026-04-24",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0178",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-84940",
+    "invoiceDate": "2026-04-06",
+    "amountCents": 529200,
+    "poId": null,
+    "paidOn": "2026-05-01",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0179",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14492",
+    "invoiceDate": "2026-04-06",
+    "amountCents": 18404,
+    "poId": null,
+    "paidOn": "2026-04-17",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0180",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18675",
+    "invoiceDate": "2026-04-06",
+    "amountCents": 411200,
+    "poId": null,
+    "paidOn": "2026-05-01",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0181",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5346",
+    "invoiceDate": "2026-04-07",
+    "amountCents": 108225,
+    "poId": null,
+    "paidOn": "2026-05-01",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0182",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54330",
+    "invoiceDate": "2026-04-07",
+    "amountCents": 27845,
+    "poId": null,
+    "paidOn": "2026-04-17",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0183",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18694",
+    "invoiceDate": "2026-04-08",
+    "amountCents": 280800,
+    "poId": null,
+    "paidOn": "2026-05-08",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0184",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7571",
+    "invoiceDate": "2026-04-09",
+    "amountCents": 41350,
+    "poId": null,
+    "paidOn": "2026-04-24",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0185",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-3783",
+    "invoiceDate": "2026-04-10",
+    "amountCents": 72900,
+    "poId": null,
+    "paidOn": "2026-05-08",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0186",
+    "vendorId": "v-tinwhistle",
+    "invoiceNumber": "TWS-8067",
+    "invoiceDate": "2026-04-10",
+    "amountCents": 35516,
+    "poId": null,
+    "paidOn": "2026-04-24",
+    "accountFingerprint": "8d095479c480b66c"
+  },
+  {
+    "id": "pb-0187",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14520",
+    "invoiceDate": "2026-04-13",
+    "amountCents": 18335,
+    "poId": null,
+    "paidOn": "2026-04-24",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0188",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54348",
+    "invoiceDate": "2026-04-13",
+    "amountCents": 112700,
+    "poId": null,
+    "paidOn": "2026-04-24",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0189",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-40421",
+    "invoiceDate": "2026-04-14",
+    "amountCents": 44600,
+    "poId": null,
+    "paidOn": "2026-05-08",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0190",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18757",
+    "invoiceDate": "2026-04-15",
+    "amountCents": 307000,
+    "poId": null,
+    "paidOn": "2026-05-15",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0191",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-29839",
+    "invoiceDate": "2026-04-15",
+    "amountCents": 15160,
+    "poId": null,
+    "paidOn": "2026-05-15",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0192",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-40434",
+    "invoiceDate": "2026-04-16",
+    "amountCents": 23600,
+    "poId": null,
+    "paidOn": "2026-05-15",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0193",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5352",
+    "invoiceDate": "2026-04-16",
+    "amountCents": 9750,
+    "poId": null,
+    "paidOn": "2026-05-15",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0194",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-3799",
+    "invoiceDate": "2026-04-16",
+    "amountCents": 36000,
+    "poId": null,
+    "paidOn": "2026-05-15",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0195",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-29841",
+    "invoiceDate": "2026-04-16",
+    "amountCents": 19000,
+    "poId": null,
+    "paidOn": "2026-05-15",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0196",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-85096",
+    "invoiceDate": "2026-04-17",
+    "amountCents": 193200,
+    "poId": null,
+    "paidOn": "2026-05-15",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0197",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-40442",
+    "invoiceDate": "2026-04-17",
+    "amountCents": 11800,
+    "poId": null,
+    "paidOn": "2026-05-15",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0198",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-74642",
+    "invoiceDate": "2026-04-17",
+    "amountCents": 10317,
+    "poId": null,
+    "paidOn": "2026-05-15",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0199",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-85140",
+    "invoiceDate": "2026-04-20",
+    "amountCents": 228200,
+    "poId": null,
+    "paidOn": "2026-05-15",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0200",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14550",
+    "invoiceDate": "2026-04-20",
+    "amountCents": 18370,
+    "poId": null,
+    "paidOn": "2026-05-01",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0201",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-74672",
+    "invoiceDate": "2026-04-20",
+    "amountCents": 13471,
+    "poId": null,
+    "paidOn": "2026-05-15",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0202",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54369",
+    "invoiceDate": "2026-04-20",
+    "amountCents": 23595,
+    "poId": null,
+    "paidOn": "2026-05-01",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0203",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18812",
+    "invoiceDate": "2026-04-21",
+    "amountCents": 954400,
+    "poId": "PO-1025",
+    "paidOn": "2026-05-15",
+    "accountFingerprint": "a332aace4aa0d8d1",
+    "lines": [
+      {
+        "sku": "HM-AC24",
+        "qty": 2,
+        "unitPriceCents": 198500
+      },
+      {
+        "sku": "HM-AC36",
+        "qty": 2,
+        "unitPriceCents": 237500
+      },
+      {
+        "sku": "HM-LS35",
+        "qty": 4,
+        "unitPriceCents": 14200
+      },
+      {
+        "sku": "HM-PAD32",
+        "qty": 4,
+        "unitPriceCents": 6400
+      }
+    ]
+  },
+  {
+    "id": "pb-0204",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54372",
+    "invoiceDate": "2026-04-21",
+    "amountCents": 155300,
+    "poId": null,
+    "paidOn": "2026-05-01",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0205",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-59479",
+    "invoiceDate": "2026-04-22",
+    "amountCents": 105000,
+    "poId": null,
+    "paidOn": "2026-05-22",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0206",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-85182",
+    "invoiceDate": "2026-04-23",
+    "amountCents": 50200,
+    "poId": null,
+    "paidOn": "2026-05-22",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0207",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7585",
+    "invoiceDate": "2026-04-23",
+    "amountCents": 40025,
+    "poId": null,
+    "paidOn": "2026-05-08",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0208",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5358",
+    "invoiceDate": "2026-04-24",
+    "amountCents": 2300,
+    "poId": null,
+    "paidOn": "2026-05-22",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0209",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54383",
+    "invoiceDate": "2026-04-24",
+    "amountCents": 42595,
+    "poId": null,
+    "paidOn": "2026-05-08",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0210",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14579",
+    "invoiceDate": "2026-04-27",
+    "amountCents": 23818,
+    "poId": null,
+    "paidOn": "2026-05-08",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0211",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-3829",
+    "invoiceDate": "2026-04-27",
+    "amountCents": 72900,
+    "poId": null,
+    "paidOn": "2026-05-22",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0212",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54395",
+    "invoiceDate": "2026-04-28",
+    "amountCents": 26695,
+    "poId": null,
+    "paidOn": "2026-05-08",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0213",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5362",
+    "invoiceDate": "2026-04-29",
+    "amountCents": 8600,
+    "poId": null,
+    "paidOn": "2026-05-29",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0214",
+    "vendorId": "v-northgate",
+    "invoiceNumber": "NLR-8578",
+    "invoiceDate": "2026-04-29",
+    "amountCents": 32872,
+    "poId": null,
+    "paidOn": "2026-05-08",
+    "accountFingerprint": "8421051c9bbbc79c"
+  },
+  {
+    "id": "pb-0215",
+    "vendorId": "v-northgate",
+    "invoiceNumber": "NLR-8582",
+    "invoiceDate": "2026-04-30",
+    "amountCents": 35553,
+    "poId": null,
+    "paidOn": "2026-05-15",
+    "accountFingerprint": "8421051c9bbbc79c"
+  },
+  {
+    "id": "pb-0216",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3841",
+    "invoiceDate": "2026-05-01",
+    "amountCents": 14087,
+    "poId": null,
+    "paidOn": "2026-05-29",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0217",
+    "vendorId": "v-kestrel",
+    "invoiceNumber": "K-44579",
+    "invoiceDate": "2026-05-01",
+    "amountCents": 30990,
+    "poId": null,
+    "paidOn": "2026-05-15",
+    "accountFingerprint": "21ac6da7a21a7147"
+  },
+  {
+    "id": "pb-0218",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54405",
+    "invoiceDate": "2026-05-01",
+    "amountCents": 24035,
+    "poId": null,
+    "paidOn": "2026-05-15",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0219",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-3840",
+    "invoiceDate": "2026-05-01",
+    "amountCents": 177400,
+    "poId": null,
+    "paidOn": "2026-05-29",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0220",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14607",
+    "invoiceDate": "2026-05-04",
+    "amountCents": 23766,
+    "poId": null,
+    "paidOn": "2026-05-15",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0221",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-59527",
+    "invoiceDate": "2026-05-04",
+    "amountCents": 147650,
+    "poId": null,
+    "paidOn": "2026-05-29",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0222",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18939",
+    "invoiceDate": "2026-05-05",
+    "amountCents": 309600,
+    "poId": "PO-1025",
+    "paidOn": "2026-05-29",
+    "accountFingerprint": "a332aace4aa0d8d1",
+    "lines": [
+      {
+        "sku": "HM-HP36",
+        "qty": 1,
+        "unitPriceCents": 289000
+      },
+      {
+        "sku": "HM-LS35",
+        "qty": 1,
+        "unitPriceCents": 14200
+      },
+      {
+        "sku": "HM-PAD32",
+        "qty": 1,
+        "unitPriceCents": 6400
+      }
+    ]
+  },
+  {
+    "id": "pb-0223",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-40552",
+    "invoiceDate": "2026-05-05",
+    "amountCents": 19570,
+    "poId": null,
+    "paidOn": "2026-05-29",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0224",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-26907",
+    "invoiceDate": "2026-05-05",
+    "amountCents": 32289,
+    "poId": null,
+    "paidOn": "2026-05-22",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0225",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-26908",
+    "invoiceDate": "2026-05-05",
+    "amountCents": 41753,
+    "poId": null,
+    "paidOn": "2026-05-22",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0226",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-40560",
+    "invoiceDate": "2026-05-06",
+    "amountCents": 2970,
+    "poId": null,
+    "paidOn": "2026-06-05",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0227",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54422",
+    "invoiceDate": "2026-05-06",
+    "amountCents": 39345,
+    "poId": null,
+    "paidOn": "2026-05-15",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0228",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-3853",
+    "invoiceDate": "2026-05-06",
+    "amountCents": 98600,
+    "poId": null,
+    "paidOn": "2026-06-05",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0229",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-18959",
+    "invoiceDate": "2026-05-07",
+    "amountCents": 344400,
+    "poId": null,
+    "paidOn": "2026-06-05",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0230",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3846",
+    "invoiceDate": "2026-05-07",
+    "amountCents": 30309,
+    "poId": null,
+    "paidOn": "2026-06-05",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0231",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7599",
+    "invoiceDate": "2026-05-07",
+    "amountCents": 42925,
+    "poId": null,
+    "paidOn": "2026-05-22",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0232",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-74853",
+    "invoiceDate": "2026-05-08",
+    "amountCents": 27617,
+    "poId": null,
+    "paidOn": "2026-06-05",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0233",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54429",
+    "invoiceDate": "2026-05-08",
+    "amountCents": 14895,
+    "poId": null,
+    "paidOn": "2026-05-22",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0234",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-29887",
+    "invoiceDate": "2026-05-08",
+    "amountCents": 3400,
+    "poId": null,
+    "paidOn": "2026-06-05",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0235",
+    "vendorId": "v-tinwhistle",
+    "invoiceNumber": "TWS-8159",
+    "invoiceDate": "2026-05-10",
+    "amountCents": 35418,
+    "poId": null,
+    "paidOn": "2026-05-22",
+    "accountFingerprint": "8d095479c480b66c"
+  },
+  {
+    "id": "pb-0236",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14637",
+    "invoiceDate": "2026-05-11",
+    "amountCents": 22787,
+    "poId": null,
+    "paidOn": "2026-05-22",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0237",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-85462",
+    "invoiceDate": "2026-05-13",
+    "amountCents": 896200,
+    "poId": null,
+    "paidOn": "2026-06-12",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0238",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-40608",
+    "invoiceDate": "2026-05-14",
+    "amountCents": 15920,
+    "poId": null,
+    "paidOn": "2026-06-12",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0239",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5373",
+    "invoiceDate": "2026-05-14",
+    "amountCents": 109100,
+    "poId": null,
+    "paidOn": "2026-06-12",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0240",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54449",
+    "invoiceDate": "2026-05-14",
+    "amountCents": 18345,
+    "poId": null,
+    "paidOn": "2026-05-29",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0241",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19032",
+    "invoiceDate": "2026-05-15",
+    "amountCents": 202400,
+    "poId": null,
+    "paidOn": "2026-06-12",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0242",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14666",
+    "invoiceDate": "2026-05-18",
+    "amountCents": 23921,
+    "poId": null,
+    "paidOn": "2026-05-29",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0243",
+    "vendorId": "v-sablecrest",
+    "invoiceNumber": "SIS-7515",
+    "invoiceDate": "2026-05-18",
+    "amountCents": 25800,
+    "poId": null,
+    "paidOn": "2026-06-12",
+    "accountFingerprint": "7890276bef45db49"
+  },
+  {
+    "id": "pb-0244",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19068",
+    "invoiceDate": "2026-05-19",
+    "amountCents": 425400,
+    "poId": null,
+    "paidOn": "2026-06-12",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0245",
+    "vendorId": "v-windlass",
+    "invoiceNumber": "W-1124",
+    "invoiceDate": "2026-05-20",
+    "amountCents": 233500,
+    "poId": "PO-1026",
+    "paidOn": "2026-05-29",
+    "accountFingerprint": "a2af0210d4171811",
+    "lines": [
+      {
+        "sku": "WCR-CRANE35",
+        "qty": 5,
+        "unitPriceCents": 24500
+      },
+      {
+        "sku": "WCR-RIGGER",
+        "qty": 8,
+        "unitPriceCents": 9500
+      },
+      {
+        "sku": "WCR-MOB",
+        "qty": 1,
+        "unitPriceCents": 35000
+      }
+    ]
+  },
+  {
+    "id": "pb-0246",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-40644",
+    "invoiceDate": "2026-05-20",
+    "amountCents": 49350,
+    "poId": null,
+    "paidOn": "2026-06-19",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0247",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19078",
+    "invoiceDate": "2026-05-20",
+    "amountCents": 354400,
+    "poId": null,
+    "paidOn": "2026-06-19",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0248",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-59593",
+    "invoiceDate": "2026-05-20",
+    "amountCents": 47400,
+    "poId": null,
+    "paidOn": "2026-06-19",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0249",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-3892",
+    "invoiceDate": "2026-05-21",
+    "amountCents": 133200,
+    "poId": null,
+    "paidOn": "2026-06-19",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0250",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7613",
+    "invoiceDate": "2026-05-21",
+    "amountCents": 38325,
+    "poId": null,
+    "paidOn": "2026-06-05",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0251",
+    "vendorId": "v-northgate",
+    "invoiceNumber": "NLR-8626",
+    "invoiceDate": "2026-05-22",
+    "amountCents": 42257,
+    "poId": null,
+    "paidOn": "2026-06-05",
+    "accountFingerprint": "8421051c9bbbc79c"
+  },
+  {
+    "id": "pb-0252",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14694",
+    "invoiceDate": "2026-05-25",
+    "amountCents": 22666,
+    "poId": null,
+    "paidOn": "2026-06-05",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0253",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19132",
+    "invoiceDate": "2026-05-26",
+    "amountCents": 103600,
+    "poId": null,
+    "paidOn": "2026-06-19",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0254",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54487",
+    "invoiceDate": "2026-05-26",
+    "amountCents": 222700,
+    "poId": null,
+    "paidOn": "2026-06-05",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0255",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19143",
+    "invoiceDate": "2026-05-27",
+    "amountCents": 303200,
+    "poId": null,
+    "paidOn": "2026-06-26",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0256",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-40692",
+    "invoiceDate": "2026-05-28",
+    "amountCents": 13800,
+    "poId": null,
+    "paidOn": "2026-06-26",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0257",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3863",
+    "invoiceDate": "2026-05-28",
+    "amountCents": 15326,
+    "poId": null,
+    "paidOn": "2026-06-26",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0258",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54493",
+    "invoiceDate": "2026-05-28",
+    "amountCents": 29785,
+    "poId": null,
+    "paidOn": "2026-06-12",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0259",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-85729",
+    "invoiceDate": "2026-06-01",
+    "amountCents": 442450,
+    "poId": null,
+    "paidOn": "2026-06-26",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0260",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14723",
+    "invoiceDate": "2026-06-01",
+    "amountCents": 25863,
+    "poId": null,
+    "paidOn": "2026-06-12",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0261",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19189",
+    "invoiceDate": "2026-06-01",
+    "amountCents": 312400,
+    "poId": null,
+    "paidOn": "2026-06-26",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0262",
+    "vendorId": "v-kestrel",
+    "invoiceNumber": "K-45200",
+    "invoiceDate": "2026-06-01",
+    "amountCents": 31920,
+    "poId": null,
+    "paidOn": "2026-06-19",
+    "accountFingerprint": "21ac6da7a21a7147"
+  },
+  {
+    "id": "pb-0263",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5386",
+    "invoiceDate": "2026-06-01",
+    "amountCents": 34400,
+    "poId": null,
+    "paidOn": "2026-06-26",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0264",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-85759",
+    "invoiceDate": "2026-06-03",
+    "amountCents": 280700,
+    "poId": null,
+    "paidOn": "2026-07-03",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0265",
+    "vendorId": "v-silverbirch",
+    "invoiceNumber": "SB-31575",
+    "invoiceDate": "2026-06-03",
+    "amountCents": 18081,
+    "poId": null,
+    "paidOn": "2026-07-03",
+    "accountFingerprint": "880adfb2924ebd60"
+  },
+  {
+    "id": "pb-0266",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-85773",
+    "invoiceDate": "2026-06-04",
+    "amountCents": 535400,
+    "poId": null,
+    "paidOn": "2026-07-03",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0267",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7627",
+    "invoiceDate": "2026-06-04",
+    "amountCents": 41400,
+    "poId": null,
+    "paidOn": "2026-06-19",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0268",
+    "vendorId": "v-copperwick",
+    "invoiceNumber": "CWC-20811",
+    "invoiceDate": "2026-06-05",
+    "amountCents": 123600,
+    "poId": null,
+    "paidOn": "2026-07-03",
+    "accountFingerprint": "e231c435c37ba1d6"
+  },
+  {
+    "id": "pb-0269",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-75134",
+    "invoiceDate": "2026-06-05",
+    "amountCents": 27670,
+    "poId": null,
+    "paidOn": "2026-07-03",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0270",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5389",
+    "invoiceDate": "2026-06-05",
+    "amountCents": 84550,
+    "poId": null,
+    "paidOn": "2026-07-03",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0271",
+    "vendorId": "v-northgate",
+    "invoiceNumber": "NLR-8656",
+    "invoiceDate": "2026-06-05",
+    "amountCents": 31263,
+    "poId": null,
+    "paidOn": "2026-06-19",
+    "accountFingerprint": "8421051c9bbbc79c"
+  },
+  {
+    "id": "pb-0272",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-27528",
+    "invoiceDate": "2026-06-05",
+    "amountCents": 37857,
+    "poId": null,
+    "paidOn": "2026-06-19",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0273",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-27529",
+    "invoiceDate": "2026-06-05",
+    "amountCents": 40530,
+    "poId": null,
+    "paidOn": "2026-06-19",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0274",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14753",
+    "invoiceDate": "2026-06-08",
+    "amountCents": 18456,
+    "poId": null,
+    "paidOn": "2026-06-19",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0275",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5391",
+    "invoiceDate": "2026-06-08",
+    "amountCents": 116950,
+    "poId": null,
+    "paidOn": "2026-07-03",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0276",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54527",
+    "invoiceDate": "2026-06-08",
+    "amountCents": 32945,
+    "poId": null,
+    "paidOn": "2026-06-19",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0277",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3873",
+    "invoiceDate": "2026-06-09",
+    "amountCents": 36417,
+    "poId": null,
+    "paidOn": "2026-07-03",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0278",
+    "vendorId": "v-northgate",
+    "invoiceNumber": "NLR-8665",
+    "invoiceDate": "2026-06-09",
+    "amountCents": 43865,
+    "poId": null,
+    "paidOn": "2026-06-19",
+    "accountFingerprint": "8421051c9bbbc79c"
+  },
+  {
+    "id": "pb-0279",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-3942",
+    "invoiceDate": "2026-06-09",
+    "amountCents": 186700,
+    "poId": null,
+    "paidOn": "2026-07-03",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0280",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-59677",
+    "invoiceDate": "2026-06-10",
+    "amountCents": 22200,
+    "poId": null,
+    "paidOn": "2026-07-10",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0281",
+    "vendorId": "v-tinwhistle",
+    "invoiceNumber": "TWS-8253",
+    "invoiceDate": "2026-06-10",
+    "amountCents": 34172,
+    "poId": null,
+    "paidOn": "2026-06-19",
+    "accountFingerprint": "8d095479c480b66c"
+  },
+  {
+    "id": "pb-0282",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3875",
+    "invoiceDate": "2026-06-11",
+    "amountCents": 27091,
+    "poId": null,
+    "paidOn": "2026-07-10",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0283",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54538",
+    "invoiceDate": "2026-06-11",
+    "amountCents": 44535,
+    "poId": null,
+    "paidOn": "2026-06-26",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0284",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-85886",
+    "invoiceDate": "2026-06-12",
+    "amountCents": 160100,
+    "poId": null,
+    "paidOn": "2026-07-10",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0285",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-40782",
+    "invoiceDate": "2026-06-12",
+    "amountCents": 25425,
+    "poId": null,
+    "paidOn": "2026-07-10",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0286",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14782",
+    "invoiceDate": "2026-06-15",
+    "amountCents": 20398,
+    "poId": null,
+    "paidOn": "2026-06-26",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0287",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19316",
+    "invoiceDate": "2026-06-15",
+    "amountCents": 258400,
+    "poId": null,
+    "paidOn": "2026-07-10",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0288",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19335",
+    "invoiceDate": "2026-06-17",
+    "amountCents": 156200,
+    "poId": null,
+    "paidOn": "2026-07-17",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0289",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7641",
+    "invoiceDate": "2026-06-18",
+    "amountCents": 40825,
+    "poId": null,
+    "paidOn": "2026-07-03",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0290",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19354",
+    "invoiceDate": "2026-06-19",
+    "amountCents": 202400,
+    "poId": null,
+    "paidOn": "2026-07-17",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0291",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3881",
+    "invoiceDate": "2026-06-19",
+    "amountCents": 29456,
+    "poId": null,
+    "paidOn": "2026-07-17",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0292",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5399",
+    "invoiceDate": "2026-06-19",
+    "amountCents": 54185,
+    "poId": null,
+    "paidOn": "2026-07-17",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0293",
+    "vendorId": "v-silverbirch",
+    "invoiceNumber": "SB-31704",
+    "invoiceDate": "2026-06-19",
+    "amountCents": 34358,
+    "poId": null,
+    "paidOn": "2026-07-17",
+    "accountFingerprint": "880adfb2924ebd60"
+  },
+  {
+    "id": "pb-0294",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86027",
+    "invoiceDate": "2026-06-22",
+    "amountCents": 54150,
+    "poId": null,
+    "paidOn": "2026-07-17",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0295",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14811",
+    "invoiceDate": "2026-06-22",
+    "amountCents": 20604,
+    "poId": null,
+    "paidOn": "2026-07-03",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0296",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19381",
+    "invoiceDate": "2026-06-22",
+    "amountCents": 317400,
+    "poId": null,
+    "paidOn": "2026-07-17",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0297",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-29978",
+    "invoiceDate": "2026-06-22",
+    "amountCents": 52600,
+    "poId": null,
+    "paidOn": "2026-07-17",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0298",
+    "vendorId": "v-copperwick",
+    "invoiceNumber": "CWC-20838",
+    "invoiceDate": "2026-06-23",
+    "amountCents": 235800,
+    "poId": "PO-1027",
+    "paidOn": "2026-07-17",
+    "accountFingerprint": "e231c435c37ba1d6",
+    "lines": [
+      {
+        "sku": "CWC-ZP3",
+        "qty": 2,
+        "unitPriceCents": 41200
+      },
+      {
+        "sku": "CWC-ZD8",
+        "qty": 6,
+        "unitPriceCents": 11800
+      },
+      {
+        "sku": "CWC-T900W",
+        "qty": 4,
+        "unitPriceCents": 16800
+      },
+      {
+        "sku": "CWC-RS",
+        "qty": 4,
+        "unitPriceCents": 3850
+      }
+    ]
+  },
+  {
+    "id": "pb-0299",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86042",
+    "invoiceDate": "2026-06-23",
+    "amountCents": 144400,
+    "poId": null,
+    "paidOn": "2026-07-17",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0300",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-40855",
+    "invoiceDate": "2026-06-24",
+    "amountCents": 49420,
+    "poId": null,
+    "paidOn": "2026-07-24",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0301",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-59734",
+    "invoiceDate": "2026-06-24",
+    "amountCents": 34000,
+    "poId": null,
+    "paidOn": "2026-07-24",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0302",
+    "vendorId": "v-silverbirch",
+    "invoiceNumber": "SB-31746",
+    "invoiceDate": "2026-06-24",
+    "amountCents": 9063,
+    "poId": null,
+    "paidOn": "2026-07-24",
+    "accountFingerprint": "880adfb2924ebd60"
+  },
+  {
+    "id": "pb-0303",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86070",
+    "invoiceDate": "2026-06-25",
+    "amountCents": 273300,
+    "poId": null,
+    "paidOn": "2026-07-24",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0304",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-75334",
+    "invoiceDate": "2026-06-25",
+    "amountCents": 6220,
+    "poId": null,
+    "paidOn": "2026-07-24",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0305",
+    "vendorId": "v-gristmill",
+    "invoiceNumber": "GP-1220",
+    "invoiceDate": "2026-06-25",
+    "amountCents": 30888,
+    "poId": null,
+    "paidOn": "2026-07-24",
+    "accountFingerprint": "6d2f0e5acd308d2f"
+  },
+  {
+    "id": "pb-0306",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19410",
+    "invoiceDate": "2026-06-25",
+    "amountCents": 298200,
+    "poId": null,
+    "paidOn": "2026-07-24",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0307",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3887",
+    "invoiceDate": "2026-06-26",
+    "amountCents": 16817,
+    "poId": null,
+    "paidOn": "2026-07-24",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0308",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54583",
+    "invoiceDate": "2026-06-26",
+    "amountCents": 14895,
+    "poId": null,
+    "paidOn": "2026-07-10",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0309",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14841",
+    "invoiceDate": "2026-06-29",
+    "amountCents": 25056,
+    "poId": null,
+    "paidOn": "2026-07-10",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0310",
+    "vendorId": "v-gristmill",
+    "invoiceNumber": "GP-1222",
+    "invoiceDate": "2026-06-29",
+    "amountCents": 30888,
+    "poId": null,
+    "paidOn": "2026-07-24",
+    "accountFingerprint": "6d2f0e5acd308d2f"
+  },
+  {
+    "id": "pb-0311",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86140",
+    "invoiceDate": "2026-06-30",
+    "amountCents": 292200,
+    "poId": null,
+    "paidOn": "2026-07-24",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0312",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19456",
+    "invoiceDate": "2026-06-30",
+    "amountCents": 298000,
+    "poId": null,
+    "paidOn": "2026-07-24",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0313",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86156",
+    "invoiceDate": "2026-07-01",
+    "amountCents": 3950,
+    "poId": null,
+    "paidOn": "2026-07-31",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0314",
+    "vendorId": "v-kestrel",
+    "invoiceNumber": "K-45801",
+    "invoiceDate": "2026-07-01",
+    "amountCents": 31676,
+    "poId": null,
+    "paidOn": "2026-07-17",
+    "accountFingerprint": "21ac6da7a21a7147"
+  },
+  {
+    "id": "pb-0315",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-59763",
+    "invoiceDate": "2026-07-01",
+    "amountCents": 162200,
+    "poId": null,
+    "paidOn": "2026-07-31",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0316",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-29996",
+    "invoiceDate": "2026-07-01",
+    "amountCents": 9760,
+    "poId": null,
+    "paidOn": "2026-07-31",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0317",
+    "vendorId": "v-gristmill",
+    "invoiceNumber": "GP-1223",
+    "invoiceDate": "2026-07-02",
+    "amountCents": 45903,
+    "poId": null,
+    "paidOn": "2026-07-31",
+    "accountFingerprint": "6d2f0e5acd308d2f"
+  },
+  {
+    "id": "pb-0318",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19476",
+    "invoiceDate": "2026-07-02",
+    "amountCents": 376400,
+    "poId": null,
+    "paidOn": "2026-07-31",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0319",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54603",
+    "invoiceDate": "2026-07-02",
+    "amountCents": 45395,
+    "poId": null,
+    "paidOn": "2026-07-17",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0320",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7655",
+    "invoiceDate": "2026-07-02",
+    "amountCents": 40675,
+    "poId": null,
+    "paidOn": "2026-07-17",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0321",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86185",
+    "invoiceDate": "2026-07-03",
+    "amountCents": 32700,
+    "poId": null,
+    "paidOn": "2026-07-31",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0322",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19487",
+    "invoiceDate": "2026-07-03",
+    "amountCents": 307000,
+    "poId": null,
+    "paidOn": "2026-07-31",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0323",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-28131",
+    "invoiceDate": "2026-07-05",
+    "amountCents": 38972,
+    "poId": null,
+    "paidOn": "2026-07-24",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0324",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-28133",
+    "invoiceDate": "2026-07-05",
+    "amountCents": 36864,
+    "poId": null,
+    "paidOn": "2026-07-24",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0325",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14871",
+    "invoiceDate": "2026-07-06",
+    "amountCents": 21549,
+    "poId": null,
+    "paidOn": "2026-07-17",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0326",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19515",
+    "invoiceDate": "2026-07-06",
+    "amountCents": 160000,
+    "poId": null,
+    "paidOn": "2026-07-31",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0327",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-40952",
+    "invoiceDate": "2026-07-10",
+    "amountCents": 40340,
+    "poId": null,
+    "paidOn": "2026-08-07",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0328",
+    "vendorId": "v-tinwhistle",
+    "invoiceNumber": "TWS-8344",
+    "invoiceDate": "2026-07-10",
+    "amountCents": 35206,
+    "poId": null,
+    "paidOn": "2026-07-24",
+    "accountFingerprint": "8d095479c480b66c"
+  },
+  {
+    "id": "pb-0329",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14900",
+    "invoiceDate": "2026-07-13",
+    "amountCents": 22752,
+    "poId": null,
+    "paidOn": "2026-07-24",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0330",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19578",
+    "invoiceDate": "2026-07-13",
+    "amountCents": 406000,
+    "poId": null,
+    "paidOn": "2026-08-07",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0331",
+    "vendorId": "v-gristmill",
+    "invoiceNumber": "GP-1228",
+    "invoiceDate": "2026-07-14",
+    "amountCents": 25311,
+    "poId": null,
+    "paidOn": "2026-08-07",
+    "accountFingerprint": "6d2f0e5acd308d2f"
+  },
+  {
+    "id": "pb-0332",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86354",
+    "invoiceDate": "2026-07-15",
+    "amountCents": 267700,
+    "poId": null,
+    "paidOn": "2026-08-14",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0333",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-75536",
+    "invoiceDate": "2026-07-15",
+    "amountCents": 42063,
+    "poId": null,
+    "paidOn": "2026-08-14",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0334",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19596",
+    "invoiceDate": "2026-07-15",
+    "amountCents": 592200,
+    "poId": null,
+    "paidOn": "2026-08-14",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0335",
+    "vendorId": "v-silverbirch",
+    "invoiceNumber": "SB-31923",
+    "invoiceDate": "2026-07-16",
+    "amountCents": 11760,
+    "poId": null,
+    "paidOn": "2026-08-14",
+    "accountFingerprint": "880adfb2924ebd60"
+  },
+  {
+    "id": "pb-0336",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7669",
+    "invoiceDate": "2026-07-16",
+    "amountCents": 40275,
+    "poId": null,
+    "paidOn": "2026-07-31",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0337",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86384",
+    "invoiceDate": "2026-07-17",
+    "amountCents": 155700,
+    "poId": null,
+    "paidOn": "2026-08-14",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0338",
+    "vendorId": "v-silverbirch",
+    "invoiceNumber": "SB-31932",
+    "invoiceDate": "2026-07-17",
+    "amountCents": 30316,
+    "poId": null,
+    "paidOn": "2026-08-14",
+    "accountFingerprint": "880adfb2924ebd60"
+  },
+  {
+    "id": "pb-0339",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14929",
+    "invoiceDate": "2026-07-20",
+    "amountCents": 24987,
+    "poId": null,
+    "paidOn": "2026-07-31",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0340",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-4046",
+    "invoiceDate": "2026-07-20",
+    "amountCents": 152800,
+    "poId": null,
+    "paidOn": "2026-08-14",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0341",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86441",
+    "invoiceDate": "2026-07-21",
+    "amountCents": 146100,
+    "poId": null,
+    "paidOn": "2026-08-14",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0342",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19650",
+    "invoiceDate": "2026-07-21",
+    "amountCents": 160000,
+    "poId": null,
+    "paidOn": "2026-08-14",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0343",
+    "vendorId": "v-silverbirch",
+    "invoiceNumber": "SB-31974",
+    "invoiceDate": "2026-07-22",
+    "amountCents": 12573,
+    "poId": null,
+    "paidOn": "2026-08-21",
+    "accountFingerprint": "880adfb2924ebd60"
+  },
+  {
+    "id": "pb-0344",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86471",
+    "invoiceDate": "2026-07-23",
+    "amountCents": 12400,
+    "poId": null,
+    "paidOn": "2026-08-21",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0345",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19668",
+    "invoiceDate": "2026-07-23",
+    "amountCents": 148400,
+    "poId": null,
+    "paidOn": "2026-08-21",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0346",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86486",
+    "invoiceDate": "2026-07-24",
+    "amountCents": 282600,
+    "poId": null,
+    "paidOn": "2026-08-21",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0347",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14958",
+    "invoiceDate": "2026-07-27",
+    "amountCents": 21515,
+    "poId": null,
+    "paidOn": "2026-08-07",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0348",
+    "vendorId": "v-northgate",
+    "invoiceNumber": "NLR-8761",
+    "invoiceDate": "2026-07-27",
+    "amountCents": 32872,
+    "poId": null,
+    "paidOn": "2026-08-07",
+    "accountFingerprint": "8421051c9bbbc79c"
+  },
+  {
+    "id": "pb-0349",
+    "vendorId": "v-tallgrass",
+    "invoiceNumber": "TFS-10031",
+    "invoiceDate": "2026-07-28",
+    "amountCents": 114960,
+    "poId": "PO-1028",
+    "paidOn": "2026-08-21",
+    "accountFingerprint": "108bcd6fb515494d",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qty": 9,
+        "unitPriceCents": 5400
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qty": 8,
+        "unitPriceCents": 6000
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qty": 3,
+        "unitPriceCents": 4920
+      },
+      {
+        "sku": "TFS-20255",
+        "qty": 1,
+        "unitPriceCents": 3600
+      }
+    ]
+  },
+  {
+    "id": "pb-0350",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-41060",
+    "invoiceDate": "2026-07-28",
+    "amountCents": 20520,
+    "poId": null,
+    "paidOn": "2026-08-21",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0351",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3913",
+    "invoiceDate": "2026-07-28",
+    "amountCents": 25960,
+    "poId": null,
+    "paidOn": "2026-08-21",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0352",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86557",
+    "invoiceDate": "2026-07-29",
+    "amountCents": 140450,
+    "poId": null,
+    "paidOn": "2026-08-28",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0353",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-75677",
+    "invoiceDate": "2026-07-29",
+    "amountCents": 26882,
+    "poId": null,
+    "paidOn": "2026-08-28",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0354",
+    "vendorId": "v-northgate",
+    "invoiceNumber": "NLR-8767",
+    "invoiceDate": "2026-07-29",
+    "amountCents": 40112,
+    "poId": null,
+    "paidOn": "2026-08-07",
+    "accountFingerprint": "8421051c9bbbc79c"
+  },
+  {
+    "id": "pb-0355",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19733",
+    "invoiceDate": "2026-07-30",
+    "amountCents": 592200,
+    "poId": null,
+    "paidOn": "2026-08-28",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0356",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7683",
+    "invoiceDate": "2026-07-30",
+    "amountCents": 38700,
+    "poId": null,
+    "paidOn": "2026-08-14",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0357",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86587",
+    "invoiceDate": "2026-07-31",
+    "amountCents": 160100,
+    "poId": null,
+    "paidOn": "2026-08-28",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0358",
+    "vendorId": "v-kestrel",
+    "invoiceNumber": "K-46423",
+    "invoiceDate": "2026-08-01",
+    "amountCents": 30919,
+    "poId": null,
+    "paidOn": "2026-08-21",
+    "accountFingerprint": "21ac6da7a21a7147"
+  },
+  {
+    "id": "pb-0359",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-14988",
+    "invoiceDate": "2026-08-03",
+    "amountCents": 18301,
+    "poId": null,
+    "paidOn": "2026-08-14",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0360",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54701",
+    "invoiceDate": "2026-08-03",
+    "amountCents": 32885,
+    "poId": null,
+    "paidOn": "2026-08-14",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0361",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86643",
+    "invoiceDate": "2026-08-04",
+    "amountCents": 38400,
+    "poId": null,
+    "paidOn": "2026-08-28",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0362",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19778",
+    "invoiceDate": "2026-08-04",
+    "amountCents": 212700,
+    "poId": null,
+    "paidOn": "2026-08-28",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0363",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-75749",
+    "invoiceDate": "2026-08-05",
+    "amountCents": 7942,
+    "poId": null,
+    "paidOn": "2026-09-04",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0364",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-30066",
+    "invoiceDate": "2026-08-05",
+    "amountCents": 29310,
+    "poId": null,
+    "paidOn": "2026-09-04",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0365",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-28755",
+    "invoiceDate": "2026-08-05",
+    "amountCents": 40083,
+    "poId": null,
+    "paidOn": "2026-08-21",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0366",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-28756",
+    "invoiceDate": "2026-08-05",
+    "amountCents": 43470,
+    "poId": null,
+    "paidOn": "2026-08-21",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0367",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19797",
+    "invoiceDate": "2026-08-06",
+    "amountCents": 243900,
+    "poId": null,
+    "paidOn": "2026-09-04",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0368",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86685",
+    "invoiceDate": "2026-08-07",
+    "amountCents": 883200,
+    "poId": null,
+    "paidOn": "2026-09-04",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0369",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86728",
+    "invoiceDate": "2026-08-10",
+    "amountCents": 285400,
+    "poId": null,
+    "paidOn": "2026-09-04",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0370",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-15017",
+    "invoiceDate": "2026-08-10",
+    "amountCents": 18146,
+    "poId": null,
+    "paidOn": "2026-08-21",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0371",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-41138",
+    "invoiceDate": "2026-08-10",
+    "amountCents": 44600,
+    "poId": null,
+    "paidOn": "2026-09-04",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0372",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3923",
+    "invoiceDate": "2026-08-10",
+    "amountCents": 9642,
+    "poId": null,
+    "paidOn": "2026-09-04",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0373",
+    "vendorId": "v-tinwhistle",
+    "invoiceNumber": "TWS-8438",
+    "invoiceDate": "2026-08-10",
+    "amountCents": 35480,
+    "poId": null,
+    "paidOn": "2026-08-21",
+    "accountFingerprint": "8d095479c480b66c"
+  },
+  {
+    "id": "pb-0374",
+    "vendorId": "v-tallgrass",
+    "invoiceNumber": "TFS-10075",
+    "invoiceDate": "2026-08-11",
+    "amountCents": 92520,
+    "poId": "PO-1028",
+    "paidOn": "2026-09-04",
+    "accountFingerprint": "108bcd6fb515494d",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qty": 6,
+        "unitPriceCents": 5400
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qty": 8,
+        "unitPriceCents": 6000
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qty": 1,
+        "unitPriceCents": 4920
+      },
+      {
+        "sku": "TFS-20255",
+        "qty": 2,
+        "unitPriceCents": 3600
+      }
+    ]
+  },
+  {
+    "id": "pb-0375",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86743",
+    "invoiceDate": "2026-08-11",
+    "amountCents": 282600,
+    "poId": null,
+    "paidOn": "2026-09-04",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0376",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86757",
+    "invoiceDate": "2026-08-12",
+    "amountCents": 39400,
+    "poId": null,
+    "paidOn": "2026-09-11",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0377",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54729",
+    "invoiceDate": "2026-08-12",
+    "amountCents": 36195,
+    "poId": null,
+    "paidOn": "2026-08-21",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0378",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-30080",
+    "invoiceDate": "2026-08-12",
+    "amountCents": 42400,
+    "poId": null,
+    "paidOn": "2026-09-11",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0379",
+    "vendorId": "v-silverbirch",
+    "invoiceNumber": "SB-32144",
+    "invoiceDate": "2026-08-12",
+    "amountCents": 9985,
+    "poId": null,
+    "paidOn": "2026-09-11",
+    "accountFingerprint": "880adfb2924ebd60"
+  },
+  {
+    "id": "pb-0380",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86771",
+    "invoiceDate": "2026-08-13",
+    "amountCents": 7900,
+    "poId": null,
+    "paidOn": "2026-09-11",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0381",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-59935",
+    "invoiceDate": "2026-08-13",
+    "amountCents": 68800,
+    "poId": null,
+    "paidOn": "2026-09-11",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0382",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7697",
+    "invoiceDate": "2026-08-13",
+    "amountCents": 41250,
+    "poId": null,
+    "paidOn": "2026-08-28",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0383",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19869",
+    "invoiceDate": "2026-08-14",
+    "amountCents": 296800,
+    "poId": null,
+    "paidOn": "2026-09-11",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0384",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5438",
+    "invoiceDate": "2026-08-14",
+    "amountCents": 53600,
+    "poId": null,
+    "paidOn": "2026-09-11",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0385",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-15047",
+    "invoiceDate": "2026-08-17",
+    "amountCents": 23870,
+    "poId": null,
+    "paidOn": "2026-08-28",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0386",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54745",
+    "invoiceDate": "2026-08-17",
+    "amountCents": 14895,
+    "poId": null,
+    "paidOn": "2026-08-28",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0387",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3929",
+    "invoiceDate": "2026-08-18",
+    "amountCents": 11830,
+    "poId": null,
+    "paidOn": "2026-09-11",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0388",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-59955",
+    "invoiceDate": "2026-08-18",
+    "amountCents": 56400,
+    "poId": null,
+    "paidOn": "2026-09-11",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0389",
+    "vendorId": "v-copperwick",
+    "invoiceNumber": "CWC-20924",
+    "invoiceDate": "2026-08-19",
+    "amountCents": 23600,
+    "poId": null,
+    "paidOn": "2026-09-18",
+    "accountFingerprint": "e231c435c37ba1d6"
+  },
+  {
+    "id": "pb-0390",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3930",
+    "invoiceDate": "2026-08-19",
+    "amountCents": 9106,
+    "poId": null,
+    "paidOn": "2026-09-18",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0391",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54753",
+    "invoiceDate": "2026-08-19",
+    "amountCents": 27695,
+    "poId": null,
+    "paidOn": "2026-08-28",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0392",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86871",
+    "invoiceDate": "2026-08-20",
+    "amountCents": 884900,
+    "poId": null,
+    "paidOn": "2026-09-18",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0393",
+    "vendorId": "v-copperwick",
+    "invoiceNumber": "CWC-20926",
+    "invoiceDate": "2026-08-20",
+    "amountCents": 168750,
+    "poId": null,
+    "paidOn": "2026-09-18",
+    "accountFingerprint": "e231c435c37ba1d6"
+  },
+  {
+    "id": "pb-0394",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19925",
+    "invoiceDate": "2026-08-20",
+    "amountCents": 244800,
+    "poId": null,
+    "paidOn": "2026-09-18",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0395",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86885",
+    "invoiceDate": "2026-08-21",
+    "amountCents": 457700,
+    "poId": null,
+    "paidOn": "2026-09-18",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0396",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-15076",
+    "invoiceDate": "2026-08-24",
+    "amountCents": 23852,
+    "poId": null,
+    "paidOn": "2026-09-04",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0397",
+    "vendorId": "v-tallgrass",
+    "invoiceNumber": "TFS-10117",
+    "invoiceDate": "2026-08-25",
+    "amountCents": 95820,
+    "poId": "PO-1028",
+    "paidOn": "2026-09-18",
+    "accountFingerprint": "108bcd6fb515494d",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qty": 8,
+        "unitPriceCents": 5400
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qty": 7,
+        "unitPriceCents": 6000
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qty": 1,
+        "unitPriceCents": 4920
+      },
+      {
+        "sku": "TFS-16254",
+        "qty": 2,
+        "unitPriceCents": 2850
+      }
+    ]
+  },
+  {
+    "id": "pb-0398",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-41228",
+    "invoiceDate": "2026-08-25",
+    "amountCents": 95670,
+    "poId": "PO-1029",
+    "paidOn": "2026-09-18",
+    "accountFingerprint": "d2d6039d961ef62c",
+    "lines": [
+      {
+        "sku": "BES-NM122",
+        "qty": 4,
+        "unitPriceCents": 11800
+      },
+      {
+        "sku": "BES-DSC30F",
+        "qty": 4,
+        "unitPriceCents": 4600
+      },
+      {
+        "sku": "BES-WHIP34",
+        "qty": 6,
+        "unitPriceCents": 1680
+      },
+      {
+        "sku": "BES-BRK30",
+        "qty": 4,
+        "unitPriceCents": 2150
+      },
+      {
+        "sku": "BES-CONT30",
+        "qty": 2,
+        "unitPriceCents": 1825
+      },
+      {
+        "sku": "BES-CAP455",
+        "qty": 6,
+        "unitPriceCents": 1290
+      }
+    ]
+  },
+  {
+    "id": "pb-0399",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19979",
+    "invoiceDate": "2026-08-26",
+    "amountCents": 186400,
+    "poId": null,
+    "paidOn": "2026-09-25",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0400",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-59988",
+    "invoiceDate": "2026-08-26",
+    "amountCents": 77800,
+    "poId": null,
+    "paidOn": "2026-09-25",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0401",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-86970",
+    "invoiceDate": "2026-08-27",
+    "amountCents": 280250,
+    "poId": null,
+    "paidOn": "2026-09-25",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0402",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-19989",
+    "invoiceDate": "2026-08-27",
+    "amountCents": 207500,
+    "poId": null,
+    "paidOn": "2026-09-25",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0403",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7711",
+    "invoiceDate": "2026-08-27",
+    "amountCents": 40750,
+    "poId": null,
+    "paidOn": "2026-09-11",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0404",
+    "vendorId": "v-northgate",
+    "invoiceNumber": "NLR-8827",
+    "invoiceDate": "2026-08-28",
+    "amountCents": 27027,
+    "poId": null,
+    "paidOn": "2026-09-11",
+    "accountFingerprint": "8421051c9bbbc79c"
+  },
+  {
+    "id": "pb-0405",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-87028",
+    "invoiceDate": "2026-08-31",
+    "amountCents": 155250,
+    "poId": null,
+    "paidOn": "2026-09-25",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0406",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-15106",
+    "invoiceDate": "2026-08-31",
+    "amountCents": 18387,
+    "poId": null,
+    "paidOn": "2026-09-11",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0407",
+    "vendorId": "v-northgate",
+    "invoiceNumber": "NLR-8834",
+    "invoiceDate": "2026-08-31",
+    "amountCents": 31263,
+    "poId": null,
+    "paidOn": "2026-09-11",
+    "accountFingerprint": "8421051c9bbbc79c"
+  },
+  {
+    "id": "pb-0408",
+    "vendorId": "v-kestrel",
+    "invoiceNumber": "K-47044",
+    "invoiceDate": "2026-09-01",
+    "amountCents": 31156,
+    "poId": null,
+    "paidOn": "2026-09-18",
+    "accountFingerprint": "21ac6da7a21a7147"
+  },
+  {
+    "id": "pb-0409",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54794",
+    "invoiceDate": "2026-09-01",
+    "amountCents": 20795,
+    "poId": null,
+    "paidOn": "2026-09-11",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0410",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-87057",
+    "invoiceDate": "2026-09-02",
+    "amountCents": 535400,
+    "poId": null,
+    "paidOn": "2026-10-02",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0411",
+    "vendorId": "v-silverbirch",
+    "invoiceNumber": "SB-32313",
+    "invoiceDate": "2026-09-02",
+    "amountCents": 19198,
+    "poId": null,
+    "paidOn": "2026-10-02",
+    "accountFingerprint": "880adfb2924ebd60"
+  },
+  {
+    "id": "pb-0412",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-87072",
+    "invoiceDate": "2026-09-03",
+    "amountCents": 280250,
+    "poId": null,
+    "paidOn": "2026-10-02",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0413",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-29377",
+    "invoiceDate": "2026-09-05",
+    "amountCents": 33874,
+    "poId": null,
+    "paidOn": "2026-09-25",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0414",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-29378",
+    "invoiceDate": "2026-09-05",
+    "amountCents": 35180,
+    "poId": null,
+    "paidOn": "2026-09-25",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0415",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-15136",
+    "invoiceDate": "2026-09-07",
+    "amountCents": 19573,
+    "poId": null,
+    "paidOn": "2026-09-18",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0416",
+    "vendorId": "v-sablecrest",
+    "invoiceNumber": "SIS-7627",
+    "invoiceDate": "2026-09-07",
+    "amountCents": 28800,
+    "poId": null,
+    "paidOn": "2026-10-02",
+    "accountFingerprint": "7890276bef45db49"
+  },
+  {
+    "id": "pb-0417",
+    "vendorId": "v-silverbirch",
+    "invoiceNumber": "SB-32354",
+    "invoiceDate": "2026-09-07",
+    "amountCents": 32819,
+    "poId": null,
+    "paidOn": "2026-10-02",
+    "accountFingerprint": "880adfb2924ebd60"
+  },
+  {
+    "id": "pb-0418",
+    "vendorId": "v-tallgrass",
+    "invoiceNumber": "TFS-10162",
+    "invoiceDate": "2026-09-09",
+    "amountCents": 96240,
+    "poId": "PO-1028",
+    "paidOn": "2026-10-09",
+    "accountFingerprint": "108bcd6fb515494d",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qty": 8,
+        "unitPriceCents": 5400
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qty": 6,
+        "unitPriceCents": 6000
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qty": 2,
+        "unitPriceCents": 4920
+      },
+      {
+        "sku": "TFS-20255",
+        "qty": 2,
+        "unitPriceCents": 3600
+      }
+    ]
+  },
+  {
+    "id": "pb-0419",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-41320",
+    "invoiceDate": "2026-09-09",
+    "amountCents": 96735,
+    "poId": "PO-1029",
+    "paidOn": "2026-10-09",
+    "accountFingerprint": "d2d6039d961ef62c",
+    "lines": [
+      {
+        "sku": "BES-NM122",
+        "qty": 5,
+        "unitPriceCents": 11800
+      },
+      {
+        "sku": "BES-DSC30F",
+        "qty": 2,
+        "unitPriceCents": 4600
+      },
+      {
+        "sku": "BES-WHIP34",
+        "qty": 4,
+        "unitPriceCents": 1680
+      },
+      {
+        "sku": "BES-BRK30",
+        "qty": 4,
+        "unitPriceCents": 2150
+      },
+      {
+        "sku": "BES-CONT30",
+        "qty": 3,
+        "unitPriceCents": 1825
+      },
+      {
+        "sku": "BES-CAP455",
+        "qty": 6,
+        "unitPriceCents": 1290
+      }
+    ]
+  },
+  {
+    "id": "pb-0420",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-60044",
+    "invoiceDate": "2026-09-09",
+    "amountCents": 7400,
+    "poId": null,
+    "paidOn": "2026-10-09",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0421",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-30136",
+    "invoiceDate": "2026-09-09",
+    "amountCents": 89180,
+    "poId": null,
+    "paidOn": "2026-10-09",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0422",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-87171",
+    "invoiceDate": "2026-09-10",
+    "amountCents": 542200,
+    "poId": null,
+    "paidOn": "2026-10-09",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0423",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7725",
+    "invoiceDate": "2026-09-10",
+    "amountCents": 42500,
+    "poId": null,
+    "paidOn": "2026-09-25",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0424",
+    "vendorId": "v-tinwhistle",
+    "invoiceNumber": "TWS-8533",
+    "invoiceDate": "2026-09-10",
+    "amountCents": 35134,
+    "poId": null,
+    "paidOn": "2026-09-25",
+    "accountFingerprint": "8d095479c480b66c"
+  },
+  {
+    "id": "pb-0425",
+    "vendorId": "v-northgate",
+    "invoiceNumber": "NLR-8856",
+    "invoiceDate": "2026-09-11",
+    "amountCents": 40916,
+    "poId": null,
+    "paidOn": "2026-09-25",
+    "accountFingerprint": "8421051c9bbbc79c"
+  },
+  {
+    "id": "pb-0426",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-15165",
+    "invoiceDate": "2026-09-14",
+    "amountCents": 18490,
+    "poId": null,
+    "paidOn": "2026-09-25",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0427",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-76160",
+    "invoiceDate": "2026-09-15",
+    "amountCents": 29547,
+    "poId": null,
+    "paidOn": "2026-10-09",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0428",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-60074",
+    "invoiceDate": "2026-09-16",
+    "amountCents": 131850,
+    "poId": "PO-1030",
+    "paidOn": "2026-10-16",
+    "accountFingerprint": "d11a0046e11d4cb8",
+    "lines": [
+      {
+        "sku": "LMB-ECM12",
+        "qty": 3,
+        "unitPriceCents": 28600
+      },
+      {
+        "sku": "LMB-IND",
+        "qty": 1,
+        "unitPriceCents": 21400
+      },
+      {
+        "sku": "LMB-CFM14",
+        "qty": 1,
+        "unitPriceCents": 11850
+      },
+      {
+        "sku": "LMB-CAP10-B10",
+        "qty": 2,
+        "unitPriceCents": 6400
+      }
+    ]
+  },
+  {
+    "id": "pb-0429",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-20180",
+    "invoiceDate": "2026-09-17",
+    "amountCents": 307000,
+    "poId": null,
+    "paidOn": "2026-10-16",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0430",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54842",
+    "invoiceDate": "2026-09-17",
+    "amountCents": 42445,
+    "poId": null,
+    "paidOn": "2026-10-02",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0431",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5463",
+    "invoiceDate": "2026-09-18",
+    "amountCents": 4425,
+    "poId": null,
+    "paidOn": "2026-10-16",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0432",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-15195",
+    "invoiceDate": "2026-09-21",
+    "amountCents": 19349,
+    "poId": null,
+    "paidOn": "2026-10-02",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0433",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-20216",
+    "invoiceDate": "2026-09-21",
+    "amountCents": 322400,
+    "poId": null,
+    "paidOn": "2026-10-16",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0434",
+    "vendorId": "v-tallgrass",
+    "invoiceNumber": "TFS-10203",
+    "invoiceDate": "2026-09-22",
+    "amountCents": 107760,
+    "poId": "PO-1028",
+    "paidOn": "2026-10-16",
+    "accountFingerprint": "108bcd6fb515494d",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qty": 7,
+        "unitPriceCents": 5400
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qty": 8,
+        "unitPriceCents": 6000
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qty": 3,
+        "unitPriceCents": 4920
+      },
+      {
+        "sku": "TFS-20255",
+        "qty": 2,
+        "unitPriceCents": 3600
+      }
+    ]
+  },
+  {
+    "id": "pb-0435",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-41398",
+    "invoiceDate": "2026-09-22",
+    "amountCents": 94805,
+    "poId": "PO-1029",
+    "paidOn": "2026-10-16",
+    "accountFingerprint": "d2d6039d961ef62c",
+    "lines": [
+      {
+        "sku": "BES-NM122",
+        "qty": 3,
+        "unitPriceCents": 11800
+      },
+      {
+        "sku": "BES-DSC30F",
+        "qty": 5,
+        "unitPriceCents": 4600
+      },
+      {
+        "sku": "BES-WHIP34",
+        "qty": 6,
+        "unitPriceCents": 1680
+      },
+      {
+        "sku": "BES-BRK30",
+        "qty": 2,
+        "unitPriceCents": 2150
+      },
+      {
+        "sku": "BES-CONT30",
+        "qty": 5,
+        "unitPriceCents": 1825
+      },
+      {
+        "sku": "BES-CAP455",
+        "qty": 10,
+        "unitPriceCents": 1290
+      }
+    ]
+  },
+  {
+    "id": "pb-0436",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-41400",
+    "invoiceDate": "2026-09-22",
+    "amountCents": 12170,
+    "poId": null,
+    "paidOn": "2026-10-16",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0437",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-20225",
+    "invoiceDate": "2026-09-22",
+    "amountCents": 293000,
+    "poId": null,
+    "paidOn": "2026-10-16",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0438",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54861",
+    "invoiceDate": "2026-09-23",
+    "amountCents": 30295,
+    "poId": null,
+    "paidOn": "2026-10-02",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0439",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7739",
+    "invoiceDate": "2026-09-24",
+    "amountCents": 39875,
+    "poId": null,
+    "paidOn": "2026-10-09",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0440",
+    "vendorId": "v-northgate",
+    "invoiceNumber": "NLR-8886",
+    "invoiceDate": "2026-09-25",
+    "amountCents": 40112,
+    "poId": null,
+    "paidOn": "2026-10-09",
+    "accountFingerprint": "8421051c9bbbc79c"
+  },
+  {
+    "id": "pb-0441",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-87425",
+    "invoiceDate": "2026-09-28",
+    "amountCents": 883200,
+    "poId": null,
+    "paidOn": "2026-10-23",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0442",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-15225",
+    "invoiceDate": "2026-09-28",
+    "amountCents": 19315,
+    "poId": null,
+    "paidOn": "2026-10-09",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0443",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-76302",
+    "invoiceDate": "2026-09-29",
+    "amountCents": 30309,
+    "poId": null,
+    "paidOn": "2026-10-23",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0444",
+    "vendorId": "v-tallgrass",
+    "invoiceNumber": "TFS-10226",
+    "invoiceDate": "2026-09-29",
+    "amountCents": 9600,
+    "poId": null,
+    "paidOn": "2026-10-23",
+    "accountFingerprint": "108bcd6fb515494d"
+  },
+  {
+    "id": "pb-0445",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-60130",
+    "invoiceDate": "2026-09-30",
+    "amountCents": 163950,
+    "poId": "PO-1030",
+    "paidOn": "2026-10-30",
+    "accountFingerprint": "d11a0046e11d4cb8",
+    "lines": [
+      {
+        "sku": "LMB-ECM12",
+        "qty": 3,
+        "unitPriceCents": 28600
+      },
+      {
+        "sku": "LMB-IND",
+        "qty": 1,
+        "unitPriceCents": 21400
+      },
+      {
+        "sku": "LMB-CFM14",
+        "qty": 3,
+        "unitPriceCents": 11850
+      },
+      {
+        "sku": "LMB-BW108",
+        "qty": 2,
+        "unitPriceCents": 7400
+      },
+      {
+        "sku": "LMB-CAP10-B10",
+        "qty": 1,
+        "unitPriceCents": 6400
+      }
+    ]
+  },
+  {
+    "id": "pb-0446",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-20297",
+    "invoiceDate": "2026-09-30",
+    "amountCents": 98600,
+    "poId": null,
+    "paidOn": "2026-10-30",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0447",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-4227",
+    "invoiceDate": "2026-09-30",
+    "amountCents": 101800,
+    "poId": null,
+    "paidOn": "2026-10-30",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0448",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-41454",
+    "invoiceDate": "2026-10-01",
+    "amountCents": 35400,
+    "poId": null,
+    "paidOn": "2026-10-30",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0449",
+    "vendorId": "v-kestrel",
+    "invoiceNumber": "K-47644",
+    "invoiceDate": "2026-10-01",
+    "amountCents": 32056,
+    "poId": null,
+    "paidOn": "2026-10-16",
+    "accountFingerprint": "21ac6da7a21a7147"
+  },
+  {
+    "id": "pb-0450",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-30182",
+    "invoiceDate": "2026-10-02",
+    "amountCents": 42400,
+    "poId": null,
+    "paidOn": "2026-10-30",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0451",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-15255",
+    "invoiceDate": "2026-10-05",
+    "amountCents": 19556,
+    "poId": null,
+    "paidOn": "2026-10-16",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0452",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-29980",
+    "invoiceDate": "2026-10-05",
+    "amountCents": 35969,
+    "poId": null,
+    "paidOn": "2026-10-23",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0453",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-29982",
+    "invoiceDate": "2026-10-05",
+    "amountCents": 39337,
+    "poId": null,
+    "paidOn": "2026-10-23",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0454",
+    "vendorId": "v-sablecrest",
+    "invoiceNumber": "SIS-7655",
+    "invoiceDate": "2026-10-05",
+    "amountCents": 65800,
+    "poId": null,
+    "paidOn": "2026-10-30",
+    "accountFingerprint": "7890276bef45db49"
+  },
+  {
+    "id": "pb-0455",
+    "vendorId": "v-tallgrass",
+    "invoiceNumber": "TFS-10249",
+    "invoiceDate": "2026-10-06",
+    "amountCents": 79320,
+    "poId": "PO-1028",
+    "paidOn": "2026-10-30",
+    "accountFingerprint": "108bcd6fb515494d",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qty": 8,
+        "unitPriceCents": 5400
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qty": 4,
+        "unitPriceCents": 6000
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qty": 1,
+        "unitPriceCents": 4920
+      },
+      {
+        "sku": "TFS-20255",
+        "qty": 2,
+        "unitPriceCents": 3600
+      }
+    ]
+  },
+  {
+    "id": "pb-0456",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-41486",
+    "invoiceDate": "2026-10-06",
+    "amountCents": 84550,
+    "poId": "PO-1029",
+    "paidOn": "2026-10-30",
+    "accountFingerprint": "d2d6039d961ef62c",
+    "lines": [
+      {
+        "sku": "BES-NM122",
+        "qty": 3,
+        "unitPriceCents": 11800
+      },
+      {
+        "sku": "BES-DSC30F",
+        "qty": 4,
+        "unitPriceCents": 4600
+      },
+      {
+        "sku": "BES-WHIP34",
+        "qty": 5,
+        "unitPriceCents": 1680
+      },
+      {
+        "sku": "BES-BRK30",
+        "qty": 4,
+        "unitPriceCents": 2150
+      },
+      {
+        "sku": "BES-CONT30",
+        "qty": 4,
+        "unitPriceCents": 1825
+      },
+      {
+        "sku": "BES-CAP455",
+        "qty": 5,
+        "unitPriceCents": 1290
+      }
+    ]
+  },
+  {
+    "id": "pb-0457",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-76374",
+    "invoiceDate": "2026-10-06",
+    "amountCents": 38379,
+    "poId": null,
+    "paidOn": "2026-10-30",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0458",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-20352",
+    "invoiceDate": "2026-10-06",
+    "amountCents": 202400,
+    "poId": null,
+    "paidOn": "2026-10-30",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0459",
+    "vendorId": "v-northgate",
+    "invoiceNumber": "NLR-8908",
+    "invoiceDate": "2026-10-06",
+    "amountCents": 29655,
+    "poId": null,
+    "paidOn": "2026-10-16",
+    "accountFingerprint": "8421051c9bbbc79c"
+  },
+  {
+    "id": "pb-0460",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-4243",
+    "invoiceDate": "2026-10-06",
+    "amountCents": 137100,
+    "poId": null,
+    "paidOn": "2026-10-30",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0461",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-76394",
+    "invoiceDate": "2026-10-08",
+    "amountCents": 7207,
+    "poId": null,
+    "paidOn": "2026-11-06",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0462",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5477",
+    "invoiceDate": "2026-10-08",
+    "amountCents": 102720,
+    "poId": null,
+    "paidOn": "2026-11-06",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0463",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-4248",
+    "invoiceDate": "2026-10-08",
+    "amountCents": 176900,
+    "poId": null,
+    "paidOn": "2026-11-06",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0464",
+    "vendorId": "v-silverbirch",
+    "invoiceNumber": "SB-32602",
+    "invoiceDate": "2026-10-08",
+    "amountCents": 13946,
+    "poId": null,
+    "paidOn": "2026-11-06",
+    "accountFingerprint": "880adfb2924ebd60"
+  },
+  {
+    "id": "pb-0465",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7753",
+    "invoiceDate": "2026-10-08",
+    "amountCents": 41750,
+    "poId": null,
+    "paidOn": "2026-10-23",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0466",
+    "vendorId": "v-tinwhistle",
+    "invoiceNumber": "TWS-8625",
+    "invoiceDate": "2026-10-10",
+    "amountCents": 34836,
+    "poId": null,
+    "paidOn": "2026-10-23",
+    "accountFingerprint": "8d095479c480b66c"
+  },
+  {
+    "id": "pb-0467",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-15285",
+    "invoiceDate": "2026-10-12",
+    "amountCents": 24815,
+    "poId": null,
+    "paidOn": "2026-10-23",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0468",
+    "vendorId": "v-copperwick",
+    "invoiceNumber": "CWC-21006",
+    "invoiceDate": "2026-10-12",
+    "amountCents": 39250,
+    "poId": null,
+    "paidOn": "2026-11-06",
+    "accountFingerprint": "e231c435c37ba1d6"
+  },
+  {
+    "id": "pb-0469",
+    "vendorId": "v-gristmill",
+    "invoiceNumber": "GP-1264",
+    "invoiceDate": "2026-10-12",
+    "amountCents": 20270,
+    "poId": null,
+    "paidOn": "2026-11-06",
+    "accountFingerprint": "6d2f0e5acd308d2f"
+  },
+  {
+    "id": "pb-0470",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3973",
+    "invoiceDate": "2026-10-12",
+    "amountCents": 17482,
+    "poId": null,
+    "paidOn": "2026-11-06",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0471",
+    "vendorId": "v-silverbirch",
+    "invoiceNumber": "SB-32636",
+    "invoiceDate": "2026-10-12",
+    "amountCents": 26348,
+    "poId": null,
+    "paidOn": "2026-11-06",
+    "accountFingerprint": "880adfb2924ebd60"
+  },
+  {
+    "id": "pb-0472",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-41529",
+    "invoiceDate": "2026-10-13",
+    "amountCents": 3650,
+    "poId": null,
+    "paidOn": "2026-11-06",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0473",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-60188",
+    "invoiceDate": "2026-10-14",
+    "amountCents": 81850,
+    "poId": "PO-1030",
+    "paidOn": "2026-11-13",
+    "accountFingerprint": "d11a0046e11d4cb8",
+    "lines": [
+      {
+        "sku": "LMB-ECM12",
+        "qty": 2,
+        "unitPriceCents": 28600
+      },
+      {
+        "sku": "LMB-CFM14",
+        "qty": 1,
+        "unitPriceCents": 11850
+      },
+      {
+        "sku": "LMB-CAP10-B10",
+        "qty": 2,
+        "unitPriceCents": 6400
+      }
+    ]
+  },
+  {
+    "id": "pb-0474",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-41537",
+    "invoiceDate": "2026-10-14",
+    "amountCents": 3650,
+    "poId": null,
+    "paidOn": "2026-11-13",
+    "accountFingerprint": "d2d6039d961ef62c"
+  },
+  {
+    "id": "pb-0475",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-30208",
+    "invoiceDate": "2026-10-15",
+    "amountCents": 94050,
+    "poId": "PO-1032",
+    "paidOn": "2026-11-13",
+    "accountFingerprint": "62b8f54c5483ee3a",
+    "lines": [
+      {
+        "sku": "QLP-BLK34",
+        "qty": 5,
+        "unitPriceCents": 3840
+      },
+      {
+        "sku": "QLP-CSST34",
+        "qty": 2,
+        "unitPriceCents": 21200
+      },
+      {
+        "sku": "QLP-BV34",
+        "qty": 5,
+        "unitPriceCents": 1460
+      },
+      {
+        "sku": "QLP-FLEX48",
+        "qty": 6,
+        "unitPriceCents": 2280
+      },
+      {
+        "sku": "QLP-SDT34",
+        "qty": 6,
+        "unitPriceCents": 1120
+      },
+      {
+        "sku": "QLP-FIT-B25",
+        "qty": 1,
+        "unitPriceCents": 4750
+      }
+    ]
+  },
+  {
+    "id": "pb-0476",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5485",
+    "invoiceDate": "2026-10-19",
+    "amountCents": 127600,
+    "poId": "PO-1031",
+    "paidOn": "2026-11-13",
+    "accountFingerprint": "cdf827e666ad2ecc",
+    "lines": [
+      {
+        "sku": "MSM-EL6-C12",
+        "qty": 4,
+        "unitPriceCents": 20400
+      },
+      {
+        "sku": "MSM-PIPE6",
+        "qty": 40,
+        "unitPriceCents": 1150
+      }
+    ]
+  },
+  {
+    "id": "pb-0477",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-15314",
+    "invoiceDate": "2026-10-19",
+    "amountCents": 25949,
+    "poId": null,
+    "paidOn": "2026-10-30",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0478",
+    "vendorId": "v-tallgrass",
+    "invoiceNumber": "TFS-10292",
+    "invoiceDate": "2026-10-20",
+    "amountCents": 92370,
+    "poId": "PO-1028",
+    "paidOn": "2026-11-13",
+    "accountFingerprint": "108bcd6fb515494d",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qty": 7,
+        "unitPriceCents": 5400
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qty": 6,
+        "unitPriceCents": 6000
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qty": 1,
+        "unitPriceCents": 4920
+      },
+      {
+        "sku": "TFS-16254",
+        "qty": 1,
+        "unitPriceCents": 2850
+      },
+      {
+        "sku": "TFS-20255",
+        "qty": 3,
+        "unitPriceCents": 3600
+      }
+    ]
+  },
+  {
+    "id": "pb-0479",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-41573",
+    "invoiceDate": "2026-10-20",
+    "amountCents": 103080,
+    "poId": "PO-1029",
+    "paidOn": "2026-11-13",
+    "accountFingerprint": "d2d6039d961ef62c",
+    "lines": [
+      {
+        "sku": "BES-NM122",
+        "qty": 5,
+        "unitPriceCents": 11800
+      },
+      {
+        "sku": "BES-DSC30F",
+        "qty": 3,
+        "unitPriceCents": 4600
+      },
+      {
+        "sku": "BES-WHIP34",
+        "qty": 6,
+        "unitPriceCents": 1680
+      },
+      {
+        "sku": "BES-BRK30",
+        "qty": 3,
+        "unitPriceCents": 2150
+      },
+      {
+        "sku": "BES-CONT30",
+        "qty": 4,
+        "unitPriceCents": 1825
+      },
+      {
+        "sku": "BES-CAP455",
+        "qty": 5,
+        "unitPriceCents": 1290
+      }
+    ]
+  },
+  {
+    "id": "pb-0480",
+    "vendorId": "v-silverbirch",
+    "invoiceNumber": "SB-32702",
+    "invoiceDate": "2026-10-20",
+    "amountCents": 24783,
+    "poId": null,
+    "paidOn": "2026-11-13",
+    "accountFingerprint": "880adfb2924ebd60"
+  },
+  {
+    "id": "pb-0481",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-87748",
+    "invoiceDate": "2026-10-21",
+    "amountCents": 463500,
+    "poId": "PO-1033",
+    "paidOn": "2026-11-20",
+    "accountFingerprint": "9e40386f96a260f9",
+    "lines": [
+      {
+        "sku": "AS-MS12",
+        "qty": 3,
+        "unitPriceCents": 136500
+      },
+      {
+        "sku": "AS-MSLS",
+        "qty": 3,
+        "unitPriceCents": 11800
+      },
+      {
+        "sku": "AS-WALL",
+        "qty": 3,
+        "unitPriceCents": 6200
+      }
+    ]
+  },
+  {
+    "id": "pb-0482",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-20488",
+    "invoiceDate": "2026-10-21",
+    "amountCents": 301800,
+    "poId": null,
+    "paidOn": "2026-11-20",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0483",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-60217",
+    "invoiceDate": "2026-10-21",
+    "amountCents": 101600,
+    "poId": null,
+    "paidOn": "2026-11-20",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0484",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-4283",
+    "invoiceDate": "2026-10-21",
+    "amountCents": 137400,
+    "poId": null,
+    "paidOn": "2026-11-20",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0485",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7767",
+    "invoiceDate": "2026-10-22",
+    "amountCents": 38550,
+    "poId": null,
+    "paidOn": "2026-11-06",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0486",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-87776",
+    "invoiceDate": "2026-10-23",
+    "amountCents": 243150,
+    "poId": null,
+    "paidOn": "2026-11-20",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0487",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54951",
+    "invoiceDate": "2026-10-23",
+    "amountCents": 38935,
+    "poId": null,
+    "paidOn": "2026-11-06",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0488",
+    "vendorId": "v-silverbirch",
+    "invoiceNumber": "SB-32726",
+    "invoiceDate": "2026-10-23",
+    "amountCents": 5683,
+    "poId": null,
+    "paidOn": "2026-11-20",
+    "accountFingerprint": "880adfb2924ebd60"
+  },
+  {
+    "id": "pb-0489",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-15344",
+    "invoiceDate": "2026-10-26",
+    "amountCents": 20415,
+    "poId": null,
+    "paidOn": "2026-11-06",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0490",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-60238",
+    "invoiceDate": "2026-10-26",
+    "amountCents": 108000,
+    "poId": null,
+    "paidOn": "2026-11-20",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0491",
+    "vendorId": "v-sablecrest",
+    "invoiceNumber": "SIS-7677",
+    "invoiceDate": "2026-10-27",
+    "amountCents": 122650,
+    "poId": "PO-1034",
+    "paidOn": "2026-11-20",
+    "accountFingerprint": "7890276bef45db49",
+    "lines": [
+      {
+        "sku": "SIS-FD8",
+        "qty": 9,
+        "unitPriceCents": 6450
+      },
+      {
+        "sku": "SIS-FD6",
+        "qty": 4,
+        "unitPriceCents": 5200
+      },
+      {
+        "sku": "SIS-WRAP6",
+        "qty": 6,
+        "unitPriceCents": 4100
+      },
+      {
+        "sku": "SIS-PI78-B30",
+        "qty": 2,
+        "unitPriceCents": 9600
+      }
+    ]
+  },
+  {
+    "id": "pb-0492",
+    "vendorId": "v-copperwick",
+    "invoiceNumber": "CWC-21029",
+    "invoiceDate": "2026-10-27",
+    "amountCents": 61800,
+    "poId": null,
+    "paidOn": "2026-11-20",
+    "accountFingerprint": "e231c435c37ba1d6"
+  },
+  {
+    "id": "pb-0493",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-60243",
+    "invoiceDate": "2026-10-27",
+    "amountCents": 150950,
+    "poId": null,
+    "paidOn": "2026-11-20",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0494",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-60247",
+    "invoiceDate": "2026-10-28",
+    "amountCents": 170350,
+    "poId": "PO-1030",
+    "paidOn": "2026-11-27",
+    "accountFingerprint": "d11a0046e11d4cb8",
+    "lines": [
+      {
+        "sku": "LMB-ECM12",
+        "qty": 3,
+        "unitPriceCents": 28600
+      },
+      {
+        "sku": "LMB-IND",
+        "qty": 1,
+        "unitPriceCents": 21400
+      },
+      {
+        "sku": "LMB-CFM14",
+        "qty": 3,
+        "unitPriceCents": 11850
+      },
+      {
+        "sku": "LMB-BW108",
+        "qty": 2,
+        "unitPriceCents": 7400
+      },
+      {
+        "sku": "LMB-CAP10-B10",
+        "qty": 2,
+        "unitPriceCents": 6400
+      }
+    ]
+  },
+  {
+    "id": "pb-0495",
+    "vendorId": "v-hollowbrook",
+    "invoiceNumber": "HSS-3986",
+    "invoiceDate": "2026-10-28",
+    "amountCents": 39548,
+    "poId": null,
+    "paidOn": "2026-11-27",
+    "accountFingerprint": "924b054c1eeaf1ce"
+  },
+  {
+    "id": "pb-0496",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-30236",
+    "invoiceDate": "2026-10-29",
+    "amountCents": 97100,
+    "poId": "PO-1032",
+    "paidOn": "2026-11-27",
+    "accountFingerprint": "62b8f54c5483ee3a",
+    "lines": [
+      {
+        "sku": "QLP-BLK34",
+        "qty": 7,
+        "unitPriceCents": 3840
+      },
+      {
+        "sku": "QLP-CSST34",
+        "qty": 2,
+        "unitPriceCents": 21200
+      },
+      {
+        "sku": "QLP-BV34",
+        "qty": 4,
+        "unitPriceCents": 1460
+      },
+      {
+        "sku": "QLP-FLEX48",
+        "qty": 4,
+        "unitPriceCents": 2280
+      },
+      {
+        "sku": "QLP-SDT34",
+        "qty": 3,
+        "unitPriceCents": 1120
+      },
+      {
+        "sku": "QLP-FIT-B25",
+        "qty": 2,
+        "unitPriceCents": 4750
+      }
+    ]
+  },
+  {
+    "id": "pb-0497",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-20560",
+    "invoiceDate": "2026-10-29",
+    "amountCents": 424400,
+    "poId": "PO-1035",
+    "paidOn": "2026-11-27",
+    "accountFingerprint": "a332aace4aa0d8d1",
+    "lines": [
+      {
+        "sku": "HM-FUR60",
+        "qty": 2,
+        "unitPriceCents": 142000
+      },
+      {
+        "sku": "HM-COIL36",
+        "qty": 2,
+        "unitPriceCents": 61200
+      },
+      {
+        "sku": "HM-CPUMP",
+        "qty": 2,
+        "unitPriceCents": 9000
+      }
+    ]
+  },
+  {
+    "id": "pb-0498",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-87860",
+    "invoiceDate": "2026-10-29",
+    "amountCents": 526950,
+    "poId": null,
+    "paidOn": "2026-11-27",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0499",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5492",
+    "invoiceDate": "2026-10-29",
+    "amountCents": 42200,
+    "poId": null,
+    "paidOn": "2026-11-27",
+    "accountFingerprint": "cdf827e666ad2ecc"
+  },
+  {
+    "id": "pb-0500",
+    "vendorId": "v-silverbirch",
+    "invoiceNumber": "SB-32775",
+    "invoiceDate": "2026-10-29",
+    "amountCents": 13219,
+    "poId": null,
+    "paidOn": "2026-11-27",
+    "accountFingerprint": "880adfb2924ebd60"
+  },
+  {
+    "id": "pb-0501",
+    "vendorId": "v-sablecrest",
+    "invoiceNumber": "SIS-7680",
+    "invoiceDate": "2026-10-30",
+    "amountCents": 24550,
+    "poId": null,
+    "paidOn": "2026-11-27",
+    "accountFingerprint": "7890276bef45db49"
+  },
+  {
+    "id": "pb-0502",
+    "vendorId": "v-kestrel",
+    "invoiceNumber": "K-48266",
+    "invoiceDate": "2026-11-01",
+    "amountCents": 32084,
+    "poId": null,
+    "paidOn": "2026-11-20",
+    "accountFingerprint": "21ac6da7a21a7147"
+  },
+  {
+    "id": "pb-0503",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-15372",
+    "invoiceDate": "2026-11-02",
+    "amountCents": 25949,
+    "poId": null,
+    "paidOn": "2026-11-13",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0504",
+    "vendorId": "v-fernhill",
+    "invoiceNumber": "FTF-76646",
+    "invoiceDate": "2026-11-02",
+    "amountCents": 14693,
+    "poId": null,
+    "paidOn": "2026-11-27",
+    "accountFingerprint": "6cd38344b60065f3"
+  },
+  {
+    "id": "pb-0505",
+    "vendorId": "v-tallgrass",
+    "invoiceNumber": "TFS-10336",
+    "invoiceDate": "2026-11-03",
+    "amountCents": 119910,
+    "poId": "PO-1028",
+    "paidOn": "2026-11-27",
+    "accountFingerprint": "108bcd6fb515494d",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qty": 9,
+        "unitPriceCents": 5400
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qty": 8,
+        "unitPriceCents": 6000
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qty": 3,
+        "unitPriceCents": 4920
+      },
+      {
+        "sku": "TFS-16254",
+        "qty": 3,
+        "unitPriceCents": 2850
+      }
+    ]
+  },
+  {
+    "id": "pb-0506",
+    "vendorId": "v-copperwick",
+    "invoiceNumber": "CWC-21040",
+    "invoiceDate": "2026-11-03",
+    "amountCents": 101100,
+    "poId": "PO-1036",
+    "paidOn": "2026-11-27",
+    "accountFingerprint": "e231c435c37ba1d6",
+    "lines": [
+      {
+        "sku": "CWC-T400",
+        "qty": 5,
+        "unitPriceCents": 9600
+      },
+      {
+        "sku": "CWC-T900W",
+        "qty": 2,
+        "unitPriceCents": 16800
+      },
+      {
+        "sku": "CWC-RS",
+        "qty": 2,
+        "unitPriceCents": 3850
+      },
+      {
+        "sku": "CWC-ZD8",
+        "qty": 1,
+        "unitPriceCents": 11800
+      }
+    ]
+  },
+  {
+    "id": "pb-0507",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-4316",
+    "invoiceDate": "2026-11-03",
+    "amountCents": 178200,
+    "poId": "PO-1037",
+    "paidOn": "2026-11-27",
+    "accountFingerprint": "d2fe51672e170aef",
+    "lines": [
+      {
+        "sku": "PRS-454B-25",
+        "qty": 3,
+        "unitPriceCents": 46800
+      },
+      {
+        "sku": "PRS-RCV50",
+        "qty": 1,
+        "unitPriceCents": 13900
+      },
+      {
+        "sku": "PRS-N2-80",
+        "qty": 1,
+        "unitPriceCents": 4100
+      },
+      {
+        "sku": "PRS-FD38-B12",
+        "qty": 1,
+        "unitPriceCents": 19800
+      }
+    ]
+  },
+  {
+    "id": "pb-0508",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-4318",
+    "invoiceDate": "2026-11-03",
+    "amountCents": 12300,
+    "poId": null,
+    "paidOn": "2026-11-27",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0509",
+    "vendorId": "v-bramblecrest",
+    "invoiceNumber": "BES-41664",
+    "invoiceDate": "2026-11-04",
+    "amountCents": 97570,
+    "poId": "PO-1029",
+    "paidOn": "2026-12-04",
+    "accountFingerprint": "d2d6039d961ef62c",
+    "lines": [
+      {
+        "sku": "BES-NM122",
+        "qty": 5,
+        "unitPriceCents": 11800
+      },
+      {
+        "sku": "BES-DSC30F",
+        "qty": 3,
+        "unitPriceCents": 4600
+      },
+      {
+        "sku": "BES-WHIP34",
+        "qty": 4,
+        "unitPriceCents": 1680
+      },
+      {
+        "sku": "BES-BRK30",
+        "qty": 2,
+        "unitPriceCents": 2150
+      },
+      {
+        "sku": "BES-CONT30",
+        "qty": 4,
+        "unitPriceCents": 1825
+      },
+      {
+        "sku": "BES-CAP455",
+        "qty": 5,
+        "unitPriceCents": 1290
+      }
+    ]
+  },
+  {
+    "id": "pb-0510",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-87944",
+    "invoiceDate": "2026-11-04",
+    "amountCents": 444700,
+    "poId": null,
+    "paidOn": "2026-12-04",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0511",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-60276",
+    "invoiceDate": "2026-11-04",
+    "amountCents": 76000,
+    "poId": null,
+    "paidOn": "2026-12-04",
+    "accountFingerprint": "d11a0046e11d4cb8"
+  },
+  {
+    "id": "pb-0512",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54988",
+    "invoiceDate": "2026-11-04",
+    "amountCents": 29495,
+    "poId": null,
+    "paidOn": "2026-11-13",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0513",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-20625",
+    "invoiceDate": "2026-11-05",
+    "amountCents": 298000,
+    "poId": null,
+    "paidOn": "2026-12-04",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0514",
+    "vendorId": "v-pioneer",
+    "invoiceNumber": "INV-PRS-4323",
+    "invoiceDate": "2026-11-05",
+    "amountCents": 367600,
+    "poId": null,
+    "paidOn": "2026-12-04",
+    "accountFingerprint": "d2fe51672e170aef"
+  },
+  {
+    "id": "pb-0515",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-30251",
+    "invoiceDate": "2026-11-05",
+    "amountCents": 56200,
+    "poId": null,
+    "paidOn": "2026-12-04",
+    "accountFingerprint": "62b8f54c5483ee3a"
+  },
+  {
+    "id": "pb-0516",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-30602",
+    "invoiceDate": "2026-11-05",
+    "amountCents": 39399,
+    "poId": null,
+    "paidOn": "2026-11-20",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0517",
+    "vendorId": "v-ridgeline",
+    "invoiceNumber": "RFF-30603",
+    "invoiceDate": "2026-11-05",
+    "amountCents": 38113,
+    "poId": null,
+    "paidOn": "2026-11-20",
+    "accountFingerprint": "2d6538549f3dff09"
+  },
+  {
+    "id": "pb-0518",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7781",
+    "invoiceDate": "2026-11-05",
+    "amountCents": 41250,
+    "poId": null,
+    "paidOn": "2026-11-20",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0519",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-87974",
+    "invoiceDate": "2026-11-06",
+    "amountCents": 448100,
+    "poId": null,
+    "paidOn": "2026-12-04",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0520",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-54995",
+    "invoiceDate": "2026-11-06",
+    "amountCents": 30295,
+    "poId": null,
+    "paidOn": "2026-11-20",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0521",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-88016",
+    "invoiceDate": "2026-11-09",
+    "amountCents": 281200,
+    "poId": null,
+    "paidOn": "2026-12-04",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0522",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-15401",
+    "invoiceDate": "2026-11-09",
+    "amountCents": 25038,
+    "poId": null,
+    "paidOn": "2026-11-20",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0523",
+    "vendorId": "v-copperwick",
+    "invoiceNumber": "CWC-21049",
+    "invoiceDate": "2026-11-09",
+    "amountCents": 270400,
+    "poId": null,
+    "paidOn": "2026-12-04",
+    "accountFingerprint": "e231c435c37ba1d6"
+  },
+  {
+    "id": "pb-0524",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-20662",
+    "invoiceDate": "2026-11-09",
+    "amountCents": 244800,
+    "poId": null,
+    "paidOn": "2026-12-04",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0525",
+    "vendorId": "v-quarrylane",
+    "invoiceNumber": "QL-30262",
+    "invoiceDate": "2026-11-10",
+    "amountCents": 78250,
+    "poId": "PO-1032",
+    "paidOn": "2026-12-04",
+    "accountFingerprint": "62b8f54c5483ee3a",
+    "lines": [
+      {
+        "sku": "QLP-BLK34",
+        "qty": 4,
+        "unitPriceCents": 3840
+      },
+      {
+        "sku": "QLP-CSST34",
+        "qty": 2,
+        "unitPriceCents": 21200
+      },
+      {
+        "sku": "QLP-BV34",
+        "qty": 3,
+        "unitPriceCents": 1460
+      },
+      {
+        "sku": "QLP-FLEX48",
+        "qty": 4,
+        "unitPriceCents": 2280
+      },
+      {
+        "sku": "QLP-SDT34",
+        "qty": 2,
+        "unitPriceCents": 1120
+      },
+      {
+        "sku": "QLP-FIT-B25",
+        "qty": 1,
+        "unitPriceCents": 4750
+      }
+    ]
+  },
+  {
+    "id": "pb-0526",
+    "vendorId": "v-sablecrest",
+    "invoiceNumber": "SIS-7691",
+    "invoiceDate": "2026-11-10",
+    "amountCents": 112900,
+    "poId": "PO-1034",
+    "paidOn": "2026-12-04",
+    "accountFingerprint": "7890276bef45db49",
+    "lines": [
+      {
+        "sku": "SIS-FD8",
+        "qty": 6,
+        "unitPriceCents": 6450
+      },
+      {
+        "sku": "SIS-FD6",
+        "qty": 9,
+        "unitPriceCents": 5200
+      },
+      {
+        "sku": "SIS-WRAP6",
+        "qty": 2,
+        "unitPriceCents": 4100
+      },
+      {
+        "sku": "SIS-PI78-B30",
+        "qty": 2,
+        "unitPriceCents": 9600
+      }
+    ]
+  },
+  {
+    "id": "pb-0527",
+    "vendorId": "v-metro",
+    "invoiceNumber": "INV-MSM-5500",
+    "invoiceDate": "2026-11-10",
+    "amountCents": 109955,
+    "poId": "PO-1039",
+    "paidOn": "2026-12-04",
+    "accountFingerprint": "cdf827e666ad2ecc",
+    "lines": [
+      {
+        "sku": "MSM-EL4-C12",
+        "qty": 3,
+        "unitPriceCents": 13200
+      },
+      {
+        "sku": "MSM-BOOT-C10",
+        "qty": 1,
+        "unitPriceCents": 9850
+      },
+      {
+        "sku": "MSM-TO8",
+        "qty": 11,
+        "unitPriceCents": 1475
+      },
+      {
+        "sku": "MSM-TRUNK8",
+        "qty": 6,
+        "unitPriceCents": 3880
+      },
+      {
+        "sku": "MSM-TAPE-C24",
+        "qty": 1,
+        "unitPriceCents": 21000
+      }
+    ]
+  },
+  {
+    "id": "pb-0528",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-20671",
+    "invoiceDate": "2026-11-10",
+    "amountCents": 180400,
+    "poId": null,
+    "paidOn": "2026-12-04",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0529",
+    "vendorId": "v-tinwhistle",
+    "invoiceNumber": "TWS-8719",
+    "invoiceDate": "2026-11-10",
+    "amountCents": 35582,
+    "poId": null,
+    "paidOn": "2026-11-20",
+    "accountFingerprint": "8d095479c480b66c"
+  },
+  {
+    "id": "pb-0530",
+    "vendorId": "v-lakemont",
+    "invoiceNumber": "LMB-60304",
+    "invoiceDate": "2026-11-11",
+    "amountCents": 146850,
+    "poId": "PO-1030",
+    "paidOn": "2026-12-11",
+    "accountFingerprint": "d11a0046e11d4cb8",
+    "lines": [
+      {
+        "sku": "LMB-ECM12",
+        "qty": 3,
+        "unitPriceCents": 28600
+      },
+      {
+        "sku": "LMB-IND",
+        "qty": 2,
+        "unitPriceCents": 21400
+      },
+      {
+        "sku": "LMB-CFM14",
+        "qty": 1,
+        "unitPriceCents": 11850
+      },
+      {
+        "sku": "LMB-CAP10-B10",
+        "qty": 1,
+        "unitPriceCents": 6400
+      }
+    ]
+  },
+  {
+    "id": "pb-0531",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-88044",
+    "invoiceDate": "2026-11-11",
+    "amountCents": 526950,
+    "poId": null,
+    "paidOn": "2026-12-11",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0532",
+    "vendorId": "v-windlass",
+    "invoiceNumber": "W-1177",
+    "invoiceDate": "2026-11-12",
+    "amountCents": 209000,
+    "poId": "PO-1040",
+    "paidOn": "2026-11-27",
+    "accountFingerprint": "a2af0210d4171811",
+    "lines": [
+      {
+        "sku": "WCR-CRANE35",
+        "qty": 4,
+        "unitPriceCents": 24500
+      },
+      {
+        "sku": "WCR-RIGGER",
+        "qty": 8,
+        "unitPriceCents": 9500
+      },
+      {
+        "sku": "WCR-MOB",
+        "qty": 1,
+        "unitPriceCents": 35000
+      }
+    ]
+  },
+  {
+    "id": "pb-0533",
+    "vendorId": "v-allied",
+    "invoiceNumber": "INV-AS-88073",
+    "invoiceDate": "2026-11-13",
+    "amountCents": 299000,
+    "poId": null,
+    "paidOn": "2026-12-11",
+    "accountFingerprint": "9e40386f96a260f9"
+  },
+  {
+    "id": "pb-0534",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-15431",
+    "invoiceDate": "2026-11-16",
+    "amountCents": 18387,
+    "poId": null,
+    "paidOn": "2026-11-27",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0535",
+    "vendorId": "v-harbor",
+    "invoiceNumber": "INV-HM-20725",
+    "invoiceDate": "2026-11-16",
+    "amountCents": 362200,
+    "poId": null,
+    "paidOn": "2026-12-11",
+    "accountFingerprint": "a332aace4aa0d8d1"
+  },
+  {
+    "id": "pb-0536",
+    "vendorId": "v-silverbirch",
+    "invoiceNumber": "SB-32919",
+    "invoiceDate": "2026-11-16",
+    "amountCents": 23337,
+    "poId": null,
+    "paidOn": "2026-12-11",
+    "accountFingerprint": "880adfb2924ebd60"
+  },
+  {
+    "id": "pb-0537",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-55036",
+    "invoiceDate": "2026-11-19",
+    "amountCents": 28345,
+    "poId": null,
+    "paidOn": "2026-12-04",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0538",
+    "vendorId": "v-summit",
+    "invoiceNumber": "INV-7795",
+    "invoiceDate": "2026-11-19",
+    "amountCents": 39450,
+    "poId": null,
+    "paidOn": "2026-12-04",
+    "accountFingerprint": "0d10632e4f54e77d"
+  },
+  {
+    "id": "pb-0539",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-15461",
+    "invoiceDate": "2026-11-23",
+    "amountCents": 20363,
+    "poId": null,
+    "paidOn": "2026-12-04",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0540",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-55055",
+    "invoiceDate": "2026-11-25",
+    "amountCents": 30585,
+    "poId": null,
+    "paidOn": "2026-12-04",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0541",
+    "vendorId": "v-bluestem",
+    "invoiceNumber": "BD-15489",
+    "invoiceDate": "2026-11-30",
+    "amountCents": 18404,
+    "poId": null,
+    "paidOn": "2026-12-11",
+    "accountFingerprint": "2f24b3e0301dd63e"
+  },
+  {
+    "id": "pb-0542",
+    "vendorId": "v-oakhurst",
+    "invoiceNumber": "RO-55072",
+    "invoiceDate": "2026-11-30",
+    "amountCents": 14895,
+    "poId": null,
+    "paidOn": "2026-12-11",
+    "accountFingerprint": "58008fb9ae4833e0"
+  },
+  {
+    "id": "pb-0543",
+    "vendorId": "v-northgate",
+    "invoiceNumber": "NLR-9023",
+    "invoiceDate": "2026-12-02",
+    "amountCents": 25954,
+    "poId": null,
+    "paidOn": "2026-12-11",
+    "accountFingerprint": "8421051c9bbbc79c"
+  }
+]

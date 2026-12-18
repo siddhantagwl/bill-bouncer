@@ -1,0 +1,596 @@
+[
+  {
+    "id": "v-harbor",
+    "name": "Harbor Mechanical Supply",
+    "category": "HVAC equipment distributor",
+    "emailDomains": [
+      "harbormech.example"
+    ],
+    "contact": {
+      "name": "Dana Whitfield",
+      "email": "dana.whitfield@harbormech.example",
+      "phone": "555-0142"
+    },
+    "remitAddress": "Harbor Mechanical Supply, PO Box 2290, Brayton, OH 43420",
+    "bankOnFile": {
+      "bankName": "Larkspur Commerce Bank",
+      "routingNumber": "538598987",
+      "accountLast4": "4471",
+      "fingerprint": "a332aace4aa0d8d1"
+    },
+    "terms": "Net 30",
+    "since": "2025-12-26",
+    "timesPaid": 70,
+    "typicalBill": {
+      "minCents": 28000,
+      "maxCents": 955000
+    }
+  },
+  {
+    "id": "v-ridgeline",
+    "name": "Ridgeline Fleet Fuel",
+    "category": "fleet fuel cards",
+    "emailDomains": [
+      "ridgelinefuel.example"
+    ],
+    "contact": {
+      "name": "Marcus Bell",
+      "email": "marcus.bell@ridgelinefuel.example",
+      "phone": "555-0117"
+    },
+    "remitAddress": "Ridgeline Fleet Fuel, PO Box 6120, Ashby Junction, OH 43311",
+    "bankOnFile": {
+      "bankName": "Stillwater Ridge Bank",
+      "routingNumber": "576877479",
+      "accountLast4": "1377",
+      "fingerprint": "2d6538549f3dff09"
+    },
+    "terms": "Net 20",
+    "since": "2025-12-19",
+    "timesPaid": 24,
+    "typicalBill": {
+      "minCents": 30000,
+      "maxCents": 45000
+    }
+  },
+  {
+    "id": "v-metro",
+    "name": "Metro Sheet Metal",
+    "category": "sheet metal and duct fittings",
+    "emailDomains": [
+      "metrosheetmetal.example"
+    ],
+    "contact": {
+      "name": "Priya Natarajan",
+      "email": "priya@metrosheetmetal.example",
+      "phone": "555-0123"
+    },
+    "remitAddress": "Metro Sheet Metal, 77 Foundry Row, Linwood Falls, OH 44102",
+    "bankOnFile": {
+      "bankName": "Brindle Bay Bank",
+      "routingNumber": "517966145",
+      "accountLast4": "7650",
+      "fingerprint": "cdf827e666ad2ecc"
+    },
+    "terms": "Net 30",
+    "since": "2025-12-19",
+    "timesPaid": 26,
+    "typicalBill": {
+      "minCents": 2000,
+      "maxCents": 265000
+    }
+  },
+  {
+    "id": "v-allied",
+    "name": "Allied Supply Co.",
+    "category": "HVAC parts and equipment",
+    "emailDomains": [
+      "alliedsupply.example"
+    ],
+    "contact": {
+      "name": "Greg Ostrowski",
+      "email": "greg.ostrowski@alliedsupply.example",
+      "phone": "555-0131"
+    },
+    "remitAddress": "Allied Supply Co., Dept. 88, Harrow Point, OH 43615",
+    "bankOnFile": {
+      "bankName": "Larkspur Commerce Bank",
+      "routingNumber": "538598987",
+      "accountLast4": "7567",
+      "fingerprint": "9e40386f96a260f9"
+    },
+    "terms": "Net 30",
+    "since": "2025-12-26",
+    "timesPaid": 69,
+    "typicalBill": {
+      "minCents": 3000,
+      "maxCents": 897000
+    }
+  },
+  {
+    "id": "v-summit",
+    "name": "Summit Uniforms",
+    "category": "uniform rental and laundry",
+    "emailDomains": [
+      "summituniforms.example"
+    ],
+    "contact": {
+      "name": "Leah Carver",
+      "email": "leah.carver@summituniforms.example",
+      "phone": "555-0138"
+    },
+    "remitAddress": "Summit Uniforms, PO Box 781, Glenmoor, OH 43207",
+    "bankOnFile": {
+      "bankName": "Tamarack Federal Credit Union",
+      "routingNumber": "548545124",
+      "accountLast4": "8331",
+      "fingerprint": "0d10632e4f54e77d"
+    },
+    "terms": "Net 15",
+    "since": "2025-12-19",
+    "timesPaid": 26,
+    "typicalBill": {
+      "minCents": 38000,
+      "maxCents": 45000
+    }
+  },
+  {
+    "id": "v-pioneer",
+    "name": "Pioneer Refrigerant Supply",
+    "category": "refrigerant and recovery supplies",
+    "emailDomains": [
+      "pioneerrefrigerant.example"
+    ],
+    "contact": {
+      "name": "Sam Okafor",
+      "email": "sam.okafor@pioneerrefrigerant.example",
+      "phone": "555-0156"
+    },
+    "remitAddress": "Pioneer Refrigerant Supply, 62 Coldwater Drive, Fallow Ridge, OH 44512",
+    "bankOnFile": {
+      "bankName": "Old Mill Savings Bank",
+      "routingNumber": "527263951",
+      "accountLast4": "4360",
+      "fingerprint": "d2fe51672e170aef"
+    },
+    "terms": "Net 30",
+    "since": "2025-12-19",
+    "timesPaid": 26,
+    "typicalBill": {
+      "minCents": 12000,
+      "maxCents": 368000
+    }
+  },
+  {
+    "id": "v-tallgrass",
+    "name": "Tallgrass Filter Supply",
+    "category": "air filters",
+    "emailDomains": [
+      "tallgrassfilter.example"
+    ],
+    "contact": {
+      "name": "Jenna Morrow",
+      "email": "jenna.morrow@tallgrassfilter.example",
+      "phone": "555-0161"
+    },
+    "remitAddress": "Tallgrass Filter Supply, 18 Prairie Mill Road, Corbin Mill, OH 43725",
+    "bankOnFile": {
+      "bankName": "Juniper Hollow Bank",
+      "routingNumber": "524347524",
+      "accountLast4": "7645",
+      "fingerprint": "108bcd6fb515494d"
+    },
+    "terms": "Net 30",
+    "since": "2025-12-19",
+    "timesPaid": 11,
+    "typicalBill": {
+      "minCents": 8000,
+      "maxCents": 120000
+    }
+  },
+  {
+    "id": "v-bramblecrest",
+    "name": "Bramblecrest Electrical Supply",
+    "category": "electrical supply",
+    "emailDomains": [
+      "bramblecrestelectric.example"
+    ],
+    "contact": {
+      "name": "Luis Ferreira",
+      "email": "luis.ferreira@bramblecrestelectric.example",
+      "phone": "555-0164"
+    },
+    "remitAddress": "Bramblecrest Electrical Supply, PO Box 1188, Easton Flats, OH 43612",
+    "bankOnFile": {
+      "bankName": "Ashgrove National Bank",
+      "routingNumber": "552369066",
+      "accountLast4": "8908",
+      "fingerprint": "d2d6039d961ef62c"
+    },
+    "terms": "Net 30",
+    "since": "2025-12-26",
+    "timesPaid": 36,
+    "typicalBill": {
+      "minCents": 2000,
+      "maxCents": 104000
+    }
+  },
+  {
+    "id": "v-copperwick",
+    "name": "Copperwick Controls",
+    "category": "thermostats and zoning controls",
+    "emailDomains": [
+      "copperwickcontrols.example"
+    ],
+    "contact": {
+      "name": "Hannah Lindqvist",
+      "email": "hannah.lindqvist@copperwickcontrols.example",
+      "phone": "555-0168"
+    },
+    "remitAddress": "Copperwick Controls, 540 Relay Court, Marlow Heights, OH 44121",
+    "bankOnFile": {
+      "bankName": "Juniper Hollow Bank",
+      "routingNumber": "524347524",
+      "accountLast4": "4091",
+      "fingerprint": "e231c435c37ba1d6"
+    },
+    "terms": "Net 30",
+    "since": "2026-07-03",
+    "timesPaid": 8,
+    "typicalBill": {
+      "minCents": 23000,
+      "maxCents": 271000
+    }
+  },
+  {
+    "id": "v-quarrylane",
+    "name": "Quarry Lane Pipe & Valve",
+    "category": "gas pipe, valves and fittings",
+    "emailDomains": [
+      "quarrylanepipe.example"
+    ],
+    "contact": {
+      "name": "Tom Brennan",
+      "email": "tom.brennan@quarrylanepipe.example",
+      "phone": "555-0172"
+    },
+    "remitAddress": "Quarry Lane Pipe & Valve, 9 Quarry Lane, Pike Hollow, OH 43832",
+    "bankOnFile": {
+      "bankName": "Brindle Bay Bank",
+      "routingNumber": "517966145",
+      "accountLast4": "8299",
+      "fingerprint": "62b8f54c5483ee3a"
+    },
+    "terms": "Net 30",
+    "since": "2026-01-09",
+    "timesPaid": 23,
+    "typicalBill": {
+      "minCents": 3000,
+      "maxCents": 98000
+    }
+  },
+  {
+    "id": "v-sablecrest",
+    "name": "Sablecrest Insulation Supply",
+    "category": "duct and pipe insulation",
+    "emailDomains": [
+      "sablecrestinsulation.example"
+    ],
+    "contact": {
+      "name": "Ivy Chen",
+      "email": "ivy.chen@sablecrestinsulation.example",
+      "phone": "555-0175"
+    },
+    "remitAddress": "Sablecrest Insulation Supply, 71 Batten Way, Easton Flats, OH 43612",
+    "bankOnFile": {
+      "bankName": "Old Mill Savings Bank",
+      "routingNumber": "527263951",
+      "accountLast4": "1680",
+      "fingerprint": "7890276bef45db49"
+    },
+    "terms": "Net 30",
+    "since": "2026-06-12",
+    "timesPaid": 6,
+    "typicalBill": {
+      "minCents": 24000,
+      "maxCents": 123000
+    }
+  },
+  {
+    "id": "v-windlass",
+    "name": "Windlass Crane & Rigging",
+    "category": "crane and rigging service",
+    "emailDomains": [
+      "windlasscrane.example"
+    ],
+    "contact": {
+      "name": "Bo Jansen",
+      "email": "bo.jansen@windlasscrane.example",
+      "phone": "555-0179"
+    },
+    "remitAddress": "Windlass Crane & Rigging, 3 Boom Yard Road, Harrow Point, OH 43615",
+    "bankOnFile": {
+      "bankName": "Fenwick Valley Bank",
+      "routingNumber": "594842949",
+      "accountLast4": "5207",
+      "fingerprint": "a2af0210d4171811"
+    },
+    "terms": "Net 15",
+    "since": "2026-05-29",
+    "timesPaid": 2,
+    "typicalBill": {
+      "minCents": 209000,
+      "maxCents": 234000
+    }
+  },
+  {
+    "id": "v-lakemont",
+    "name": "Lakemont Motor & Blower",
+    "category": "motors and blower parts",
+    "emailDomains": [
+      "lakemontmotor.example"
+    ],
+    "contact": {
+      "name": "Ray Dimitriou",
+      "email": "ray.dimitriou@lakemontmotor.example",
+      "phone": "555-0183"
+    },
+    "remitAddress": "Lakemont Motor & Blower, 1290 Armature Drive, Marlow Heights, OH 44121",
+    "bankOnFile": {
+      "bankName": "Ashgrove National Bank",
+      "routingNumber": "552369066",
+      "accountLast4": "0544",
+      "fingerprint": "d11a0046e11d4cb8"
+    },
+    "terms": "Net 30",
+    "since": "2026-02-20",
+    "timesPaid": 26,
+    "typicalBill": {
+      "minCents": 6000,
+      "maxCents": 171000
+    }
+  },
+  {
+    "id": "v-fernhill",
+    "name": "Fernhill Tool & Fastener",
+    "category": "tools and fasteners",
+    "emailDomains": [
+      "fernhilltool.example"
+    ],
+    "contact": {
+      "name": "Ana Ruiz",
+      "email": "ana.ruiz@fernhilltool.example",
+      "phone": "555-0114"
+    },
+    "remitAddress": "Fernhill Tool & Fastener, 455 Anvil Street, Brayton, OH 43420",
+    "bankOnFile": {
+      "bankName": "Brindle Bay Bank",
+      "routingNumber": "517966145",
+      "accountLast4": "7837",
+      "fingerprint": "6cd38344b60065f3"
+    },
+    "terms": "Net 30",
+    "since": "2025-12-26",
+    "timesPaid": 20,
+    "typicalBill": {
+      "minCents": 6000,
+      "maxCents": 48000
+    }
+  },
+  {
+    "id": "v-northgate",
+    "name": "Northgate Lift Rental",
+    "category": "lift and equipment rental",
+    "emailDomains": [
+      "northgatelift.example"
+    ],
+    "contact": {
+      "name": "Cole Whitaker",
+      "email": "cole.whitaker@northgatelift.example",
+      "phone": "555-0119"
+    },
+    "remitAddress": "Northgate Lift Rental, 88 Hoist Avenue, Glenmoor, OH 43207",
+    "bankOnFile": {
+      "bankName": "Ashgrove National Bank",
+      "routingNumber": "552369066",
+      "accountLast4": "9372",
+      "fingerprint": "8421051c9bbbc79c"
+    },
+    "terms": "Net 15",
+    "since": "2026-01-09",
+    "timesPaid": 16,
+    "typicalBill": {
+      "minCents": 25000,
+      "maxCents": 48000
+    }
+  },
+  {
+    "id": "v-oakhurst",
+    "name": "Oakhurst Fleet Service",
+    "category": "truck maintenance and repair",
+    "emailDomains": [
+      "oakhurstfleet.example"
+    ],
+    "contact": {
+      "name": "Mel Duarte",
+      "email": "mel.duarte@oakhurstfleet.example",
+      "phone": "555-0126"
+    },
+    "remitAddress": "Oakhurst Fleet Service, 640 Lube Lane, Ashby Junction, OH 43311",
+    "bankOnFile": {
+      "bankName": "Fenwick Valley Bank",
+      "routingNumber": "594842949",
+      "accountLast4": "3059",
+      "fingerprint": "58008fb9ae4833e0"
+    },
+    "terms": "Net 15",
+    "since": "2025-12-26",
+    "timesPaid": 35,
+    "typicalBill": {
+      "minCents": 14000,
+      "maxCents": 223000
+    }
+  },
+  {
+    "id": "v-bluestem",
+    "name": "Bluestem Disposal",
+    "category": "scrap and job-site waste hauling",
+    "emailDomains": [
+      "bluestemdisposal.example"
+    ],
+    "contact": {
+      "name": "Frank Moretti",
+      "email": "frank.moretti@bluestemdisposal.example",
+      "phone": "555-0129"
+    },
+    "remitAddress": "Bluestem Disposal, PO Box 455, Pike Hollow, OH 43832",
+    "bankOnFile": {
+      "bankName": "Tamarack Federal Credit Union",
+      "routingNumber": "548545124",
+      "accountLast4": "6239",
+      "fingerprint": "2f24b3e0301dd63e"
+    },
+    "terms": "Net 15",
+    "since": "2025-12-19",
+    "timesPaid": 52,
+    "typicalBill": {
+      "minCents": 18000,
+      "maxCents": 26000
+    }
+  },
+  {
+    "id": "v-silverbirch",
+    "name": "Silverbirch Office Supply",
+    "category": "office supplies",
+    "emailDomains": [
+      "silverbirchoffice.example"
+    ],
+    "contact": {
+      "name": "Joy Patterson",
+      "email": "joy.patterson@silverbirchoffice.example",
+      "phone": "555-0134"
+    },
+    "remitAddress": "Silverbirch Office Supply, 200 Paperwhite Plaza, Linwood Falls, OH 44102",
+    "bankOnFile": {
+      "bankName": "Fenwick Valley Bank",
+      "routingNumber": "594842949",
+      "accountLast4": "8233",
+      "fingerprint": "880adfb2924ebd60"
+    },
+    "terms": "Net 30",
+    "since": "2025-12-26",
+    "timesPaid": 18,
+    "typicalBill": {
+      "minCents": 4000,
+      "maxCents": 35000
+    }
+  },
+  {
+    "id": "v-kestrel",
+    "name": "Kestrel Line Communications",
+    "category": "business phone and internet",
+    "emailDomains": [
+      "kestrelline.example"
+    ],
+    "contact": {
+      "name": "Nora Fitch",
+      "email": "nora.fitch@kestrelline.example",
+      "phone": "555-0145"
+    },
+    "remitAddress": "Kestrel Line Communications, PO Box 3020, Harrow Point, OH 43615",
+    "bankOnFile": {
+      "bankName": "Stillwater Ridge Bank",
+      "routingNumber": "576877479",
+      "accountLast4": "5436",
+      "fingerprint": "21ac6da7a21a7147"
+    },
+    "terms": "Net 20",
+    "since": "2025-12-19",
+    "timesPaid": 12,
+    "typicalBill": {
+      "minCents": 28000,
+      "maxCents": 33000
+    }
+  },
+  {
+    "id": "v-tinwhistle",
+    "name": "Tinwhistle Field Software",
+    "category": "dispatch and scheduling software",
+    "emailDomains": [
+      "tinwhistlesoftware.example"
+    ],
+    "contact": {
+      "name": "Owen Park",
+      "email": "owen.park@tinwhistlesoftware.example",
+      "phone": "555-0148"
+    },
+    "remitAddress": "Tinwhistle Field Software, 600 Market Street, Suite 4, Brayton, OH 43420",
+    "bankOnFile": {
+      "bankName": "Stillwater Ridge Bank",
+      "routingNumber": "576877479",
+      "accountLast4": "0530",
+      "fingerprint": "8d095479c480b66c"
+    },
+    "terms": "Net 15",
+    "since": "2026-03-20",
+    "timesPaid": 9,
+    "typicalBill": {
+      "minCents": 34000,
+      "maxCents": 36000
+    }
+  },
+  {
+    "id": "v-gristmill",
+    "name": "Gristmill Print Shop",
+    "category": "printing and marketing materials",
+    "emailDomains": [
+      "gristmillprint.example"
+    ],
+    "contact": {
+      "name": "Rosa Lindgren",
+      "email": "rosa@gristmillprint.example",
+      "phone": "555-0151"
+    },
+    "remitAddress": "Gristmill Print Shop, 14 Press Street, Corbin Mill, OH 43725",
+    "bankOnFile": {
+      "bankName": "Juniper Hollow Bank",
+      "routingNumber": "524347524",
+      "accountLast4": "2882",
+      "fingerprint": "6d2f0e5acd308d2f"
+    },
+    "terms": "Net 30",
+    "since": "2025-12-26",
+    "timesPaid": 8,
+    "typicalBill": {
+      "minCents": 12000,
+      "maxCents": 48000
+    }
+  },
+  {
+    "id": "v-hollowbrook",
+    "name": "Hollowbrook Safety Supply",
+    "category": "safety gear",
+    "emailDomains": [
+      "hollowbrooksafety.example"
+    ],
+    "contact": {
+      "name": "Dev Mehta",
+      "email": "dev.mehta@hollowbrooksafety.example",
+      "phone": "555-0153"
+    },
+    "remitAddress": "Hollowbrook Safety Supply, 301 Hardhat Road, Fallow Ridge, OH 44512",
+    "bankOnFile": {
+      "bankName": "Fenwick Valley Bank",
+      "routingNumber": "594842949",
+      "accountLast4": "3575",
+      "fingerprint": "924b054c1eeaf1ce"
+    },
+    "terms": "Net 30",
+    "since": "2025-12-19",
+    "timesPaid": 20,
+    "typicalBill": {
+      "minCents": 9000,
+      "maxCents": 45000
+    }
+  }
+]

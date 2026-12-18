@@ -1,0 +1,2148 @@
+[
+  {
+    "id": "DEL-1021-1",
+    "poId": "PO-1021",
+    "receivedOn": "2025-12-10",
+    "lines": [
+      {
+        "sku": "HM-FUR80",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "HM-COIL36",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "HM-CPUMP",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1022-1",
+    "poId": "PO-1022",
+    "receivedOn": "2026-01-22",
+    "lines": [
+      {
+        "sku": "AS-HP48",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "AS-AH48",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "AS-HKT10",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "AS-LS50",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "AS-PAD36",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "AS-DSC60",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1023-1",
+    "poId": "PO-1023",
+    "receivedOn": "2026-02-17",
+    "lines": [
+      {
+        "sku": "PRS-410A-25",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "PRS-RCV50",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "PRS-N2-80",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1023-2",
+    "poId": "PO-1023",
+    "receivedOn": "2026-03-03",
+    "lines": [
+      {
+        "sku": "PRS-454B-25",
+        "qtyReceived": 4
+      }
+    ]
+  },
+  {
+    "id": "DEL-1024-1",
+    "poId": "PO-1024",
+    "receivedOn": "2026-03-20",
+    "lines": [
+      {
+        "sku": "MSM-TRUNK8",
+        "qtyReceived": 24
+      },
+      {
+        "sku": "MSM-TO8",
+        "qtyReceived": 30
+      },
+      {
+        "sku": "MSM-BOOT-C10",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "MSM-PLN20",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "MSM-TAPE-C24",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "MSM-EL6-C12",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1025-1",
+    "poId": "PO-1025",
+    "receivedOn": "2026-04-20",
+    "lines": [
+      {
+        "sku": "HM-AC24",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "HM-AC36",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "HM-LS35",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "HM-PAD32",
+        "qtyReceived": 4
+      }
+    ]
+  },
+  {
+    "id": "DEL-1025-2",
+    "poId": "PO-1025",
+    "receivedOn": "2026-05-04",
+    "lines": [
+      {
+        "sku": "HM-HP36",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "HM-LS35",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "HM-PAD32",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1026-1",
+    "poId": "PO-1026",
+    "receivedOn": "2026-05-19",
+    "lines": [
+      {
+        "sku": "WCR-CRANE35",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "WCR-RIGGER",
+        "qtyReceived": 8
+      },
+      {
+        "sku": "WCR-MOB",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1027-1",
+    "poId": "PO-1027",
+    "receivedOn": "2026-06-22",
+    "lines": [
+      {
+        "sku": "CWC-ZP3",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "CWC-ZD8",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "CWC-T900W",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "CWC-RS",
+        "qtyReceived": 4
+      }
+    ]
+  },
+  {
+    "id": "DEL-1028-1",
+    "poId": "PO-1028",
+    "receivedOn": "2026-07-27",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qtyReceived": 9
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qtyReceived": 8
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "TFS-20255",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1028-2",
+    "poId": "PO-1028",
+    "receivedOn": "2026-08-10",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qtyReceived": 8
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "TFS-20255",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1028-3",
+    "poId": "PO-1028",
+    "receivedOn": "2026-08-24",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qtyReceived": 8
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qtyReceived": 7
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "TFS-16254",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1028-4",
+    "poId": "PO-1028",
+    "receivedOn": "2026-09-08",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qtyReceived": 8
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "TFS-20255",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1028-5",
+    "poId": "PO-1028",
+    "receivedOn": "2026-09-21",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qtyReceived": 7
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qtyReceived": 8
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "TFS-20255",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1028-6",
+    "poId": "PO-1028",
+    "receivedOn": "2026-10-05",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qtyReceived": 8
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "TFS-20255",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1028-7",
+    "poId": "PO-1028",
+    "receivedOn": "2026-10-19",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qtyReceived": 7
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "TFS-16254",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "TFS-20255",
+        "qtyReceived": 3
+      }
+    ]
+  },
+  {
+    "id": "DEL-1028-8",
+    "poId": "PO-1028",
+    "receivedOn": "2026-11-02",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qtyReceived": 9
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qtyReceived": 8
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "TFS-16254",
+        "qtyReceived": 3
+      }
+    ]
+  },
+  {
+    "id": "DEL-1028-9",
+    "poId": "PO-1028",
+    "receivedOn": "2026-11-18",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qtyReceived": 10
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "TFS-16254",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "TFS-20255",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1028-10",
+    "poId": "PO-1028",
+    "receivedOn": "2026-11-23",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qtyReceived": 7
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "TFS-16254",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "TFS-20255",
+        "qtyReceived": 3
+      }
+    ]
+  },
+  {
+    "id": "DEL-1028-11",
+    "poId": "PO-1028",
+    "receivedOn": "2026-11-30",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qtyReceived": 9
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "TFS-16254",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "TFS-20255",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1028-12",
+    "poId": "PO-1028",
+    "receivedOn": "2026-12-07",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qtyReceived": 8
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "TFS-20255",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1028-13",
+    "poId": "PO-1028",
+    "receivedOn": "2026-12-10",
+    "lines": [
+      {
+        "sku": "TFS-16251-C12",
+        "qtyReceived": 10
+      },
+      {
+        "sku": "TFS-20251-C12",
+        "qtyReceived": 8
+      },
+      {
+        "sku": "TFS-14201-C12",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1029-1",
+    "poId": "PO-1029",
+    "receivedOn": "2026-08-24",
+    "lines": [
+      {
+        "sku": "BES-NM122",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "BES-DSC30F",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "BES-WHIP34",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "BES-BRK30",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "BES-CONT30",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "BES-CAP455",
+        "qtyReceived": 6
+      }
+    ]
+  },
+  {
+    "id": "DEL-1029-2",
+    "poId": "PO-1029",
+    "receivedOn": "2026-09-08",
+    "lines": [
+      {
+        "sku": "BES-NM122",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "BES-DSC30F",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "BES-WHIP34",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "BES-BRK30",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "BES-CONT30",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "BES-CAP455",
+        "qtyReceived": 6
+      }
+    ]
+  },
+  {
+    "id": "DEL-1029-3",
+    "poId": "PO-1029",
+    "receivedOn": "2026-09-21",
+    "lines": [
+      {
+        "sku": "BES-NM122",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "BES-DSC30F",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "BES-WHIP34",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "BES-BRK30",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "BES-CONT30",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "BES-CAP455",
+        "qtyReceived": 10
+      }
+    ]
+  },
+  {
+    "id": "DEL-1029-4",
+    "poId": "PO-1029",
+    "receivedOn": "2026-10-05",
+    "lines": [
+      {
+        "sku": "BES-NM122",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "BES-DSC30F",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "BES-WHIP34",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "BES-BRK30",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "BES-CONT30",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "BES-CAP455",
+        "qtyReceived": 5
+      }
+    ]
+  },
+  {
+    "id": "DEL-1029-5",
+    "poId": "PO-1029",
+    "receivedOn": "2026-10-19",
+    "lines": [
+      {
+        "sku": "BES-NM122",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "BES-DSC30F",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "BES-WHIP34",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "BES-BRK30",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "BES-CONT30",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "BES-CAP455",
+        "qtyReceived": 5
+      }
+    ]
+  },
+  {
+    "id": "DEL-1029-6",
+    "poId": "PO-1029",
+    "receivedOn": "2026-11-03",
+    "lines": [
+      {
+        "sku": "BES-NM122",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "BES-DSC30F",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "BES-WHIP34",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "BES-BRK30",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "BES-CONT30",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "BES-CAP455",
+        "qtyReceived": 5
+      }
+    ]
+  },
+  {
+    "id": "DEL-1029-7",
+    "poId": "PO-1029",
+    "receivedOn": "2026-11-17",
+    "lines": [
+      {
+        "sku": "BES-NM122",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "BES-DSC30F",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "BES-WHIP34",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "BES-BRK30",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "BES-CONT30",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "BES-CAP455",
+        "qtyReceived": 7
+      }
+    ]
+  },
+  {
+    "id": "DEL-1029-8",
+    "poId": "PO-1029",
+    "receivedOn": "2026-11-24",
+    "lines": [
+      {
+        "sku": "BES-NM122",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "BES-DSC30F",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "BES-WHIP34",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "BES-BRK30",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "BES-CONT30",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "BES-CAP455",
+        "qtyReceived": 10
+      }
+    ]
+  },
+  {
+    "id": "DEL-1029-9",
+    "poId": "PO-1029",
+    "receivedOn": "2026-12-01",
+    "lines": [
+      {
+        "sku": "BES-NM122",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "BES-DSC30F",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "BES-WHIP34",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "BES-BRK30",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "BES-CONT30",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "BES-CAP455",
+        "qtyReceived": 8
+      }
+    ]
+  },
+  {
+    "id": "DEL-1029-10",
+    "poId": "PO-1029",
+    "receivedOn": "2026-12-08",
+    "lines": [
+      {
+        "sku": "BES-NM122",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "BES-DSC30F",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "BES-WHIP34",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "BES-BRK30",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "BES-CONT30",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "BES-CAP455",
+        "qtyReceived": 8
+      }
+    ]
+  },
+  {
+    "id": "DEL-1030-1",
+    "poId": "PO-1030",
+    "receivedOn": "2026-09-15",
+    "lines": [
+      {
+        "sku": "LMB-ECM12",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "LMB-IND",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "LMB-CFM14",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "LMB-CAP10-B10",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1030-2",
+    "poId": "PO-1030",
+    "receivedOn": "2026-09-29",
+    "lines": [
+      {
+        "sku": "LMB-ECM12",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "LMB-IND",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "LMB-CFM14",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "LMB-BW108",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "LMB-CAP10-B10",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1030-3",
+    "poId": "PO-1030",
+    "receivedOn": "2026-10-13",
+    "lines": [
+      {
+        "sku": "LMB-ECM12",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "LMB-CFM14",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "LMB-CAP10-B10",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1030-4",
+    "poId": "PO-1030",
+    "receivedOn": "2026-10-27",
+    "lines": [
+      {
+        "sku": "LMB-ECM12",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "LMB-IND",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "LMB-CFM14",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "LMB-BW108",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "LMB-CAP10-B10",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1030-5",
+    "poId": "PO-1030",
+    "receivedOn": "2026-11-10",
+    "lines": [
+      {
+        "sku": "LMB-ECM12",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "LMB-IND",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "LMB-CFM14",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "LMB-CAP10-B10",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1030-6",
+    "poId": "PO-1030",
+    "receivedOn": "2026-11-17",
+    "lines": [
+      {
+        "sku": "LMB-ECM12",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "LMB-CFM14",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "LMB-BW108",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "LMB-CAP10-B10",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1030-7",
+    "poId": "PO-1030",
+    "receivedOn": "2026-11-25",
+    "lines": [
+      {
+        "sku": "LMB-ECM12",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "LMB-CFM14",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "LMB-BW108",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "LMB-CAP10-B10",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1030-8",
+    "poId": "PO-1030",
+    "receivedOn": "2026-12-02",
+    "lines": [
+      {
+        "sku": "LMB-ECM12",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "LMB-IND",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "LMB-CFM14",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "LMB-BW108",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "LMB-CAP10-B10",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1030-9",
+    "poId": "PO-1030",
+    "receivedOn": "2026-12-09",
+    "lines": [
+      {
+        "sku": "LMB-ECM12",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "LMB-CFM14",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "LMB-CAP10-B10",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1031-1",
+    "poId": "PO-1031",
+    "receivedOn": "2026-10-16",
+    "lines": [
+      {
+        "sku": "MSM-EL6-C12",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "MSM-PIPE6",
+        "qtyReceived": 40
+      }
+    ]
+  },
+  {
+    "id": "DEL-1031-2",
+    "poId": "PO-1031",
+    "receivedOn": "2026-12-08",
+    "lines": [
+      {
+        "sku": "MSM-EL6-C12",
+        "qtyReceived": 6
+      }
+    ]
+  },
+  {
+    "id": "DEL-1032-1",
+    "poId": "PO-1032",
+    "receivedOn": "2026-10-14",
+    "lines": [
+      {
+        "sku": "QLP-BLK34",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "QLP-CSST34",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "QLP-BV34",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "QLP-FLEX48",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "QLP-SDT34",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "QLP-FIT-B25",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1032-2",
+    "poId": "PO-1032",
+    "receivedOn": "2026-10-28",
+    "lines": [
+      {
+        "sku": "QLP-BLK34",
+        "qtyReceived": 7
+      },
+      {
+        "sku": "QLP-CSST34",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "QLP-BV34",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "QLP-FLEX48",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "QLP-SDT34",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "QLP-FIT-B25",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1032-3",
+    "poId": "PO-1032",
+    "receivedOn": "2026-11-09",
+    "lines": [
+      {
+        "sku": "QLP-BLK34",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "QLP-CSST34",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "QLP-BV34",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "QLP-FLEX48",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "QLP-SDT34",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "QLP-FIT-B25",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1032-4",
+    "poId": "PO-1032",
+    "receivedOn": "2026-11-19",
+    "lines": [
+      {
+        "sku": "QLP-BLK34",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "QLP-CSST34",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "QLP-BV34",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "QLP-FLEX48",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "QLP-SDT34",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "QLP-FIT-B25",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1032-5",
+    "poId": "PO-1032",
+    "receivedOn": "2026-12-02",
+    "lines": [
+      {
+        "sku": "QLP-BLK34",
+        "qtyReceived": 9
+      },
+      {
+        "sku": "QLP-CSST34",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "QLP-BV34",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "QLP-FLEX48",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "QLP-SDT34",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "QLP-FIT-B25",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1033-1",
+    "poId": "PO-1033",
+    "receivedOn": "2026-10-20",
+    "lines": [
+      {
+        "sku": "AS-MS12",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "AS-MSLS",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "AS-WALL",
+        "qtyReceived": 3
+      }
+    ]
+  },
+  {
+    "id": "DEL-1034-1",
+    "poId": "PO-1034",
+    "receivedOn": "2026-10-26",
+    "lines": [
+      {
+        "sku": "SIS-FD8",
+        "qtyReceived": 9
+      },
+      {
+        "sku": "SIS-FD6",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "SIS-WRAP6",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "SIS-PI78-B30",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1034-2",
+    "poId": "PO-1034",
+    "receivedOn": "2026-11-09",
+    "lines": [
+      {
+        "sku": "SIS-FD8",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "SIS-FD6",
+        "qtyReceived": 9
+      },
+      {
+        "sku": "SIS-WRAP6",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "SIS-PI78-B30",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1034-3",
+    "poId": "PO-1034",
+    "receivedOn": "2026-11-18",
+    "lines": [
+      {
+        "sku": "SIS-FD8",
+        "qtyReceived": 9
+      },
+      {
+        "sku": "SIS-FD6",
+        "qtyReceived": 9
+      },
+      {
+        "sku": "SIS-WRAP6",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "SIS-PI78-B30",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1034-4",
+    "poId": "PO-1034",
+    "receivedOn": "2026-11-30",
+    "lines": [
+      {
+        "sku": "SIS-FD8",
+        "qtyReceived": 7
+      },
+      {
+        "sku": "SIS-FD6",
+        "qtyReceived": 8
+      },
+      {
+        "sku": "SIS-WRAP6",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "SIS-PI78-B30",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1034-5",
+    "poId": "PO-1034",
+    "receivedOn": "2026-12-09",
+    "lines": [
+      {
+        "sku": "SIS-FD8",
+        "qtyReceived": 8
+      },
+      {
+        "sku": "SIS-FD6",
+        "qtyReceived": 9
+      },
+      {
+        "sku": "SIS-WRAP6",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "SIS-PI78-B30",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1035-1",
+    "poId": "PO-1035",
+    "receivedOn": "2026-10-28",
+    "lines": [
+      {
+        "sku": "HM-FUR60",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "HM-COIL36",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "HM-CPUMP",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1035-2",
+    "poId": "PO-1035",
+    "receivedOn": "2026-11-24",
+    "lines": [
+      {
+        "sku": "HM-FUR60",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "HM-COIL36",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1035-3",
+    "poId": "PO-1035",
+    "receivedOn": "2026-12-03",
+    "lines": [
+      {
+        "sku": "HM-FUR60",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "HM-COIL36",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "HM-CPUMP",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1036-1",
+    "poId": "PO-1036",
+    "receivedOn": "2026-11-02",
+    "lines": [
+      {
+        "sku": "CWC-T400",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "CWC-T900W",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "CWC-RS",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "CWC-ZD8",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1036-2",
+    "poId": "PO-1036",
+    "receivedOn": "2026-11-20",
+    "lines": [
+      {
+        "sku": "CWC-T400",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "CWC-T900W",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "CWC-RS",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "CWC-ZD8",
+        "qtyReceived": 3
+      }
+    ]
+  },
+  {
+    "id": "DEL-1036-3",
+    "poId": "PO-1036",
+    "receivedOn": "2026-12-01",
+    "lines": [
+      {
+        "sku": "CWC-T400",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "CWC-T900W",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "CWC-RS",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "CWC-ZD8",
+        "qtyReceived": 3
+      }
+    ]
+  },
+  {
+    "id": "DEL-1036-4",
+    "poId": "PO-1036",
+    "receivedOn": "2026-12-08",
+    "lines": [
+      {
+        "sku": "CWC-T400",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "CWC-T900W",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "CWC-RS",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "CWC-ZD8",
+        "qtyReceived": 3
+      }
+    ]
+  },
+  {
+    "id": "DEL-1037-1",
+    "poId": "PO-1037",
+    "receivedOn": "2026-11-02",
+    "lines": [
+      {
+        "sku": "PRS-454B-25",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "PRS-RCV50",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "PRS-N2-80",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "PRS-FD38-B12",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1037-2",
+    "poId": "PO-1037",
+    "receivedOn": "2026-11-19",
+    "lines": [
+      {
+        "sku": "PRS-454B-25",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "PRS-RCV50",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "PRS-N2-80",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "PRS-FD38-B12",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1037-3",
+    "poId": "PO-1037",
+    "receivedOn": "2026-11-27",
+    "lines": [
+      {
+        "sku": "PRS-454B-25",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "PRS-RCV50",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "PRS-N2-80",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "PRS-FD38-B12",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1037-4",
+    "poId": "PO-1037",
+    "receivedOn": "2026-12-03",
+    "lines": [
+      {
+        "sku": "PRS-454B-25",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "PRS-410A-25",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "PRS-N2-80",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "PRS-FD38-B12",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1037-5",
+    "poId": "PO-1037",
+    "receivedOn": "2026-12-10",
+    "lines": [
+      {
+        "sku": "PRS-454B-25",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "PRS-410A-25",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "PRS-N2-80",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "PRS-FD38-B12",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1038-1",
+    "poId": "PO-1038",
+    "receivedOn": "2026-12-04",
+    "lines": [
+      {
+        "sku": "AS-HP48",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "AS-AH48",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "AS-HKT10",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "AS-LS50",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "AS-PAD36",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "AS-DSC60",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1039-1",
+    "poId": "PO-1039",
+    "receivedOn": "2026-11-09",
+    "lines": [
+      {
+        "sku": "MSM-EL4-C12",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "MSM-BOOT-C10",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "MSM-TO8",
+        "qtyReceived": 11
+      },
+      {
+        "sku": "MSM-TRUNK8",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "MSM-TAPE-C24",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1039-2",
+    "poId": "PO-1039",
+    "receivedOn": "2026-11-20",
+    "lines": [
+      {
+        "sku": "MSM-EL4-C12",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "MSM-BOOT-C10",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "MSM-TO8",
+        "qtyReceived": 12
+      },
+      {
+        "sku": "MSM-TRUNK8",
+        "qtyReceived": 11
+      }
+    ]
+  },
+  {
+    "id": "DEL-1039-3",
+    "poId": "PO-1039",
+    "receivedOn": "2026-11-30",
+    "lines": [
+      {
+        "sku": "MSM-EL4-C12",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "MSM-BOOT-C10",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "MSM-TO8",
+        "qtyReceived": 9
+      },
+      {
+        "sku": "MSM-TRUNK8",
+        "qtyReceived": 9
+      },
+      {
+        "sku": "MSM-PLN20",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1039-4",
+    "poId": "PO-1039",
+    "receivedOn": "2026-12-04",
+    "lines": [
+      {
+        "sku": "MSM-EL4-C12",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "MSM-BOOT-C10",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "MSM-TO8",
+        "qtyReceived": 12
+      },
+      {
+        "sku": "MSM-TRUNK8",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "MSM-TAPE-C24",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1039-5",
+    "poId": "PO-1039",
+    "receivedOn": "2026-12-10",
+    "lines": [
+      {
+        "sku": "MSM-EL4-C12",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "MSM-BOOT-C10",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "MSM-TO8",
+        "qtyReceived": 8
+      },
+      {
+        "sku": "MSM-TRUNK8",
+        "qtyReceived": 7
+      },
+      {
+        "sku": "MSM-TAPE-C24",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1040-1",
+    "poId": "PO-1040",
+    "receivedOn": "2026-11-11",
+    "lines": [
+      {
+        "sku": "WCR-CRANE35",
+        "qtyReceived": 4
+      },
+      {
+        "sku": "WCR-RIGGER",
+        "qtyReceived": 8
+      },
+      {
+        "sku": "WCR-MOB",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1040-2",
+    "poId": "PO-1040",
+    "receivedOn": "2026-12-03",
+    "lines": [
+      {
+        "sku": "WCR-CRANE35",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "WCR-RIGGER",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "WCR-MOB",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1040-3",
+    "poId": "PO-1040",
+    "receivedOn": "2026-12-08",
+    "lines": [
+      {
+        "sku": "WCR-CRANE35",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "WCR-RIGGER",
+        "qtyReceived": 10
+      },
+      {
+        "sku": "WCR-MOB",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1041-1",
+    "poId": "PO-1041",
+    "receivedOn": "2026-11-30",
+    "lines": [
+      {
+        "sku": "TFS-16254",
+        "qtyReceived": 20
+      },
+      {
+        "sku": "TFS-20255",
+        "qtyReceived": 20
+      }
+    ]
+  },
+  {
+    "id": "DEL-1042-1",
+    "poId": "PO-1042",
+    "receivedOn": "2026-12-07",
+    "lines": [
+      {
+        "sku": "HM-AC36",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "HM-FUR80",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "HM-LS35",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "HM-PAD32",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "HM-CPUMP",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1043-1",
+    "poId": "PO-1043",
+    "receivedOn": "2026-11-25",
+    "lines": [
+      {
+        "sku": "HM-HP36",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "HM-AH36",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "HM-LS35",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "HM-PAD32",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1043-2",
+    "poId": "PO-1043",
+    "receivedOn": "2026-12-02",
+    "lines": [
+      {
+        "sku": "HM-HP36",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "HM-AH36",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1043-3",
+    "poId": "PO-1043",
+    "receivedOn": "2026-12-10",
+    "lines": [
+      {
+        "sku": "HM-HP36",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "HM-AH36",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "HM-LS35",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "HM-PAD32",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1044-1",
+    "poId": "PO-1044",
+    "receivedOn": "2026-11-23",
+    "lines": [
+      {
+        "sku": "BES-DSC30F",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "BES-WHIP34",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "BES-BRK30",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "BES-NM122",
+        "qtyReceived": 4
+      }
+    ]
+  },
+  {
+    "id": "DEL-1045-1",
+    "poId": "PO-1045",
+    "receivedOn": "2026-11-24",
+    "lines": [
+      {
+        "sku": "AS-MS12",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "AS-MSLS",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "AS-WALL",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1045-2",
+    "poId": "PO-1045",
+    "receivedOn": "2026-12-01",
+    "lines": [
+      {
+        "sku": "AS-MS12",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "AS-MSLS",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "AS-WALL",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "AS-DSC60",
+        "qtyReceived": 4
+      }
+    ]
+  },
+  {
+    "id": "DEL-1045-3",
+    "poId": "PO-1045",
+    "receivedOn": "2026-12-09",
+    "lines": [
+      {
+        "sku": "AS-MS12",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "AS-MSLS",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "AS-WALL",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1046-1",
+    "poId": "PO-1046",
+    "receivedOn": "2026-12-01",
+    "lines": [
+      {
+        "sku": "LMB-ECM12",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "LMB-CAP10-B10",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1047-1",
+    "poId": "PO-1047",
+    "receivedOn": "2026-12-07",
+    "lines": [
+      {
+        "sku": "PRS-454B-25",
+        "qtyReceived": 5
+      },
+      {
+        "sku": "PRS-RCV50",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "PRS-FD38-B12",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "PRS-N2-80",
+        "qtyReceived": 4
+      }
+    ]
+  },
+  {
+    "id": "DEL-1048-1",
+    "poId": "PO-1048",
+    "receivedOn": "2026-12-03",
+    "lines": [
+      {
+        "sku": "CWC-ZP3",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "CWC-ZD8",
+        "qtyReceived": 6
+      },
+      {
+        "sku": "CWC-T900W",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "CWC-RS",
+        "qtyReceived": 2
+      }
+    ]
+  },
+  {
+    "id": "DEL-1048-2",
+    "poId": "PO-1048",
+    "receivedOn": "2026-12-10",
+    "lines": [
+      {
+        "sku": "CWC-ZP3",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "CWC-ZD8",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "CWC-T900W",
+        "qtyReceived": 1
+      },
+      {
+        "sku": "CWC-RS",
+        "qtyReceived": 1
+      }
+    ]
+  },
+  {
+    "id": "DEL-1049-1",
+    "poId": "PO-1049",
+    "receivedOn": "2026-12-07",
+    "lines": [
+      {
+        "sku": "QLP-CSST34",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "QLP-BV34",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "QLP-FLEX48",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "QLP-SDT34",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "QLP-BLK34",
+        "qtyReceived": 5
+      }
+    ]
+  },
+  {
+    "id": "DEL-1049-2",
+    "poId": "PO-1049",
+    "receivedOn": "2026-12-11",
+    "lines": [
+      {
+        "sku": "QLP-CSST34",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "QLP-BV34",
+        "qtyReceived": 3
+      },
+      {
+        "sku": "QLP-FLEX48",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "QLP-SDT34",
+        "qtyReceived": 2
+      },
+      {
+        "sku": "QLP-BLK34",
+        "qtyReceived": 4
+      }
+    ]
+  }
+]
