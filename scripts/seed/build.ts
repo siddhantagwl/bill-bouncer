@@ -7,6 +7,7 @@ import { fingerprintAccount, last4 } from "@/lib/domain/fingerprint";
 import type { Delivery, IncomingBill, PastBill, PurchaseOrder, Vendor } from "@/lib/domain/types";
 import { renderBillDraft, type BillDraft, type RenderedBill } from "./compose";
 import { buildLedgerOrders, planPastBills } from "./ledger";
+import { DEMO_TODAY } from "./calendar";
 import { InvoiceNumberBook } from "./numbering";
 import { createSeededRandom } from "./prng";
 import { SeedContext, type DeferredBill } from "./scenario-kit";
@@ -103,6 +104,34 @@ function expectInboxFacts(inbox: IncomingBill[]): void {
   }
 }
 
+const SAME_AMOUNT_WINDOW_DAYS = 30;
+
+function daysBefore(laterIso: string, earlierIso: string): number {
+  return Math.round((Date.parse(`${laterIso}T00:00:00Z`) - Date.parse(`${earlierIso}T00:00:00Z`)) / 86_400_000);
+}
+
+/**
+ * A bill that should end 'ready' must not repeat the amount of a bill paid to the same supplier in
+ * the 30 days before DEMO_TODAY: the check engine holds that as a possible duplicate (R-DUP-AMOUNT).
+ */
+function expectNoRecentSameAmount(bills: IncomingBill[], vendors: Vendor[], pastBills: PastBill[]): void {
+  for (const bill of bills) {
+    if (bill.label?.expectedLane !== "ready") continue;
+    const domain = bill.email?.fromAddress.split("@")[1];
+    const vendor = vendors.find((v) => domain !== undefined && v.emailDomains.includes(domain));
+    if (!vendor) continue;
+    const amountCents = Math.round(bill.label.expected.total * 100);
+    const repeat = pastBills.find((past) => {
+      if (past.vendorId !== vendor.id || past.amountCents !== amountCents) return false;
+      const days = daysBefore(DEMO_TODAY, past.paidOn);
+      return days >= 0 && days <= SAME_AMOUNT_WINDOW_DAYS;
+    });
+    if (repeat) {
+      throw new Error(`${bill.id} (${vendor.id}, ${amountCents} cents) repeats ${repeat.invoiceNumber}, paid ${repeat.paidOn}.`);
+    }
+  }
+}
+
 export async function buildSeedData(): Promise<SeedOutput> {
   const orders = buildLedgerOrders();
   const book = new InvoiceNumberBook(VENDORS);
@@ -138,6 +167,7 @@ export async function buildSeedData(): Promise<SeedOutput> {
   const labeled = await renderSet(labeledDrafts, (_draft, index) => `lab-${String(index + 1).padStart(2, "0")}`);
   const cleanDrafts = createSeededRandom("clean-month-order").shuffled(composeAll(cleanMonthPlans));
   const cleanMonth = await renderSet(cleanDrafts, (_draft, index) => `cm-${String(index + 1).padStart(2, "0")}`);
+  expectNoRecentSameAmount([...inbox, ...labeled, ...cleanMonth].map((r) => r.bill), vendors, pastBills);
 
   const files: SeedFile[] = [
     jsonFile("src/data/vendors.json", vendors),

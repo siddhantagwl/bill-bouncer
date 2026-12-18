@@ -1516,7 +1516,7 @@
     "lines": [
       {
         "sku": "PRS-454B-25",
-        "qtyReceived": 3
+        "qtyReceived": 2
       },
       {
         "sku": "PRS-RCV50",
@@ -1547,7 +1547,7 @@
       },
       {
         "sku": "PRS-N2-80",
-        "qtyReceived": 1
+        "qtyReceived": 3
       },
       {
         "sku": "PRS-FD38-B12",

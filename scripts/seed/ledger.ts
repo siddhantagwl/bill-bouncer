@@ -53,6 +53,7 @@ interface BlanketPoPlan {
   issuedOn: string;
   /** Quantity range per release, per sku. */
   mix: [sku: string, min: number, max: number][];
+  /** `force` pins a release's quantity for a sku (the random draw is still made and discarded). */
   releases: { on: string; force?: [sku: string, qty: number][] }[];
 }
 
@@ -300,10 +301,13 @@ const PO_PLANS: PoPlan[] = [
       ["PRS-N2-80", 1, 4],
       ["PRS-FD38-B12", 0, 1],
     ],
+    // Releases 2 and 3 are pinned so they don't repeat release 1 exactly: a legitimate bill for
+    // the same amount as one paid in the last 30 days would (rightly) be held as a possible
+    // duplicate (R-DUP-AMOUNT), and these two are billed in the eval sets as clean bills.
     releases: [
       { on: "2026-11-02" },
-      { on: "2026-11-19" },
-      { on: "2026-11-27" },
+      { on: "2026-11-19", force: [["PRS-454B-25", 2]] },
+      { on: "2026-11-27", force: [["PRS-N2-80", 3]] },
       { on: "2026-12-03" },
       { on: "2026-12-10", force: [["PRS-FD38-B12", 1]] },
     ],
@@ -543,7 +547,10 @@ function blanketReleases(plan: BlanketPoPlan): { on: string; items: [string, num
     const forced = new Map(release.force ?? []);
     const items: [string, number][] = [];
     for (const [sku, min, max] of plan.mix) {
-      const qty = forced.get(sku) ?? rng.int(min, max);
+      // Always draw, even when the quantity is forced, so forcing one release never shifts the
+      // quantities generated for the releases after it.
+      const drawn = rng.int(min, max);
+      const qty = forced.get(sku) ?? drawn;
       if (qty > 0) items.push([sku, qty]);
     }
     return { on: release.on, items };
