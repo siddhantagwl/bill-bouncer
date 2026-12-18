@@ -53,16 +53,41 @@ async function parseJsonSafely(response: Response): Promise<unknown> {
 
 const SESSION_BUSY_RETRIES = 2;
 
+/**
+ * A live check is a few seconds; 90 s means something upstream is stuck (for example a bot-check
+ * script that failed to load and never released the request). Fail visibly instead of spinning.
+ */
+export const API_REQUEST_TIMEOUT_MS = 90_000;
+
 function waitMs(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+class ApiRequestTimeoutError extends Error {}
+
+/** Races the request against a timer, so even a wrapped fetch that never settles can't hang the UI. */
+function fetchWithDeadline(path: string, init: RequestInit, timeoutMs: number): Promise<Response> {
+  const controller = new AbortController();
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const deadline = new Promise<never>((_, reject) => {
+    timer = setTimeout(() => {
+      controller.abort();
+      reject(new ApiRequestTimeoutError());
+    }, timeoutMs);
+  });
+  const request = fetch(path, { ...init, signal: controller.signal, credentials: "same-origin", cache: "no-store" });
+  return Promise.race([request, deadline]).finally(() => clearTimeout(timer));
 }
 
 async function requestApi<T>(path: string, init: RequestInit = {}): Promise<T> {
   for (let attempt = 0; ; attempt += 1) {
     let response: Response;
     try {
-      response = await fetch(path, { ...init, credentials: "same-origin", cache: "no-store" });
+      response = await fetchWithDeadline(path, init, API_REQUEST_TIMEOUT_MS);
     } catch (error) {
+      if (error instanceof ApiRequestTimeoutError || (error instanceof DOMException && error.name === "AbortError")) {
+        throw new ApiRequestError(0, "timeout", "The server took too long to answer. Please try again.", null);
+      }
       if (error instanceof TypeError) {
         throw new ApiRequestError(0, "network", "We couldn't reach the server. Check your connection and try again.", null);
       }
