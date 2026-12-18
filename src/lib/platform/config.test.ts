@@ -229,6 +229,23 @@ describe("Redis and Langfuse detection", () => {
     expect(settings.app.langfuseConfigured).toBe(false);
   });
 
+  it("refuses to make live model calls in production without Redis: budget and limits would be per instance (WEBSEC-3)", () => {
+    expect(() => parsePlatformSettings({ NODE_ENV: "production", OPENAI_API_KEY: "sk-test", ...PRODUCTION_SECRETS })).toThrow(ConfigError);
+    expect(() => parsePlatformSettings({ NODE_ENV: "production", OPENAI_API_KEY: "sk-test", ...PRODUCTION_SECRETS })).toThrow(
+      /UPSTASH_REDIS_REST_URL and UPSTASH_REDIS_REST_TOKEN \(or KV_REST_API_URL and KV_REST_API_TOKEN\)/,
+    );
+    // Offline in production is fine without Redis (no money at stake), and so is live with Redis.
+    expect(parsePlatformSettings({ NODE_ENV: "production", OPENAI_API_KEY: "sk-test", MODEL_PROVIDER: "offline", ...PRODUCTION_SECRETS }).app.offline).toBe(true);
+    const withRedis = parsePlatformSettings({
+      NODE_ENV: "production",
+      OPENAI_API_KEY: "sk-test",
+      UPSTASH_REDIS_REST_URL: "https://redis.example",
+      UPSTASH_REDIS_REST_TOKEN: "token",
+      ...PRODUCTION_SECRETS,
+    });
+    expect(withRedis.app).toMatchObject({ offline: false, redisConfigured: true });
+  });
+
   it("warns once when production runs without Redis", () => {
     parsePlatformSettings({ NODE_ENV: "production", ...PRODUCTION_SECRETS });
     parsePlatformSettings({ NODE_ENV: "production", ...PRODUCTION_SECRETS });

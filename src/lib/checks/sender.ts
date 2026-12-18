@@ -52,7 +52,7 @@ function findOwnerOfSubdomain(domain: string, vendors: Vendor[]): Vendor | null 
  * look-alike letters (rn/m, vv/w, cl/d, 0/o, 1/l, I/l), hyphens, another ending, typos (edit
  * distance <= 2), the name used as a subdomain or with extra letters -> 'lookalike'.
  */
-export function checkSender(intake: IntakeResult): SenderVerdict {
+export function checkSender(intake: Pick<IntakeResult, "sender">): SenderVerdict {
   const sender = intake.sender;
   if (!sender) {
     return {

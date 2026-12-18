@@ -4,7 +4,7 @@ import { fingerprintAccount } from "@/lib/domain/fingerprint";
 import { ExtractedBillSchema, type IncomingBill, type ScamFormFields } from "@/lib/domain/types";
 import { intakeBill } from "@/lib/intake";
 import { getInboxBill, getVendor } from "./index";
-import { defaultScamFormFields, renderScamFormBill, validateScamFormFields, wrapUploadedPdf } from "./render";
+import { defaultScamFormFields, renderScamFormBill, ScamFormValidationError, validateScamFormFields, wrapUploadedPdf } from "./render";
 
 const OPTS = { id: "cb-a1b2c3", receivedAt: "2026-12-14T15:30:00.000Z" };
 const SCRIPT = "<script>alert('x')</script>";
@@ -162,7 +162,9 @@ describe("renderScamFormBill", () => {
     ["a routing number that fails the checksum", { routingNumber: "123456789" }, /routing number doesn't look real/],
     ["a short account number", { accountNumber: "12" }, /4 to 17 digits/],
   ])("rejects %s with a short message", async (_case, patch, message) => {
-    await expect(renderScamFormBill({ ...defaultScamFormFields(), ...patch }, OPTS)).rejects.toThrow(message);
+    const rendering = renderScamFormBill({ ...defaultScamFormFields(), ...patch }, OPTS);
+    await expect(rendering).rejects.toThrow(message);
+    await expect(rendering).rejects.toBeInstanceOf(ScamFormValidationError);
   });
 
   it("accepts a message of exactly 1,000 characters", async () => {
@@ -170,7 +172,15 @@ describe("renderScamFormBill", () => {
   });
 
   it("turns text too wide for the page into a user-facing error", async () => {
-    await expect(renderScamFormBill({ ...defaultScamFormFields(), supplierName: "W".repeat(80) }, OPTS)).rejects.toThrow(/too much text to fit/);
+    const rendering = renderScamFormBill({ ...defaultScamFormFields(), supplierName: "W".repeat(80) }, OPTS);
+    await expect(rendering).rejects.toThrow(/too much text to fit/);
+    await expect(rendering).rejects.toBeInstanceOf(ScamFormValidationError);
+  });
+
+  it("throws a plain Error, not a ScamFormValidationError, for a programming mistake (a bad receivedAt)", async () => {
+    const rendering = renderScamFormBill(defaultScamFormFields(), { id: "cb-x", receivedAt: "yesterday" });
+    await expect(rendering).rejects.toThrow(/receivedAt must be an ISO timestamp/);
+    await expect(rendering).rejects.not.toBeInstanceOf(ScamFormValidationError);
   });
 });
 

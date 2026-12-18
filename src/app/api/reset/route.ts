@@ -7,7 +7,7 @@ import { getStore } from "@/lib/platform/store";
 import { buildViewForSession, guardPostRequest, jsonResponse, withSessionBusyHandling } from "@/lib/ui/route-support";
 
 export async function POST(req: Request): Promise<Response> {
-  const blocked = await guardPostRequest(req, null);
+  const blocked = await guardPostRequest(req, "reset");
   if (blocked) return blocked;
 
   return withSessionBusyHandling(async () => {

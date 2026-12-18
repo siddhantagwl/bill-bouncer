@@ -2,15 +2,15 @@
  * Per-client rate limits. Upstash Ratelimit in production, in-memory sliding window locally.
  * OWNER: platform module.
  *
- * Defaults: run 40/day, custom 5/hour, sign 60/hour, call 30/hour.
+ * Defaults: run 40/day, custom 5/hour, sign 60/hour, call 30/hour, reset 30/hour.
  * With Redis configured, each kind uses an Upstash sliding window under the prefix 'bb:rl:<kind>'.
  * Without Redis, a sliding log in this process's memory (on globalThis, shared by all routes).
  */
 import { Ratelimit, type Duration } from "@upstash/ratelimit";
 import { Redis } from "@upstash/redis";
-import { getRedisCredentials, type RedisCredentials } from "./config";
+import { getConfig, getRedisCredentials, type ClientIpTrust, type RedisCredentials } from "./config";
 
-export type LimitKind = "run" | "custom" | "sign" | "call";
+export type LimitKind = "run" | "custom" | "sign" | "call" | "reset";
 
 export type LimitResult = { ok: true } | { ok: false; retryAfterSec: number };
 
@@ -28,6 +28,7 @@ export const RATE_LIMIT_RULES: Readonly<Record<LimitKind, RateLimitRule>> = {
   custom: { tokens: 5, windowSec: HOUR_SEC },
   sign: { tokens: 60, windowSec: HOUR_SEC },
   call: { tokens: 30, windowSec: HOUR_SEC },
+  reset: { tokens: 30, windowSec: HOUR_SEC },
 };
 
 /** At most this many visitor-made bills can be active in one session (enforced by the bills route). */
@@ -167,11 +168,51 @@ export async function checkRateLimit(kind: LimitKind, key: string): Promise<Limi
   return getSharedMemoryRateLimiter().tryConsume(kind, key);
 }
 
-/** Client identity for limits: first x-forwarded-for hop, else x-real-ip, else 'local'. */
-export function clientKey(req: Request): string {
-  const firstForwardedHop = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim();
-  if (firstForwardedHop) return firstForwardedHop.slice(0, MAX_CLIENT_KEY_LENGTH);
-  const realIp = req.headers.get("x-real-ip")?.trim();
-  if (realIp) return realIp.slice(0, MAX_CLIENT_KEY_LENGTH);
-  return "local";
+/** Every request whose address can't be trusted shares this one bucket. */
+const UNTRUSTED_CLIENT_KEY = "local";
+/** A trusted source that gave no address (shouldn't happen behind a working proxy). */
+const MISSING_CLIENT_KEY = "unknown-client";
+
+/** The 8 groups of an IPv6 address ('2001:db8::1' -> ['2001','db8','0',...,'1']), or null. */
+function expandIpv6Groups(address: string): string[] | null {
+  const halves = address.split("::");
+  if (halves.length > 2) return null;
+  const head = halves[0] ? halves[0].split(":") : [];
+  const tail = halves.length === 2 && halves[1] ? halves[1].split(":") : [];
+  const missing = 8 - head.length - tail.length;
+  if (halves.length === 1 ? head.length !== 8 : missing < 1) return null;
+  const groups = [...head, ...Array.from({ length: halves.length === 2 ? missing : 0 }, () => "0"), ...tail];
+  if (!groups.every((group) => /^[0-9a-f]{1,4}$/.test(group))) return null;
+  return groups.map((group) => group.replace(/^0+(?=.)/, ""));
+}
+
+/**
+ * One key per client network: IPv4 as is; an IPv4-mapped IPv6 address as its IPv4; any other IPv6
+ * address as its /64 (one household or server gets a whole /64, so per-address keys would be free).
+ */
+export function normalizeClientAddress(raw: string): string {
+  const address = raw.trim().replace(/^\[|\](:\d+)?$/g, "").toLowerCase();
+  const mapped = /^::ffff:(\d{1,3}(?:\.\d{1,3}){3})$/.exec(address);
+  if (mapped) return mapped[1];
+  if (!address.includes(":")) return address.replace(/:\d+$/, "").slice(0, MAX_CLIENT_KEY_LENGTH);
+  const groups = expandIpv6Groups(address);
+  return groups ? `${groups.slice(0, 4).join(":")}::/64` : address.slice(0, MAX_CLIENT_KEY_LENGTH);
+}
+
+/**
+ * Client identity for limits, from a source that can be trusted (see ClientIpTrust): on Vercel
+ * x-real-ip (else the x-forwarded-for Vercel wrote); behind N trusted proxies the x-forwarded-for
+ * entry N from the right; otherwise headers are ignored and every client shares one bucket.
+ */
+export function clientKey(req: Request, trust: ClientIpTrust = getConfig().clientIpTrust): string {
+  let address: string | undefined;
+  if (trust.kind === "vercel") {
+    address = req.headers.get("x-real-ip")?.trim() || req.headers.get("x-forwarded-for")?.split(",")[0]?.trim();
+  } else if (trust.kind === "proxies") {
+    const hops = (req.headers.get("x-forwarded-for") ?? "").split(",").map((hop) => hop.trim()).filter(Boolean);
+    address = hops.length >= trust.hops ? hops[hops.length - trust.hops] : undefined;
+  } else {
+    return UNTRUSTED_CLIENT_KEY;
+  }
+  return address ? normalizeClientAddress(address).slice(0, MAX_CLIENT_KEY_LENGTH) : MISSING_CLIENT_KEY;
 }

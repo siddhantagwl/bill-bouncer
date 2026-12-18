@@ -28,7 +28,7 @@ function accountFromExtraction(extracted: ExtractedBill | null): BillAccount | n
 }
 
 /** Every set of bank details on the bill: the extraction's remit-to first, then what intake found. */
-export function collectBillAccounts(intake: IntakeResult, extracted: ExtractedBill | null): BillAccount[] {
+export function collectBillAccounts(intake: Pick<IntakeResult, "accounts">, extracted: ExtractedBill | null): BillAccount[] {
   const accounts: BillAccount[] = [];
   const fromExtraction = accountFromExtraction(extracted);
   if (fromExtraction) accounts.push(fromExtraction);
@@ -66,10 +66,31 @@ export function chooseReportedAccount(accounts: BillAccount[]): BillAccount | nu
   return [...accounts].sort((a, b) => rank(a) - rank(b))[0] ?? null;
 }
 
-/** Same account as on file: same fingerprint, or (when the bill only shows part of the number) the same last 4. */
-export function accountMatchesOnFile(account: BillAccount, vendor: Vendor): boolean {
-  if (account.fingerprint) return account.fingerprint === vendor.bankOnFile.fingerprint;
-  return account.last4 === vendor.bankOnFile.accountLast4;
+/** The parts of a set of bank details the comparison needs (a BillAccount or an intake AccountCandidate). */
+export type ComparableAccount = Pick<BillAccount, "routingNumber" | "accountNumber" | "fingerprint" | "last4">;
+
+/**
+ * How an account on the bill compares with the one on file:
+ * - 'same': the fingerprints match. A full account number (6+ digits) printed without a routing
+ *   number is fingerprinted with the routing number on file, so a different account that only
+ *   shares the last 4 digits is 'different'.
+ * - 'same-last-4': the bill shows only part of the number (e.g. '****4471') and it ends the same.
+ *   We'd pay the account on file either way, but we can't say it's the same account.
+ * - 'different'.
+ */
+export function compareAccountWithFile(account: ComparableAccount, vendor: Vendor): "same" | "same-last-4" | "different" {
+  const onFile = vendor.bankOnFile;
+  if (account.fingerprint) return account.fingerprint === onFile.fingerprint ? "same" : "different";
+  const digits = account.accountNumber.replace(/\D/g, "");
+  if (digits.length >= MIN_FULL_ACCOUNT_DIGITS) {
+    return fingerprintAccount(onFile.routingNumber, digits) === onFile.fingerprint ? "same" : "different";
+  }
+  return account.last4 === onFile.accountLast4 ? "same-last-4" : "different";
+}
+
+/** Not a different account from the one on file (see compareAccountWithFile). */
+export function accountMatchesOnFile(account: ComparableAccount, vendor: Vendor): boolean {
+  return compareAccountWithFile(account, vendor) !== "different";
 }
 
 function describeAccountEndings(accounts: BillAccount[]): string {
@@ -139,9 +160,12 @@ export function evaluateBankAccountOnFile(input: {
   }
 
   const onFile = describeAccountOnFile(payee);
+  const onlyLast4 = accounts.length > 0 && accounts.every((account) => compareAccountWithFile(account, payee) === "same-last-4");
   const detail =
-    accounts.length > 0
-      ? `Matches ${onFile}.`
-      : `The bill gives no bank details, so we'd pay ${onFile}.`;
+    accounts.length === 0
+      ? `The bill gives no bank details, so we'd pay ${onFile}.`
+      : onlyLast4
+        ? `The bill shows only the end of an account number (${describeAccountEndings(accounts)}). It ends the same as ${onFile}, and we'd pay the account on file.`
+        : `Matches ${onFile}.`;
   return { result: makeCheckResult("bank-account-on-file", "pass", "R-BANK-1", detail), fired };
 }

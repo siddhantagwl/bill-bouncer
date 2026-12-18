@@ -10,6 +10,7 @@ import {
   type RedisStoreOptions,
   SESSION_LOCK_MAX_WAIT_MS,
   SessionBusyError,
+  WRITE_SESSION_IF_LOCK_HELD_SCRIPT,
 } from "./store";
 import { makeAuditEvent, makeBillRun, makeVisitorBill } from "./test-fixtures";
 
@@ -78,6 +79,13 @@ class FakeUpstashRedis implements RedisStoreClient {
 
   async eval(script: string, keys: string[], args: string[]): Promise<unknown> {
     await this.roundTrip("eval", [script, keys, args]);
+    if (script === WRITE_SESSION_IF_LOCK_HELD_SCRIPT) {
+      const [lockKey, sessionKey] = keys;
+      const [token, json, ttlSec] = args;
+      if (this.liveEntry(lockKey)?.value !== token) return 0;
+      this.entries.set(sessionKey, { value: json, expiresAtMs: this.nowMs() + Number(ttlSec) * 1000 });
+      return 1;
+    }
     if (script !== RELEASE_SESSION_LOCK_SCRIPT) throw new Error("FakeUpstashRedis: unexpected script");
     const [lockKey] = keys;
     const [token] = args;
@@ -147,14 +155,17 @@ describe("Redis store: updateSession", () => {
       s.audit.push(makeAuditEvent("saved"));
     });
 
-    expect(redis.calls.map((c) => c.command)).toEqual(["set", "get", "set", "eval"]);
+    expect(redis.calls.map((c) => c.command)).toEqual(["set", "get", "eval", "eval"]);
     expect(redis.commands("set")[0]).toEqual(["bb:lock:s-keys", "our-token", { nx: true, px: 5000 }]);
     expect(redis.commands("get")[0]).toEqual(["bb:s:s-keys"]);
-    const [sessionKey, json, options] = redis.commands("set")[1];
-    expect(sessionKey).toBe("bb:s:s-keys");
-    expect(options).toEqual({ ex: 86_400 });
-    expect(JSON.parse(json as string)).toEqual(saved);
-    expect(redis.commands("eval")[0]).toEqual([RELEASE_SESSION_LOCK_SCRIPT, ["bb:lock:s-keys"], ["our-token"]]);
+    // The session is written only while our lock is still ours (one script, so nothing can slip in between).
+    const [script, keys, args] = redis.commands("eval")[0] as [string, string[], string[]];
+    expect(script).toBe(WRITE_SESSION_IF_LOCK_HELD_SCRIPT);
+    expect(keys).toEqual(["bb:lock:s-keys", "bb:s:s-keys"]);
+    expect(args[0]).toBe("our-token");
+    expect(JSON.parse(args[1])).toEqual(saved);
+    expect(args[2]).toBe("86400");
+    expect(redis.commands("eval")[1]).toEqual([RELEASE_SESSION_LOCK_SCRIPT, ["bb:lock:s-keys"], ["our-token"]]);
     expect(redis.peek("bb:lock:s-keys")).toBeNull();
     expect(saved.updatedAt).toBe("2026-12-14T09:00:00.000Z");
   });
@@ -190,13 +201,28 @@ describe("Redis store: updateSession", () => {
     expect(redis.peek("bb:lock:s-busy")).toBe("other-request");
   });
 
+  it("never overwrites a newer save after its own lock expired mid-update (MP-9)", async () => {
+    const { redis, store } = storeWithManualClock();
+    const newer = JSON.stringify({ id: "s-stalled", note: "scheduled by another request" });
+    const attempt = store.updateSession("s-stalled", (s) => {
+      // We stalled past the lock's 5 s: it expired, another request took it and saved its change.
+      redis.plant("bb:lock:s-stalled", "other-request", 5_000);
+      redis.plant("bb:s:s-stalled", newer, 86_400_000);
+      s.audit.push(makeAuditEvent("stale change"));
+    });
+    await expect(attempt).rejects.toBeInstanceOf(SessionBusyError);
+    expect(redis.peek("bb:s:s-stalled")).toBe(newer);
+    expect(redis.peek("bb:lock:s-stalled")).toBe("other-request");
+  });
+
   it("never deletes a lock that another request took over", async () => {
     const { redis, store } = storeWithManualClock();
-    await store.updateSession("s-takeover", () => {
+    const attempt = store.updateSession("s-takeover", () => {
       // Our lock expired mid-update and another request acquired it.
       redis.plant("bb:lock:s-takeover", "other-request", 5_000);
     });
-    expect(redis.commands("eval")[0]).toEqual([RELEASE_SESSION_LOCK_SCRIPT, ["bb:lock:s-takeover"], ["our-token"]]);
+    await expect(attempt).rejects.toBeInstanceOf(SessionBusyError);
+    expect(redis.commands("eval").at(-1)).toEqual([RELEASE_SESSION_LOCK_SCRIPT, ["bb:lock:s-takeover"], ["our-token"]]);
     expect(redis.peek("bb:lock:s-takeover")).toBe("other-request");
   });
 

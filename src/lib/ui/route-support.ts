@@ -25,7 +25,10 @@ export type ApiErrorCode =
   | "already-scheduled"
   | "too-many-bills"
   | "file-too-large"
-  | "not-a-pdf";
+  | "not-a-pdf"
+  | "pdf-not-readable"
+  | "not-checked"
+  | "server-error";
 
 export interface ApiErrorBody {
   error: ApiErrorCode;
@@ -60,6 +63,7 @@ const RATE_LIMIT_MESSAGES: Record<LimitKind, string> = {
   custom: "You've added a lot of bills this hour.",
   sign: "You've signed a lot of payments this hour.",
   call: "You've made a lot of calls this hour.",
+  reset: "You've started over a lot this hour.",
 };
 
 /**

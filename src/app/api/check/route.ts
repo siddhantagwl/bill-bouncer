@@ -4,18 +4,21 @@
  * Budget (design section 3), for live runs only (offline runs are scripted and cost $0):
  * - seeded bill, budget in replay mode or exhausted, and a stored live run exists -> replay it
  * - budget exhausted and nothing to replay -> 429 budget-exhausted
- * - otherwise run live; record the spend; store live seeded runs for later replay
+ * - otherwise reserve the worst-case cost of one run (atomic; refused if it would pass the cap,
+ *   then replay or 429 as above), run live, settle to the real cost, and store a live seeded run
+ *   for later replay when nothing in this session shaped it
  */
 import { after } from "next/server";
-import type { BillRun, IncomingBill, RunBillResult, SessionState } from "@/lib/domain/types";
+import type { BillRun, IncomingBill, PaymentDraft, RunBillResult, SessionState } from "@/lib/domain/types";
+import { estimateWorstCaseRunUsd } from "@/lib/agent/cost";
 import { runBill } from "@/lib/agent/pipeline";
-import { getBudget, recordSpend } from "@/lib/platform/budget";
+import { buildDraftForVerifiedRun, recheckRunAgainstSessionDrafts } from "@/lib/payments/verified-run-draft";
+import { getBudget, reserveLiveRunSpend, settleLiveRunSpend, type LiveRunReservation } from "@/lib/platform/budget";
 import { getConfig } from "@/lib/platform/config";
 import { getSessionId, loadSession } from "@/lib/platform/session";
 import { getStore } from "@/lib/platform/store";
 import { flushTelemetry } from "@/lib/platform/telemetry";
-import { getVendor } from "@/lib/seed";
-import { createDraftForReplayedRun, relabelRunAsReplay, replayAuditEvents } from "@/lib/ui/replay";
+import { canStoreRunForReplay, relabelRunAsReplay, replayAuditEvents } from "@/lib/ui/replay";
 import {
   billNotFoundResponse,
   buildViewForSession,
@@ -31,34 +34,51 @@ import { applyBillRunToSession, BillAlreadyScheduledError, billHasScheduledPayme
 
 const ALREADY_SCHEDULED_MESSAGE = "This bill already has a payment scheduled, so there's nothing left to check.";
 
-type RunPlan = { kind: "live" } | { kind: "offline" } | { kind: "replay"; storedRun: BillRun } | { kind: "refuse" };
+type RunPlan =
+  | { kind: "live"; reservation: Extract<LiveRunReservation, { ok: true }> }
+  | { kind: "offline" }
+  | { kind: "replay"; storedRun: BillRun }
+  | { kind: "refuse" };
+
+async function findStoredReplay(bill: IncomingBill): Promise<BillRun | null> {
+  return isSeededBill(bill) ? getStore().getReplay(bill.id) : null;
+}
 
 async function planBillRun(bill: IncomingBill): Promise<RunPlan> {
-  if (getConfig().offline) return { kind: "offline" };
+  const config = getConfig();
+  if (config.offline) return { kind: "offline" };
   const budget = await getBudget();
-  if (isSeededBill(bill) && (budget.replayMode || budget.exhausted)) {
-    const storedRun = await getStore().getReplay(bill.id);
+  if (budget.replayMode || budget.exhausted) {
+    const storedRun = await findStoredReplay(bill);
     if (storedRun) return { kind: "replay", storedRun };
   }
   if (budget.exhausted) return { kind: "refuse" };
-  return { kind: "live" };
+  // Reserve before running, so requests that start together can't all spend the same headroom.
+  const reservation = await reserveLiveRunSpend(estimateWorstCaseRunUsd(config.modelId));
+  if (reservation.ok) return { kind: "live", reservation };
+  const storedRun = await findStoredReplay(bill);
+  return storedRun ? { kind: "replay", storedRun } : { kind: "refuse" };
 }
 
-function replayStoredRun(sessionId: string, storedRun: BillRun): RunBillResult {
+/** A stored live run for this session: re-checked against this session's payments, then the same payment gate as a fresh run. */
+function replayStoredRun(sessionId: string, storedRun: BillRun, existingDrafts: PaymentDraft[]): RunBillResult {
   const nowIso = new Date().toISOString();
-  const run = relabelRunAsReplay(storedRun, nowIso);
-  const vendor = run.report.vendorId ? getVendor(run.report.vendorId) : null;
-  const draft = createDraftForReplayedRun({ sessionId, run, vendor, nowIso });
+  const run = recheckRunAgainstSessionDrafts(relabelRunAsReplay(storedRun, nowIso), existingDrafts);
+  const { draft } = buildDraftForVerifiedRun({ sessionId, run, existingDrafts, nowIso });
   return { run, draft, audit: replayAuditEvents(run, draft, nowIso) };
 }
 
-async function runBillNow(sessionId: string, bill: IncomingBill, plan: RunPlan): Promise<RunBillResult> {
-  if (plan.kind === "replay") return replayStoredRun(sessionId, plan.storedRun);
-  const result = await runBill({ sessionId, bill, offline: plan.kind === "offline" });
-  if (result.run.mode === "live") {
-    await recordSpend(result.run.cost.usd);
-    if (isSeededBill(bill) && result.run.status === "done") await getStore().setReplay(bill.id, result.run);
-  }
+async function runBillNow(sessionId: string, state: SessionState, bill: IncomingBill, plan: Exclude<RunPlan, { kind: "refuse" }>): Promise<RunBillResult> {
+  // Every draft in the session: the checks compare the bill with other bills' payments (the same
+  // invoice, about the same amount, an order already used up), and the gate allows one per bill.
+  const existingDrafts = state.drafts;
+  if (plan.kind === "replay") return replayStoredRun(sessionId, plan.storedRun, existingDrafts);
+  if (plan.kind === "offline") return runBill({ sessionId, bill, offline: true, existingDrafts });
+
+  // If runBill throws (a bug, not a model failure), the reservation stays spent: we can't know the cost.
+  const result = await runBill({ sessionId, bill, offline: false, existingDrafts });
+  await settleLiveRunSpend(plan.reservation, result.run.cost.usd);
+  if (isSeededBill(bill) && canStoreRunForReplay(result.run, existingDrafts)) await getStore().setReplay(bill.id, result.run);
   return result;
 }
 
@@ -85,7 +105,7 @@ export async function POST(req: Request): Promise<Response> {
       );
     }
 
-    const result = await runBillNow(sessionId, bill, plan);
+    const result = await runBillNow(sessionId, state, bill, plan);
     after(() => flushTelemetry());
 
     let saved: SessionState;

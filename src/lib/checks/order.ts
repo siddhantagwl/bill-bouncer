@@ -6,6 +6,7 @@ import { dollarsToCents, formatCents } from "@/lib/domain/money";
 import type {
   Cents,
   ExtractedBill,
+  PaymentDraft,
   POLine,
   PoMatchProposal,
   PoMatchVerdict,
@@ -37,6 +38,33 @@ export function normalizePoNumber(raw: string): string {
 
 function findBillPurchaseOrder(poNumber: string): PurchaseOrder | null {
   return getPurchaseOrder(normalizePoNumber(poNumber)) ?? getPurchaseOrder(poNumber.trim());
+}
+
+/** The id of the PO a printed (or proposed) PO number refers to, or null when there's no such order. */
+export function resolvePurchaseOrderId(poNumber: string): string | null {
+  return findBillPurchaseOrder(poNumber)?.id ?? null;
+}
+
+/** What other bills' payments in this session (waiting or scheduled) already bill against one PO. */
+interface SessionUseOfOrder {
+  valueCents: Cents;
+  /** From verified line-by-line matches, in PO units. */
+  qtyBySku: Record<string, number>;
+}
+
+function findSessionUseOfOrder(drafts: readonly PaymentDraft[], poId: string, billId: string): SessionUseOfOrder {
+  const use: SessionUseOfOrder = { valueCents: 0, qtyBySku: {} };
+  for (const draft of drafts) {
+    if (draft.status === "rejected" || draft.billId === billId || draft.billFacts?.poId !== poId) continue;
+    use.valueCents += draft.amountCents;
+    for (const [sku, qty] of Object.entries(draft.billFacts.poQtyBySku)) use.qtyBySku[sku] = (use.qtyBySku[sku] ?? 0) + qty;
+  }
+  return use;
+}
+
+/** ', after $X already lined up for payment on other bills' when the session has used part of the order. */
+function describeSessionUse(use: SessionUseOfOrder): string {
+  return use.valueCents > 0 ? `, after ${formatCents(use.valueCents)} already lined up for payment on other bills` : "";
 }
 
 function findPoSearchHit(po: PurchaseOrder): PoSearchHit | null {
@@ -104,7 +132,14 @@ function unverifiedPoMatch(mismatch: string): PoMatchVerdict {
  */
 export function verifyPoMatch(
   proposal: PoMatchProposal,
-  ctx: { extracted: ExtractedBill; vendorId: string | null },
+  ctx: {
+    extracted: ExtractedBill;
+    vendorId: string | null;
+    /** The bill being matched; its own drafts don't count as "already lined up". */
+    billId?: string;
+    /** Every draft in the session: what other bills already line up against the PO isn't available to this one. */
+    sessionDrafts?: readonly PaymentDraft[];
+  },
 ): PoMatchVerdict {
   const { extracted, vendorId } = ctx;
   if (!vendorId) return unverifiedPoMatch("We don't know which of our suppliers sent this bill, so it can't be matched to an order.");
@@ -115,6 +150,7 @@ export function verifyPoMatch(
   }
   const hit = findPoSearchHit(po);
   if (!hit) return unverifiedPoMatch(`We couldn't find the deliveries for ${po.id}.`);
+  const sessionUse = findSessionUseOfOrder(ctx.sessionDrafts ?? [], po.id, ctx.billId ?? "");
 
   const mismatches: string[] = [];
   if (proposal.deliveryId && !hit.deliveries.some((delivery) => delivery.id === proposal.deliveryId)) {
@@ -178,10 +214,21 @@ export function verifyPoMatch(
   }
 
   for (const [sku, { qty, poLine }] of matchedQtyBySku) {
-    const unbilled = hit.unbilledQtyBySku[sku] ?? 0;
+    const linedUp = sessionUse.qtyBySku[sku] ?? 0;
+    const unbilled = Math.max(0, (hit.unbilledQtyBySku[sku] ?? 0) - linedUp);
     if (qty > unbilled + 1e-9) {
+      const orLinedUp = linedUp > 0 ? " or lined up for payment on other bills" : "";
       mismatches.push(
-        `${formatQuantityWithUnit(qty, poLine.unit)} of ${safeIdForDetail(sku)} matched, but only ${formatQuantityWithUnit(unbilled, poLine.unit)} ${unbilled === 1 ? "has" : "have"} been delivered and not yet billed on ${po.id}.`,
+        `${formatQuantityWithUnit(qty, poLine.unit)} of ${safeIdForDetail(sku)} matched, but only ${formatQuantityWithUnit(unbilled, poLine.unit)} ${unbilled === 1 ? "has" : "have"} been delivered and not yet billed${orLinedUp} on ${po.id}.`,
+      );
+    }
+  }
+
+  if (sessionUse.valueCents > 0) {
+    const remaining = Math.max(0, hit.unbilledValueCents - sessionUse.valueCents);
+    if (matchedAmountCents * 100 > remaining * (100 + PO_OVER_TOLERANCE_PERCENT)) {
+      mismatches.push(
+        `${formatCents(sessionUse.valueCents)} is already lined up for payment against ${po.id} on other bills, which leaves ${formatCents(remaining)} of delivered goods not yet billed, not ${formatCents(matchedAmountCents)}.`,
       );
     }
   }
@@ -198,7 +245,8 @@ export function verifyPoMatch(
 // The matches-order check
 // ---------------------------------------------------------------------------
 
-function isRecurringBill(vendor: Vendor, amountCents: Cents, accountsMatchOnFile: boolean): boolean {
+/** Under $500, inside the supplier's usual range, and paid to the account on file. */
+function looksLikeRegularBill(vendor: Vendor, amountCents: Cents, accountsMatchOnFile: boolean): boolean {
   return (
     amountCents > 0 &&
     amountCents < RECURRING_UNDER_CENTS &&
@@ -206,6 +254,40 @@ function isRecurringBill(vendor: Vendor, amountCents: Cents, accountsMatchOnFile
     amountCents <= vendor.typicalBill.maxCents &&
     accountsMatchOnFile
   );
+}
+
+/** Other bills' payments (waiting or scheduled) to this supplier in this session that had no PO. */
+function countSessionRegularBills(vendor: Vendor, drafts: readonly PaymentDraft[], billId: string): number {
+  return drafts.filter(
+    (draft) => draft.status !== "rejected" && draft.billId !== billId && draft.vendorId === vendor.id && draft.billFacts !== undefined && draft.billFacts.poId === null,
+  ).length;
+}
+
+const NO_PO_LOOK_FOR_ORDER = "There's no order number (PO) on this bill. The assistant will look for the order it belongs to.";
+
+/**
+ * A bill with no PO number: R-PO-RECURRING only for a supplier we pay without purchase orders
+ * (vendor.billsWithoutPo), for a regular-looking amount, and only while this session hasn't
+ * already lined up as many of their regular bills as a normal week brings. Otherwise R-PO-MISSING.
+ */
+function evaluateBillWithoutPo(payee: Vendor, amountCents: Cents, accountsMatchOnFile: boolean, sessionDrafts: readonly PaymentDraft[], billId: string): CheckEvaluation {
+  const regular = payee.billsWithoutPo;
+  if (!regular) {
+    return poMissingEvaluation(`There's no order number (PO) on this bill, and ${payee.name} normally bills us against an order. The assistant will look for the order it belongs to.`);
+  }
+  if (!looksLikeRegularBill(payee, amountCents, accountsMatchOnFile)) return poMissingEvaluation(NO_PO_LOOK_FOR_ORDER);
+
+  const alreadyLinedUp = countSessionRegularBills(payee, sessionDrafts, billId);
+  if (alreadyLinedUp >= regular.maxPerWeek) {
+    const usually = regular.maxPerWeek === 1 ? "one regular bill" : `${regular.maxPerWeek} regular bills`;
+    const already = alreadyLinedUp === 1 ? "one is" : `${alreadyLinedUp} are`;
+    return poMissingEvaluation(
+      `${payee.name} usually sends at most ${usually} a week without an order, and ${already} already lined up or scheduled. Check this isn't an extra bill.`,
+    );
+  }
+  const range = `${formatCents(payee.typicalBill.minCents)} to ${formatCents(payee.typicalBill.maxCents)}`;
+  const detail = `No order needed: a regular bill from ${payee.name}, and ${formatCents(amountCents)} is inside their usual ${range}.`;
+  return { result: makeCheckResult("matches-order", "pass", "R-PO-RECURRING", detail), fired: [] };
 }
 
 function poMissingEvaluation(detail: string): CheckEvaluation {
@@ -221,24 +303,19 @@ function poMissingEvaluation(detail: string): CheckEvaluation {
  * other PO number is "no usable PO" (the PO hold), so the agent can look for the right one.
  */
 function evaluateOrderOnItsOwn(input: {
+  billId: string;
   extracted: ExtractedBill | null;
   payee: Vendor | null;
   amountCents: Cents;
   accountsMatchOnFile: boolean;
+  sessionDrafts: readonly PaymentDraft[];
 }): CheckEvaluation {
-  const { extracted, payee, amountCents, accountsMatchOnFile } = input;
+  const { billId, extracted, payee, amountCents, accountsMatchOnFile, sessionDrafts } = input;
   if (!extracted) return poMissingEvaluation("We couldn't read the bill, so we can't match it to an order.");
   if (!payee) return poMissingEvaluation("We can't match this bill to an order because it isn't from a supplier we know.");
 
   const poNumber = extracted.poNumber?.trim() ?? "";
-  if (!poNumber) {
-    if (isRecurringBill(payee, amountCents, accountsMatchOnFile)) {
-      const range = `${formatCents(payee.typicalBill.minCents)} to ${formatCents(payee.typicalBill.maxCents)}`;
-      const detail = `No order needed: a regular bill from ${payee.name}, and ${formatCents(amountCents)} is inside their usual ${range}.`;
-      return { result: makeCheckResult("matches-order", "pass", "R-PO-RECURRING", detail), fired: [] };
-    }
-    return poMissingEvaluation("There's no order number (PO) on this bill. The assistant will look for the order it belongs to.");
-  }
+  if (!poNumber) return evaluateBillWithoutPo(payee, amountCents, accountsMatchOnFile, sessionDrafts, billId);
 
   const po = findBillPurchaseOrder(poNumber);
   if (!po) return poMissingEvaluation(`The bill lists order ${safeIdForDetail(poNumber)}, but we have no order with that number.`);
@@ -246,17 +323,27 @@ function evaluateOrderOnItsOwn(input: {
     return poMissingEvaluation(`The bill lists ${po.id}, but that order is with ${vendorDisplayName(po.vendorId)}, not ${payee.name}.`);
   }
   const hit = findPoSearchHit(po);
-  const unbilled = hit?.unbilledValueCents ?? 0;
-  if (unbilled <= 0) {
+  const deliveredNotBilled = hit?.unbilledValueCents ?? 0;
+  if (deliveredNotBilled <= 0) {
     return poMissingEvaluation(`Everything delivered on ${po.id} has already been billed, so this bill doesn't fit that order.`);
   }
+  // This week's payments aren't in the paid history yet: what other bills in the session already
+  // line up against the order isn't left for this one.
+  const sessionUse = findSessionUseOfOrder(sessionDrafts, po.id, billId);
+  const unbilled = Math.max(0, deliveredNotBilled - sessionUse.valueCents);
+  if (unbilled <= 0) {
+    return poMissingEvaluation(
+      `Everything delivered on ${po.id} and not yet billed (${formatCents(deliveredNotBilled)}) is already lined up for payment on other bills, so this bill doesn't fit that order.`,
+    );
+  }
+  const linedUpNote = describeSessionUse(sessionUse);
 
   if (amountCents * 100 <= unbilled * (100 + PO_OVER_TOLERANCE_PERCENT)) {
-    const detail = `Matches ${po.id}: this bill (${formatCents(amountCents)}) is within what's been delivered and not yet billed (${formatCents(unbilled)}).`;
+    const detail = `Matches ${po.id}: this bill (${formatCents(amountCents)}) is within what's been delivered and not yet billed (${formatCents(unbilled)}${linedUpNote}).`;
     return { result: makeCheckResult("matches-order", "pass", "R-PO-1", detail), fired: [] };
   }
   const over = amountCents - unbilled;
-  const detail = `This bill (${formatCents(amountCents)}) is ${formatCents(over)} (${formatPercentOf(over, unbilled)}) more than what's been delivered and not yet billed on ${po.id} (${formatCents(unbilled)}).`;
+  const detail = `This bill (${formatCents(amountCents)}) is ${formatCents(over)} (${formatPercentOf(over, unbilled)}) more than what's been delivered and not yet billed on ${po.id} (${formatCents(unbilled)}${linedUpNote}).`;
   return {
     result: makeCheckResult("matches-order", "fail", "R-PO-OVER", detail),
     fired: [{ ruleId: "R-PO-OVER", text: detail }],
@@ -269,19 +356,21 @@ function evaluateOrderOnItsOwn(input: {
  * on the bill's own PO.
  */
 export function evaluateMatchesOrder(input: {
+  billId: string;
   extracted: ExtractedBill | null;
   resolution: VendorResolution;
   amountCents: Cents;
   accountsMatchOnFile: boolean;
   poMatch: (PoMatchProposal & PoMatchVerdict) | null;
+  sessionDrafts: readonly PaymentDraft[];
 }): CheckEvaluation {
-  const { extracted, resolution, amountCents, accountsMatchOnFile, poMatch } = input;
+  const { billId, extracted, resolution, amountCents, accountsMatchOnFile, poMatch, sessionDrafts } = input;
   const payee = resolution.payee;
-  const onItsOwn = evaluateOrderOnItsOwn({ extracted, payee, amountCents, accountsMatchOnFile });
+  const onItsOwn = evaluateOrderOnItsOwn({ billId, extracted, payee, amountCents, accountsMatchOnFile, sessionDrafts });
   if (onItsOwn.result.ruleId !== "R-PO-MISSING" || !poMatch?.verified || !extracted || !payee) return onItsOwn;
 
-  // Trust nothing passed in: verify the proposal again against the records.
-  const recheck = verifyPoMatch(poMatch, { extracted, vendorId: payee.id });
+  // Trust nothing passed in: verify the proposal again against the records and this session's payments.
+  const recheck = verifyPoMatch(poMatch, { extracted, vendorId: payee.id, billId, sessionDrafts });
   if (!recheck.verified) {
     const detail = `${onItsOwn.result.detail} The assistant's proposed match didn't check out: ${recheck.mismatches.join(" ")}`;
     return { result: { ...onItsOwn.result, detail }, fired: [{ ruleId: "R-PO-MISSING", text: detail }] };

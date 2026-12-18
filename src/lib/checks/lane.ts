@@ -32,6 +32,7 @@ export const REVIEW_RULE_IDS: ReadonlySet<string> = new Set([
   "R-MATH-1",
   "R-MATH-TOTAL",
   "R-DUP-AMOUNT",
+  "R-DUP-DRAFT",
   "R-PRESSURE",
   "R-LINK",
   "R-SENDER-UNKNOWN",

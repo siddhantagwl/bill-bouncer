@@ -151,6 +151,11 @@ export interface BillAgentOutcome {
 export interface RunBillAgentOptions {
   model: LanguageModel;
   visitorBill: boolean;
+  /**
+   * Called with each step's token usage as the step ends, so a run that fails partway still
+   * accounts for the steps it already paid for (the result's total is never seen then).
+   */
+  onStepUsage?: (usage: LanguageModelUsage) => void;
 }
 
 export function findSupplierToContactForRun(state: AgentRunState): SupplierOnFileToContact | null {
@@ -174,6 +179,7 @@ export async function runBillAgent(state: AgentRunState, opts: RunBillAgentOptio
     providerOptions: AGENT_PROVIDER_OPTIONS,
     telemetry: telemetryFor("ap-agent", { visitorBill: opts.visitorBill }),
     maxOutputTokens: AGENT_MAX_OUTPUT_TOKENS,
+    onStepEnd: (step) => opts.onStepUsage?.(step.usage),
   });
   const brief = buildAgentBrief({ extracted: state.extracted, report: state.report, supplierToContact: findSupplierToContactForRun(state) });
   const result = await agent.generate({ prompt: brief });

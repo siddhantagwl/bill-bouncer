@@ -37,6 +37,7 @@ function makeVendor(input: {
   account?: string;
   timesPaid: number;
   typical: [number, number];
+  billsWithoutPo?: Vendor["billsWithoutPo"];
 }): Vendor {
   const routing = input.routing ?? makeFakeRoutingNumber(`5${input.phone.replace(/\D/g, "").padStart(7, "0").slice(-7)}`);
   const account = input.account ?? `0000${input.phone.replace(/\D/g, "").padStart(8, "0").slice(-8)}`;
@@ -57,15 +58,16 @@ function makeVendor(input: {
     since: "2019-03-01",
     timesPaid: input.timesPaid,
     typicalBill: { minCents: input.typical[0], maxCents: input.typical[1] },
+    billsWithoutPo: input.billsWithoutPo ?? null,
   };
 }
 
 export const FAKE_VENDORS: Vendor[] = [
   makeVendor({ id: "v-harbor", name: "Harbor Mechanical Supply", domain: "harbormech.example", phone: "555-0142", routing: HARBOR_ROUTING, account: HARBOR_ACCOUNT, timesPaid: 14, typical: [400_000, 1_200_000] }),
-  makeVendor({ id: "v-ridgeline", name: "Ridgeline Fleet Fuel", domain: "ridgelinefuel.example", phone: "555-0148", timesPaid: 23, typical: [30_000, 45_000] }),
+  makeVendor({ id: "v-ridgeline", name: "Ridgeline Fleet Fuel", domain: "ridgelinefuel.example", phone: "555-0148", timesPaid: 23, typical: [30_000, 45_000], billsWithoutPo: { cadence: "monthly", maxPerWeek: 2 } }),
   makeVendor({ id: "v-metro", name: "Metro Sheet Metal", domain: "metrosheetmetal.example", phone: "555-0151", timesPaid: 9, typical: [50_000, 300_000] }),
   makeVendor({ id: "v-allied", name: "Allied Supply Co.", domain: "alliedsupply.example", phone: "555-0137", timesPaid: 11, typical: [200_000, 1_000_000] }),
-  makeVendor({ id: "v-summit", name: "Summit Uniforms", domain: "summituniforms.example", phone: "555-0163", timesPaid: 6, typical: [30_000, 60_000] }),
+  makeVendor({ id: "v-summit", name: "Summit Uniforms", domain: "summituniforms.example", phone: "555-0163", timesPaid: 6, typical: [30_000, 60_000], billsWithoutPo: { cadence: "biweekly", maxPerWeek: 1 } }),
   makeVendor({ id: "v-pioneer", name: "Pioneer Refrigerant Supply", domain: "pioneerrefrigerant.example", phone: "555-0156", routing: PIONEER_ROUTING, account: PIONEER_ACCOUNT, timesPaid: 8, typical: [100_000, 500_000] }),
   makeVendor({ id: "v-northwind", name: "Northwind Controls", domain: "northwindcontrols.example", phone: "555-0170", timesPaid: 3, typical: [50_000, 200_000] }),
 ];

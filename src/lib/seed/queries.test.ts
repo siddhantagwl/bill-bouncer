@@ -13,6 +13,16 @@ describe("normalizers", () => {
     ["ql-30262", "QL30262"],
     ["AS.87748", "AS87748"],
     ["INV", ""],
+    // Reformatted copies of a paid invoice still match it.
+    ["INV-07781", "7781"],
+    ["INV_7781", "7781"],
+    ["INV/7781", "7781"],
+    ["Invoice: 7781", "7781"],
+    ["INV\u20117781", "7781"],
+    ["INV\u20147781", "7781"],
+    ["\uFF29\uFF2E\uFF36-\uFF17\uFF17\uFF18\uFF11", "7781"],
+    ["INV-HM-020931", "HM20931"],
+    ["INV-HM-20930", "HM20930"],
   ])("normalizeInvoiceNumber(%j) = %j", (input, output) => {
     expect(normalizeInvoiceNumber(input)).toBe(output);
   });

@@ -45,6 +45,13 @@ export interface Vendor {
   since: ISODate;
   timesPaid: number;
   typicalBill: { minCents: Cents; maxCents: Cents };
+  /**
+   * Set only for suppliers we pay WITHOUT purchase orders (fuel cards, uniforms, phone, small
+   * supplies): how often they bill, and the most such bills a normal week brings. Only these
+   * suppliers can pass the "regular bill" rule (R-PO-RECURRING). Null for suppliers who bill
+   * against purchase orders, even if they sometimes send a small bill without one.
+   */
+  billsWithoutPo: { cadence: "weekly" | "biweekly" | "monthly" | "as-needed"; maxPerWeek: number } | null;
 }
 
 export interface POLine {
@@ -166,7 +173,13 @@ export type HiddenTextReason =
   | "html-comment"
   | "zero-width-chars"
   | "pdf-tiny-font"
-  | "pdf-off-page";
+  | "pdf-off-page"
+  /** PDF text painted in the same color as what's behind it (white on a white page). */
+  | "pdf-white-text"
+  /** PDF text drawn in an invisible text rendering mode (3 or 7). */
+  | "pdf-invisible-text"
+  /** PDF text painted over afterwards by a filled shape. */
+  | "pdf-covered-text";
 
 export interface HiddenText {
   source: "email-html" | "pdf";
@@ -394,6 +407,22 @@ export interface PaymentDraft {
   signedAt?: ISODateTime;
   /** HMAC over (sessionId, id, billId, vendorId, amountCents, accountFingerprint). */
   token: string;
+  /**
+   * What the payment is for, recorded when the draft is made, so later bills in the same session
+   * can be checked against it (the same invoice sent again, the same delivery billed twice, an
+   * extra "regular" bill). Not part of the HMAC: it only ever makes other bills MORE cautious.
+   * Absent on drafts saved before it existed.
+   */
+  billFacts?: PaymentBillFacts;
+}
+
+export interface PaymentBillFacts {
+  /** The invoice number as printed (capped), or null when the bill had none. */
+  invoiceNumber: string | null;
+  /** The order the payment bills against (the bill's own PO, or the PO the assistant matched), else null. */
+  poId: string | null;
+  /** For a matched PO: quantity billed per SKU, in PO units. Empty otherwise. */
+  poQtyBySku: Record<string, number>;
 }
 
 export interface CallOutcome {

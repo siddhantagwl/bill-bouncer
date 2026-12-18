@@ -1,8 +1,11 @@
 import { beforeAll, describe, expect, it } from "vitest";
+import { runBill } from "@/lib/agent/pipeline";
 import type { IncomingBill, SessionState } from "@/lib/domain/types";
 import { emptySession } from "@/lib/platform/store";
 import { getInboxBill, getVendor } from "@/lib/seed";
-import { callSupplier } from "./call";
+import { defaultScamFormFields, renderScamFormBill } from "@/lib/seed/render";
+import { applyBillRunToSession } from "@/lib/ui/session-updates";
+import { BillNotCheckedError, callSupplier } from "./call";
 import { PAYMENTS_TEST_NOW, sessionWithCheckedInboxBills } from "./test-support";
 
 let checked: SessionState;
@@ -73,24 +76,62 @@ describe("callSupplier", () => {
     expect(state.drafts[0].status).toBe("rejected");
   });
 
-  describe("visitor bills (scripted from what the bill is)", () => {
-    const empty = emptySession("sess-visitor", "2026-12-14T09:00:00.000Z");
+  describe("visitor bills (scripted from what the check found)", () => {
+    /** A session in which the visitor bill has been checked, as the drawer requires before a call. */
+    async function checkedVisitorSession(bill: IncomingBill): Promise<SessionState> {
+      const result = await runBill({ sessionId: "sess-visitor", bill, offline: true });
+      return applyBillRunToSession(emptySession("sess-visitor", "2026-12-14T09:00:00.000Z"), result);
+    }
 
-    it("a lookalike sender: calls the imitated supplier on file, never a number from the bill", () => {
+    it("a lookalike sender: calls the imitated supplier on file, never a number from the bill", async () => {
       const bill = visitorBill("ar@harbornech.example", "Harbor Mechanical Supply", "Call us at 555-0199 to confirm the new account.");
-      const { outcome } = callSupplier(empty, bill, PAYMENTS_TEST_NOW);
+      const { outcome } = callSupplier(await checkedVisitorSession(bill), bill, PAYMENTS_TEST_NOW);
       expect(outcome).toMatchObject({ phone: "555-0142", verdict: "confirmed-fraud" });
       expect(outcome.transcript).toContain("We never sent that");
     });
 
-    it("an unknown supplier: not on file", () => {
+    it("an unknown supplier: not on file", async () => {
       const bill = visitorBill("billing@quickfix-renewals.example", "QuickFix Renewals", "Renew now.");
-      expect(callSupplier(empty, bill, PAYMENTS_TEST_NOW).outcome).toMatchObject({ phone: null, verdict: "not-on-file" });
+      expect(callSupplier(await checkedVisitorSession(bill), bill, PAYMENTS_TEST_NOW).outcome).toMatchObject({ phone: null, verdict: "not-on-file" });
     });
 
-    it("otherwise the supplier on file confirms", () => {
+    it("otherwise the supplier on file confirms", async () => {
       const bill = visitorBill("ar@harbormech.example", "Harbor Mechanical Supply", "Invoice attached.");
-      expect(callSupplier(empty, bill, PAYMENTS_TEST_NOW).outcome).toMatchObject({ phone: "555-0142", verdict: "confirmed-legit" });
+      expect(callSupplier(await checkedVisitorSession(bill), bill, PAYMENTS_TEST_NOW).outcome).toMatchObject({ phone: "555-0142", verdict: "confirmed-legit" });
+    });
+
+    it("refuses to call about a bill that hasn't been checked, so the supplier can't vouch for a bank-change scam (MP-4)", async () => {
+      const bankChange = await renderScamFormBill(
+        { ...defaultScamFormFields(), senderEmail: "ar@harbormech.example", senderName: "Harbor Mechanical Supply", hiddenNote: "", message: "Please note our new remittance details below." },
+        { id: "cb-bank-change", receivedAt: "2026-12-14T09:00:00.000Z" },
+      );
+      const unchecked = emptySession("sess-visitor", "2026-12-14T09:00:00.000Z");
+      expect(() => callSupplier(unchecked, bankChange, PAYMENTS_TEST_NOW)).toThrow(BillNotCheckedError);
+
+      const checkedState = await checkedVisitorSession(bankChange);
+      expect(checkedState.runs["cb-bank-change"].report.decision.lane).toBe("call");
+      expect(callSupplier(checkedState, bankChange, PAYMENTS_TEST_NOW).outcome.verdict).toBe("confirmed-fraud");
+    });
+
+    it("says it's not their account when the bill prints a full account number that only shares the last 4 digits (F6)", async () => {
+      const bill = visitorBill("ar@harbormech.example", "Harbor Mechanical Supply", "Please remit by ACH to Granite Bank account 88804471. Amount due $8,400.00.");
+      const { outcome } = callSupplier(await checkedVisitorSession(bill), bill, PAYMENTS_TEST_NOW);
+      expect(outcome.verdict).toBe("confirmed-fraud");
+    });
+  });
+
+  describe("a call-confirmed fraud survives a re-check (MP-2)", () => {
+    it("bill-08: check, call (fraud), check again -> still blocked with R-CALL-FRAUD and no draft", async () => {
+      const afterCall = callSupplier(checked, seeded("bill-08"), PAYMENTS_TEST_NOW).state;
+      expect(afterCall.runs["bill-08"].report.decision.lane).toBe("blocked");
+
+      const recheck = await runBill({ sessionId: afterCall.id, bill: seeded("bill-08"), offline: true, existingDrafts: afterCall.drafts });
+      expect(recheck.run.report.decision.lane).toBe("call");
+      const saved = applyBillRunToSession(afterCall, recheck);
+
+      expect(saved.runs["bill-08"].report.decision.lane).toBe("blocked");
+      expect(saved.runs["bill-08"].report.decision.reasons[0].ruleId).toBe("R-CALL-FRAUD");
+      expect(saved.drafts.filter((draft) => draft.billId === "bill-08" && draft.status !== "rejected")).toEqual([]);
     });
   });
 });

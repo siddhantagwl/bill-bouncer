@@ -1,0 +1,54 @@
+# Typecheck, lint, test, build and the offline ($0) eval on every push and pull request.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ci:
+    name: Typecheck, lint, test, build, offline evals
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      # next-env.d.ts and .next/types (LayoutProps, PageProps, typed routes) are generated, not committed.
+      - name: Generate Next.js route types
+        run: npx next typegen
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Test
+        run: npm test
+
+      - name: Build
+        run: npm run build
+
+      # Scripted models and ground-truth extraction: no API key, no network, $0.
+      # Fails on any unsafe payment draft or wrong lane in the production ('both') pipeline.
+      - name: Offline evals (all ablations)
+        run: npm run eval -- --mode offline --ablation all

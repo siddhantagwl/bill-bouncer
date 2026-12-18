@@ -11,6 +11,9 @@ import { readPdfAttachment, type PdfReading } from "./pdf";
 import { parseEmailSender } from "./sender";
 import { capTextWithEllipsis, collapseToOneLine, type FoundHiddenText } from "./text";
 
+/** Re-exported for modules that need the sender without running a whole intake (e.g. the call-back). */
+export { parseEmailSender };
+
 export interface IntakeOptions {
   /** Default 1 MB. Larger PDFs -> needsPerson 'too-large'. */
   maxPdfBytes?: number;

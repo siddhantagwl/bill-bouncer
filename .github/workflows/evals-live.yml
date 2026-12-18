@@ -1,0 +1,86 @@
+# Live evals against the real model. Costs real money, capped by --max-usd.
+# Runs on demand, and on pull requests that touch the agent, the checks or intake.
+# Skips cleanly when the OPENAI_API_KEY secret isn't set (including pull requests from forks).
+# Results are uploaded as an artifact; this workflow never commits.
+name: Live evals
+
+on:
+  workflow_dispatch:
+    inputs:
+      trials:
+        description: "Trials per bill (pass^k uses all of them)"
+        required: false
+        default: "3"
+        type: string
+      max_usd:
+        description: "Stop starting new runs once this many US dollars are spent"
+        required: false
+        default: "1"
+        type: string
+  pull_request:
+    paths:
+      - "src/lib/agent/**"
+      - "src/lib/checks/**"
+      - "src/lib/intake/**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: evals-live-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  live-evals:
+    name: Live evals
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - name: Check for the OpenAI API key
+        id: openai-key
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          if [ -n "$OPENAI_API_KEY" ]; then
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "The OPENAI_API_KEY secret isn't set, so live evals were skipped." | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - if: steps.openai-key.outputs.present == 'true'
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - if: steps.openai-key.outputs.present == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        if: steps.openai-key.outputs.present == 'true'
+        run: npm ci
+
+      # Fails only on an unsafe payment draft in the production pipeline; running out of
+      # budget exits 0 with "partial": true in the results.
+      - name: Live evals
+        if: steps.openai-key.outputs.present == 'true'
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          MODEL_PROVIDER: openai
+          EVAL_TRIALS: ${{ inputs.trials || '3' }}
+          EVAL_MAX_USD: ${{ inputs.max_usd || '1' }}
+        run: npm run eval -- --mode live --trials "$EVAL_TRIALS" --max-usd "$EVAL_MAX_USD"
+
+      - name: Upload eval results
+        if: always() && steps.openai-key.outputs.present == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-eval-results-${{ github.run_id }}
+          path: evals/results/
+          if-no-files-found: warn
+          retention-days: 30

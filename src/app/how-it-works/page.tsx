@@ -149,9 +149,14 @@ async function EvalResultsSection() {
       </p>
     );
   }
-  const { facts, tables } = results.summary;
+  const { facts, tables, notes } = results.summary;
   return (
     <div className="flex flex-col gap-5">
+      {notes.map((note) => (
+        <p key={note} className="rounded-xl border border-sky-200 bg-sky-50 p-4 text-sm leading-relaxed text-sky-900">
+          {note}
+        </p>
+      ))}
       {facts.length > 0 ? (
         <dl className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {facts.map((fact) => (

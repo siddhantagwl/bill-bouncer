@@ -5,11 +5,12 @@ import { usePathname } from "next/navigation";
 import { useSession } from "./session-provider";
 import { BillBouncerMark } from "./icons";
 
+/** `shortLabel` is shown on small screens so the nav stays on one line at 390 px. */
 const NAV_LINKS = [
-  { href: "/", label: "Inbox" },
-  { href: "/sign", label: "Sign-off queue" },
-  { href: "/activity", label: "Activity" },
-  { href: "/how-it-works", label: "How it works" },
+  { href: "/", label: "Inbox", shortLabel: "Inbox" },
+  { href: "/sign", label: "Sign-off queue", shortLabel: "Sign-off" },
+  { href: "/activity", label: "Activity", shortLabel: "Activity" },
+  { href: "/how-it-works", label: "How it works", shortLabel: "How it works" },
 ] as const;
 
 function isActivePath(pathname: string, href: string): boolean {
@@ -32,7 +33,8 @@ export function AppHeader() {
           </span>
         </Link>
         <nav aria-label="Main">
-          <ul className="-mx-2 flex flex-wrap gap-x-1 gap-y-1 text-sm">
+          {/* One line on every screen: short labels on small screens, and it scrolls sideways rather than wrapping. */}
+          <ul className="-mx-2 flex flex-nowrap gap-x-0.5 overflow-x-auto text-sm sm:gap-x-1">
             {NAV_LINKS.map((link) => {
               const active = isActivePath(pathname, link.href);
               return (
@@ -40,11 +42,12 @@ export function AppHeader() {
                   <Link
                     href={link.href}
                     aria-current={active ? "page" : undefined}
-                    className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg px-2.5 py-1.5 font-medium sm:px-3 sm:py-2 transition-colors ${
+                    className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg px-2 py-1.5 font-medium transition-colors sm:px-3 sm:py-2 ${
                       active ? "bg-teal-50 text-teal-800" : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                     }`}
                   >
-                    {link.label}
+                    <span className="sm:hidden">{link.shortLabel}</span>
+                    <span className="hidden sm:inline">{link.label}</span>
                     {link.href === "/sign" && waitingToSign > 0 ? (
                       <span className="rounded-full bg-teal-700 px-1.5 py-px text-xs font-semibold text-white tabular-nums" aria-label={`${waitingToSign} waiting`}>
                         {waitingToSign}

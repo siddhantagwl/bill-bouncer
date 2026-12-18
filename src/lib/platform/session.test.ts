@@ -97,11 +97,16 @@ describe("loadSession", () => {
     resetStoreForTests();
   });
 
-  it("creates a missing session", async () => {
+  it("gives a fresh empty session for a missing one WITHOUT saving it, so cookieless requests can't fill the store (WEBSEC-5)", async () => {
     const session = await loadSession("s-load-new");
     expect(session.id).toBe("s-load-new");
     expect(session.customBills).toEqual([]);
-    expect(await getStore().getSession("s-load-new")).toEqual(session);
+    expect(await getStore().getSession("s-load-new")).toBeNull();
+    // The first real change saves it.
+    await getStore().updateSession("s-load-new", (s) => {
+      s.audit.push({ at: s.createdAt, billId: null, actor: "owner", action: "first-change", detail: "First change." });
+    });
+    expect((await getStore().getSession("s-load-new"))?.audit.map((event) => event.action)).toEqual(["first-change"]);
   });
 
   it("returns an existing session without rewriting it when nothing expired", async () => {

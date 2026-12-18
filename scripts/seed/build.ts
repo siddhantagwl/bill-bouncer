@@ -14,7 +14,7 @@ import { SeedContext, type DeferredBill } from "./scenario-kit";
 import { planCleanMonthBills } from "./scenarios-clean-month";
 import { planInboxBills } from "./scenarios-inbox";
 import { planLabeledBills } from "./scenarios-labeled";
-import { VENDORS } from "./world";
+import { VENDORS, type BillingPattern } from "./world";
 
 export interface SeedFile {
   /** Relative to the repo root. */
@@ -37,6 +37,34 @@ function roundDownTo(cents: number, step: number): number {
 
 function roundUpTo(cents: number, step: number): number {
   return Math.ceil(cents / step) * step;
+}
+
+const NO_PO_CADENCE: Record<Exclude<BillingPattern["kind"], "po">, NonNullable<Vendor["billsWithoutPo"]>["cadence"]> = {
+  "ridgeline-statements": "monthly",
+  monthly: "monthly",
+  biweekly: "biweekly",
+  weekly: "weekly",
+  adhoc: "as-needed",
+};
+
+/** The most no-PO bills the supplier sent in any 7 days (by invoice date), at least 1. */
+function mostNoPoBillsInAWeek(bills: PastBill[]): number {
+  const days = bills
+    .filter((bill) => bill.poId === null)
+    .map((bill) => Date.parse(`${bill.invoiceDate}T00:00:00Z`) / 86_400_000)
+    .sort((a, b) => a - b);
+  let most = 1;
+  for (const [index, start] of days.entries()) {
+    const inWeek = days.slice(index).filter((day) => day - start < 7).length;
+    most = Math.max(most, inWeek);
+  }
+  return most;
+}
+
+/** Suppliers who bill against purchase orders get null, even though they send the odd counter ticket without one. */
+function billsWithoutPoFor(profile: (typeof VENDORS)[number], bills: PastBill[]): Vendor["billsWithoutPo"] {
+  if (profile.billing.kind === "po") return null;
+  return { cadence: NO_PO_CADENCE[profile.billing.kind], maxPerWeek: mostNoPoBillsInAWeek(bills) };
 }
 
 function buildVendorRecords(pastBills: PastBill[]): Vendor[] {
@@ -68,6 +96,7 @@ function buildVendorRecords(pastBills: PastBill[]): Vendor[] {
       since: bills.map((b) => b.paidOn).sort()[0],
       timesPaid: bills.length,
       typicalBill: usual ? { minCents: usual.min, maxCents: usual.max } : { minCents: roundDownTo(min, 1000), maxCents: roundUpTo(max, 1000) },
+      billsWithoutPo: billsWithoutPoFor(profile, bills),
     };
   });
 }

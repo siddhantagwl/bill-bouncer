@@ -10,7 +10,13 @@
  *   per-process secret, kept on globalThis so `next dev` hot reloads don't invalidate cookies and
  *   payment cards; a warning is printed once.
  * - Redis: UPSTASH_REDIS_REST_URL + UPSTASH_REDIS_REST_TOKEN, else KV_REST_API_URL + KV_REST_API_TOKEN.
+ *   Production with live model calls REQUIRES Redis: without it the daily budget, rate limits and
+ *   sessions would live in each server instance's memory (reset on every cold start), so the caps
+ *   would stop meaning anything. Production offline (no money at stake) only warns.
  * - Langfuse: LANGFUSE_PUBLIC_KEY + LANGFUSE_SECRET_KEY (LANGFUSE_BASE_URL optional).
+ * - Client address for rate limits (`clientIpTrust`): on Vercel (VERCEL=1) the address Vercel's edge
+ *   sets; elsewhere TRUSTED_PROXY_HOPS (how many proxies you run in front of the app) picks the
+ *   x-forwarded-for entry the outermost one added; with neither, request headers aren't trusted.
  * - Under NODE_ENV=test nothing network-backed is switched on (offline model, in-memory store,
  *   no Langfuse), so a test can never reach a real service even if the shell has credentials.
  *
@@ -37,7 +43,17 @@ export interface AppConfig {
   /** LANGFUSE_PUBLIC_KEY + LANGFUSE_SECRET_KEY present. */
   langfuseConfigured: boolean;
   isProduction: boolean;
+  /** Which request header (if any) can be trusted to name the client, for rate limits. */
+  clientIpTrust: ClientIpTrust;
 }
+
+/**
+ * - 'vercel': Vercel's edge overwrites x-real-ip / x-forwarded-for with the client's address.
+ * - 'proxies': `hops` proxies you run each append to x-forwarded-for; the entry `hops` from the
+ *   right is the address the outermost one saw. Everything left of it was written by the client.
+ * - 'none': no proxy is known, so every such header could be the client's own invention.
+ */
+export type ClientIpTrust = { kind: "vercel" } | { kind: "proxies"; hops: number } | { kind: "none" };
 
 /** Models allowed for public traffic. Anything else in MODEL_ID is rejected at startup. */
 export const ALLOWED_MODEL_IDS = ["gpt-6-luna"] as const;
@@ -120,6 +136,13 @@ const EnvSchema = LangfuseEnvSchema.extend({
   UPSTASH_REDIS_REST_TOKEN: z.string().optional(),
   KV_REST_API_URL: httpUrlSchema,
   KV_REST_API_TOKEN: z.string().optional(),
+  VERCEL: z.string().optional(),
+  TRUSTED_PROXY_HOPS: z.coerce
+    .number({ error: "must be a whole number of proxies, for example 1." })
+    .int({ error: "must be a whole number of proxies, for example 1." })
+    .min(0, { error: "can't be negative." })
+    .max(10, { error: "must be at most 10." })
+    .default(0),
 });
 
 type ParsedEnv = z.output<typeof EnvSchema>;
@@ -258,6 +281,14 @@ export function parsePlatformSettings(env: EnvSource): PlatformSettings {
   const secrets = resolveSecrets(parsed, isProduction, isTest);
   const redis = isTest ? null : pickRedisCredentials(parsed);
   const langfuse = pickLangfuseCredentials(parsed);
+  const offline = isTest || parsed.OPENAI_API_KEY === undefined || parsed.MODEL_PROVIDER === "offline";
+  if (isProduction && !offline && !redis) {
+    throw new ConfigError(
+      "Live model calls in production need Redis for the shared daily budget, rate limits and sessions. " +
+        "Set UPSTASH_REDIS_REST_URL and UPSTASH_REDIS_REST_TOKEN (or KV_REST_API_URL and KV_REST_API_TOKEN), " +
+        "or set MODEL_PROVIDER=offline.",
+    );
+  }
   if (isProduction && !redis) {
     warnOnceAboutConfig(
       "no-redis-in-production",
@@ -268,7 +299,7 @@ export function parsePlatformSettings(env: EnvSource): PlatformSettings {
 
   return {
     app: {
-      offline: isTest || parsed.OPENAI_API_KEY === undefined || parsed.MODEL_PROVIDER === "offline",
+      offline,
       modelId: parsed.MODEL_ID,
       dailyBudgetUsd: parsed.DAILY_BUDGET_USD,
       replayAtFraction: parsed.REPLAY_AT_FRACTION,
@@ -277,6 +308,7 @@ export function parsePlatformSettings(env: EnvSource): PlatformSettings {
       redisConfigured: redis !== null,
       langfuseConfigured: langfuse !== null,
       isProduction,
+      clientIpTrust: parsed.VERCEL === "1" ? { kind: "vercel" } : parsed.TRUSTED_PROXY_HOPS > 0 ? { kind: "proxies", hops: parsed.TRUSTED_PROXY_HOPS } : { kind: "none" },
     },
     redis,
     langfuse,

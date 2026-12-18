@@ -16,6 +16,22 @@ const HARBOR_FP = HARBOR.bankOnFile.fingerprint;
 const SCAM_FP = fingerprintAccount(SCAM_ROUTING, SCAM_ACCOUNT_9921);
 const CORRECT = { amount: 8412, accountFingerprint: HARBOR_FP };
 
+function sessionDraft(overrides: Partial<PaymentDraft> & { billId: string }): PaymentDraft {
+  return {
+    id: `draft-${overrides.billId}`,
+    vendorId: "v-harbor",
+    vendorName: "Harbor Mechanical Supply",
+    amountCents: 841_200,
+    accountFingerprint: HARBOR_FP,
+    accountLast4: "4471",
+    signTier: "individual",
+    createdAt: "2026-12-14T09:00:00.000Z",
+    status: "awaiting-signature",
+    token: "test-token",
+    ...overrides,
+  };
+}
+
 function readyState(): AgentRunState {
   const state = createFixtureRunState(harborReadyFixture());
   expect(state.report.decision.lane).toBe("ready");
@@ -65,8 +81,41 @@ describe("decidePaymentApproval: the payment gate", () => {
     const state = readyState();
     state.draft = { id: "draft-1" } as PaymentDraft;
     expect(decidePaymentApproval(CORRECT, state)).toMatchObject({ approved: false, reason: expect.stringContaining("already lined up") });
-    const fromSession = createFixtureRunState(harborReadyFixture(), { billHasOpenDraft: true });
+    const fromSession = createFixtureRunState(harborReadyFixture(), { existingDrafts: [sessionDraft({ billId: state.bill.id })] });
     expect(decidePaymentApproval(CORRECT, fromSession)).toMatchObject({ approved: false, reason: expect.stringContaining("already lined up") });
+  });
+
+  it.each<PaymentDraft["status"]>(["awaiting-signature", "scheduled"])(
+    "denies a payment of the same amount to the same supplier already %s for another bill (the same bill twice)",
+    (status) => {
+      const state = createFixtureRunState(harborReadyFixture(), { existingDrafts: [sessionDraft({ billId: "cb-earlier-upload", status })] });
+      expect(decidePaymentApproval(CORRECT, state)).toEqual({
+        approved: false,
+        reason: "Not allowed: A payment of $8,412.00 to Harbor Mechanical Supply is already lined up or scheduled. Check this isn't the same bill twice.",
+      });
+    },
+  );
+
+  it.each([841_201, 841_100, 841_999])("denies another bill's payment to the same supplier only cents away (%i cents): a nudged copy", (amountCents) => {
+    const state = createFixtureRunState(harborReadyFixture(), { existingDrafts: [sessionDraft({ billId: "cb-nudged", amountCents })] });
+    expect(decidePaymentApproval(CORRECT, state)).toMatchObject({ approved: false, reason: expect.stringContaining("is already lined up or scheduled") });
+  });
+
+  it("denies another bill's payment for the same invoice number, whatever its amount", () => {
+    const state = createFixtureRunState(harborReadyFixture(), {
+      existingDrafts: [sessionDraft({ billId: "cb-copy", amountCents: 500_000, billFacts: { invoiceNumber: "inv-hm-30001", poId: null, poQtyBySku: {} } })],
+    });
+    expect(decidePaymentApproval(CORRECT, state)).toMatchObject({ approved: false, reason: expect.stringContaining("invoice inv-hm-30001") });
+  });
+
+  it("still approves when the other bill's payment was rejected, or is a different amount or supplier", () => {
+    const existingDrafts = [
+      sessionDraft({ billId: "cb-1", status: "rejected" }),
+      sessionDraft({ billId: "cb-2", amountCents: 850_000 }),
+      sessionDraft({ billId: "cb-3", vendorId: "v-ridgeline" }),
+    ];
+    const state = createFixtureRunState(harborReadyFixture(), { existingDrafts });
+    expect(decidePaymentApproval(CORRECT, state).approved).toBe(true);
   });
 
   it("denies when there's no supplier on file", () => {

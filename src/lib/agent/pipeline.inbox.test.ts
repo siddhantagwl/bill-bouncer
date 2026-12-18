@@ -45,6 +45,12 @@ describe("offline pipeline over the seeded inbox", () => {
     expect(run.agent.summary.length).toBeLessThanOrEqual(400);
   });
 
+  it("names the order rule that really passed in the summary: bill-02 is a regular bill, not a PO match (F7)", () => {
+    expect(resultFor("bill-02").run.agent.summary).toContain("one of their regular bills");
+    expect(resultFor("bill-02").run.agent.summary).not.toContain("matches what we ordered");
+    expect(resultFor("bill-01").run.agent.summary).toContain("matches what we ordered");
+  });
+
   it("clears bill-03's PO hold with a verified match", () => {
     const { run } = resultFor("bill-03");
     expect(run.initialLane).toBe("review");

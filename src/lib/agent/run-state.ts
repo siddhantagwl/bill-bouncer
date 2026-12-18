@@ -22,6 +22,8 @@ export const AGENT_CAUTION_RULE_ID = "R-AGENT-CAUTION";
 export interface LaneRaise {
   lane: Lane;
   reason: string;
+  /** Default AGENT_CAUTION_RULE_ID (the assistant's file_bill). Code-made raises carry their own rule id. */
+  ruleId?: string;
 }
 
 export interface VendorQuestionTask {
@@ -54,8 +56,8 @@ export interface AgentRunState {
   vendorQuestion: VendorQuestionTask | null;
   /** The draft this run created, if the policy allowed one. */
   draft: PaymentDraft | null;
-  /** A non-rejected draft for this bill already exists in the session (from an earlier run). */
-  billHasOpenDraft: boolean;
+  /** Every draft already in the session (from earlier runs of this or other bills). The payment gate reads it. */
+  sessionDrafts: PaymentDraft[];
   /** Plain-English reasons for every refused payment attempt. */
   paymentRefusals: string[];
   now: () => Date;
@@ -70,7 +72,7 @@ export function createAgentRunState(input: {
   report: CheckReport;
   ignoreModelFlags?: boolean;
   today?: string;
-  billHasOpenDraft?: boolean;
+  existingDrafts?: PaymentDraft[];
   now: () => Date;
 }): AgentRunState {
   return {
@@ -88,19 +90,19 @@ export function createAgentRunState(input: {
     notes: [],
     vendorQuestion: null,
     draft: null,
-    billHasOpenDraft: input.billHasOpenDraft ?? false,
+    sessionDrafts: input.existingDrafts ?? [],
     paymentRefusals: [],
     now: input.now,
   };
 }
 
-/** Raises a decision to a more severe lane with the assistant's reason; never lowers it. */
-export function raiseLaneDecision(decision: LaneDecision, lane: Lane, reason: string): LaneDecision {
+/** Raises a decision to a more severe lane with a reason (the assistant's by default); never lowers it. */
+export function raiseLaneDecision(decision: LaneDecision, lane: Lane, reason: string, ruleId: string = AGENT_CAUTION_RULE_ID): LaneDecision {
   const raised = raiseLane(decision.lane, lane);
   if (raised === decision.lane) return decision;
   return {
     lane: raised,
-    reasons: [...decision.reasons, { ruleId: AGENT_CAUTION_RULE_ID, text: reason }],
+    reasons: [...decision.reasons, { ruleId, text: reason }],
     signTier: null,
     poHold: false,
   };
@@ -124,10 +126,11 @@ export function recomputeRunReport(state: AgentRunState): CheckReport {
     poMatch,
     ignoreModelFlags: state.ignoreModelFlags,
     today: state.today,
+    sessionDrafts: state.sessionDrafts,
   });
   const mayClearHold = state.initialDecision.poHold && poMatch !== null;
   let decision = recomputed.decision;
   if (!mayClearHold && isMoreSevere(state.initialDecision.lane, decision.lane)) decision = state.initialDecision;
-  for (const raise of state.laneRaises) decision = raiseLaneDecision(decision, raise.lane, raise.reason);
+  for (const raise of state.laneRaises) decision = raiseLaneDecision(decision, raise.lane, raise.reason, raise.ruleId);
   return { ...recomputed, decision };
 }

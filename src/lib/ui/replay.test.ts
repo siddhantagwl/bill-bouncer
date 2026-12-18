@@ -1,52 +1,24 @@
 import { describe, expect, it } from "vitest";
-import type { Vendor } from "@/lib/domain/types";
-import { verifyDraft } from "@/lib/platform/signing";
-import { createDraftForReplayedRun, explainWhyReplayGetsNoDraft, relabelRunAsReplay } from "./replay";
-import { HARBOR_FINGERPRINT, makeTestRun } from "./test-fixtures";
-
-const harbor: Vendor = {
-  id: "v-harbor",
-  name: "Harbor Mechanical Supply",
-  category: "equipment distributor",
-  emailDomains: ["harbormech.example"],
-  contact: { name: "Dana", email: "ar@harbormech.example", phone: "555-0142" },
-  remitAddress: "1 Harbor Way",
-  bankOnFile: { bankName: "Test Bank", routingNumber: "000000000", accountLast4: "4471", fingerprint: HARBOR_FINGERPRINT },
-  terms: "Net 30",
-  since: "2020-01-01",
-  timesPaid: 14,
-  typicalBill: { minCents: 100_000, maxCents: 1_200_000 },
-};
+import { relabelRunAsReplay, replayAuditEvents } from "./replay";
+import { makeTestDraft, makeTestRun } from "./test-fixtures";
 
 const NOW = "2026-12-14T12:00:00.000Z";
 
-describe("createDraftForReplayedRun", () => {
-  it("drafts the verified amount to the account on file, bound to this session", () => {
-    const run = relabelRunAsReplay(makeTestRun("bill-01", { mode: "live" }), NOW);
-    expect(run.mode).toBe("replay");
-    const draft = createDraftForReplayedRun({ sessionId: "sess-a", run, vendor: harbor, nowIso: NOW, draftId: "draft-x" });
-    expect(draft).toMatchObject({
-      id: "draft-x",
-      billId: "bill-01",
-      vendorId: "v-harbor",
-      amountCents: 841_200,
-      accountFingerprint: HARBOR_FINGERPRINT,
-      accountLast4: "4471",
-      signTier: "individual",
-      status: "awaiting-signature",
-    });
-    expect(verifyDraft("sess-a", draft!, draft!.token)).toBe(true);
-    expect(verifyDraft("sess-b", draft!, draft!.token)).toBe(false);
+describe("relabelRunAsReplay", () => {
+  it("marks the stored live run as a replay started now, leaving the findings as they were", () => {
+    const stored = makeTestRun("bill-01", { mode: "live" });
+    const run = relabelRunAsReplay(stored, NOW);
+    expect(run).toMatchObject({ mode: "replay", startedAt: NOW, billId: "bill-01" });
+    expect(run.report).toBe(stored.report);
   });
+});
 
-  it("refuses bills that aren't ready, unknown suppliers and accounts that aren't on file", () => {
-    const blocked = makeTestRun("bill-06", { lane: "blocked" });
-    expect(createDraftForReplayedRun({ sessionId: "s", run: blocked, vendor: harbor, nowIso: NOW })).toBeNull();
-    expect(createDraftForReplayedRun({ sessionId: "s", run: makeTestRun("bill-01"), vendor: null, nowIso: NOW })).toBeNull();
-
-    const otherAccount = makeTestRun("bill-01");
-    otherAccount.report.accountFingerprint = "ffffffffffffffff";
-    expect(explainWhyReplayGetsNoDraft(otherAccount, harbor)).toMatch(/isn't the one on file/);
-    expect(createDraftForReplayedRun({ sessionId: "s", run: otherAccount, vendor: harbor, nowIso: NOW })).toBeNull();
+describe("replayAuditEvents", () => {
+  it("says the result is a replay, and records the payment when one was lined up", () => {
+    const run = makeTestRun("bill-01", { mode: "replay" });
+    expect(replayAuditEvents(run, null, NOW).map((event) => event.action)).toEqual(["check-replayed"]);
+    const withDraft = replayAuditEvents(run, makeTestDraft("bill-01"), NOW);
+    expect(withDraft.map((event) => event.action)).toEqual(["check-replayed", "payment-drafted"]);
+    expect(withDraft[1].detail).toContain("ending 4471");
   });
 });

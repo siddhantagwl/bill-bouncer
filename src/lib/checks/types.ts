@@ -7,6 +7,7 @@ import type {
   IncomingBill,
   IntakeResult,
   LaneReason,
+  PaymentDraft,
   PoMatchProposal,
   PoMatchVerdict,
   Vendor,
@@ -23,6 +24,12 @@ export interface CheckInput {
   ignoreModelFlags?: boolean;
   /** 'Today' for date-window rules (YYYY-MM-DD). Defaults to DEMO_TODAY. */
   today?: string;
+  /**
+   * Every payment draft already in the session (any bill, any status). Past paid bills don't know
+   * about this week's payments, so these catch the same invoice, the same delivery or an extra
+   * regular bill coming in twice. Drafts for this bill itself and rejected drafts are ignored.
+   */
+  sessionDrafts?: readonly PaymentDraft[];
 }
 
 /** The stable rule ids. Pass results of checks without a listed pass rule use a '-0' id. */
@@ -45,6 +52,7 @@ export type RuleId =
   | "R-PO-MISSING"
   | "R-DUP-INVOICE"
   | "R-DUP-AMOUNT"
+  | "R-DUP-DRAFT"
   | "R-DUP-0"
   | "R-MATH-1"
   | "R-MATH-TOTAL"

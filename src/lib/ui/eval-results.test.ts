@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { formatEvalCell, humanizeEvalKey, summarizeEvalResults } from "./eval-results";
 
@@ -30,8 +32,8 @@ describe("summarizeEvalResults", () => {
   });
 
   it("returns nothing for non-objects", () => {
-    expect(summarizeEvalResults([1, 2])).toEqual({ facts: [], tables: [] });
-    expect(summarizeEvalResults(null)).toEqual({ facts: [], tables: [] });
+    expect(summarizeEvalResults([1, 2])).toEqual({ facts: [], tables: [], notes: [] });
+    expect(summarizeEvalResults(null)).toEqual({ facts: [], tables: [], notes: [] });
   });
 });
 
@@ -46,5 +48,34 @@ describe("formatting", () => {
     expect(formatEvalCell(1200, "bills")).toBe("1,200");
     expect(formatEvalCell(null, "x")).toBe("–");
     expect(formatEvalCell(true, "x")).toBe("yes");
+  });
+});
+
+describe("summarizeEvalResults with the documented results format (schemaVersion 1)", () => {
+  const offlineResults = JSON.parse(readFileSync(path.join(process.cwd(), "evals/results/offline.json"), "utf8")) as unknown;
+
+  it("leads with the ablation comparison, one plain-English row per ablation", () => {
+    const summary = summarizeEvalResults(offlineResults);
+    const comparison = summary.tables[0];
+    expect(comparison.title).toMatch(/Which layers decide/);
+    expect(comparison.rows.map((row) => row.label)).toEqual(["Rules + AI agent (production)", "Rules only", "AI only"]);
+    const production = comparison.rows[0].cells;
+    expect(production[comparison.columns.indexOf("Unsafe payment drafts")]).toBe(0);
+    expect(production[comparison.columns.indexOf("Scams caught")]).toBe("100.0%");
+    expect(String(production[comparison.columns.indexOf("Real bills wrongly held")])).toMatch(/^0 of \d+$/);
+  });
+
+  it("explains that offline numbers measure the rules, not the model", () => {
+    const summary = summarizeEvalResults(offlineResults);
+    expect(summary.notes.join(" ")).toMatch(/not how well a model reads bills/);
+    expect(summary.facts.find((fact) => fact.label === "Mode")?.value).toBe("offline");
+  });
+
+  it("adds a by-kind table with readable kind and lane names", () => {
+    const summary = summarizeEvalResults(offlineResults);
+    const byKind = summary.tables.find((table) => table.title.startsWith("By kind"));
+    expect(byKind?.rows.map((row) => row.label)).toContain("Lookalike sender");
+    const lookalike = byKind?.rows.find((row) => row.label === "Lookalike sender");
+    expect(lookalike?.cells[1]).toBe("Don't pay");
   });
 });

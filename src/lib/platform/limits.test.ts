@@ -19,12 +19,13 @@ function limiterWithClock() {
 }
 
 describe("rules", () => {
-  it("default to run 40/day, custom 5/hour, sign 60/hour, call 30/hour", () => {
+  it("default to run 40/day, custom 5/hour, sign 60/hour, call 30/hour, reset 30/hour", () => {
     expect(RATE_LIMIT_RULES).toEqual({
       run: { tokens: 40, windowSec: 86_400 },
       custom: { tokens: 5, windowSec: 3_600 },
       sign: { tokens: 60, windowSec: 3_600 },
       call: { tokens: 30, windowSec: 3_600 },
+      reset: { tokens: 30, windowSec: 3_600 },
     });
     expect(MAX_ACTIVE_VISITOR_BILLS).toBe(5);
     expect(rateLimitPrefix("run")).toBe("bb:rl:run");
@@ -100,21 +101,36 @@ describe("clientKey", () => {
     return new Request("https://bill-bouncer.example/api/check", { method: "POST", headers });
   }
 
-  it("uses the first x-forwarded-for hop", () => {
-    expect(clientKey(requestWith({ "x-forwarded-for": "203.0.113.7, 10.0.0.1", "x-real-ip": "10.0.0.2" }))).toBe(
-      "203.0.113.7",
-    );
+  const VERCEL = { kind: "vercel" } as const;
+  const NO_TRUSTED_PROXY = { kind: "none" } as const;
+  const behindProxies = (hops: number) => ({ kind: "proxies", hops }) as const;
+
+  it("on Vercel, uses x-real-ip (set by Vercel's edge), else the x-forwarded-for Vercel wrote", () => {
+    expect(clientKey(requestWith({ "x-forwarded-for": "203.0.113.7", "x-real-ip": "198.51.100.4" }), VERCEL)).toBe("198.51.100.4");
+    expect(clientKey(requestWith({ "x-forwarded-for": "203.0.113.7" }), VERCEL)).toBe("203.0.113.7");
+    expect(clientKey(requestWith({}), VERCEL)).toBe("unknown-client");
   });
 
-  it("falls back to x-real-ip, then 'local'", () => {
-    expect(clientKey(requestWith({ "x-forwarded-for": " , 10.0.0.1", "x-real-ip": "198.51.100.4" }))).toBe(
-      "198.51.100.4",
-    );
-    expect(clientKey(requestWith({ "x-real-ip": " 198.51.100.4 " }))).toBe("198.51.100.4");
-    expect(clientKey(requestWith({}))).toBe("local");
+  it("without a trusted proxy, ignores headers the client can write: a made-up x-forwarded-for gets no fresh bucket (WEBSEC-6)", () => {
+    const spoofed = ["1.1.1.1", "9.9.9.1", "9.9.9.2"].map((ip) => clientKey(requestWith({ "x-forwarded-for": ip, "x-real-ip": ip }), NO_TRUSTED_PROXY));
+    expect(new Set(spoofed)).toEqual(new Set(["local"]));
+  });
+
+  it("behind N trusted proxies, takes the address the outermost one saw (N from the right), never the client's own entries", () => {
+    expect(clientKey(requestWith({ "x-forwarded-for": "6.6.6.6, 203.0.113.7" }), behindProxies(1))).toBe("203.0.113.7");
+    expect(clientKey(requestWith({ "x-forwarded-for": "6.6.6.6, 203.0.113.7, 10.0.0.1" }), behindProxies(2))).toBe("203.0.113.7");
+    expect(clientKey(requestWith({ "x-forwarded-for": "203.0.113.7" }), behindProxies(2))).toBe("unknown-client");
+  });
+
+  it("groups IPv6 addresses by their /64, so one network can't take a fresh bucket per address", () => {
+    const a = clientKey(requestWith({ "x-real-ip": "2001:db8:1:2:3:4:5:6" }), VERCEL);
+    const b = clientKey(requestWith({ "x-real-ip": "2001:0db8:0001:0002::9" }), VERCEL);
+    expect(a).toBe("2001:db8:1:2::/64");
+    expect(b).toBe(a);
+    expect(clientKey(requestWith({ "x-real-ip": "::ffff:198.51.100.4" }), VERCEL)).toBe("198.51.100.4");
   });
 
   it("caps very long header values", () => {
-    expect(clientKey(requestWith({ "x-forwarded-for": "a".repeat(500) }))).toHaveLength(100);
+    expect(clientKey(requestWith({ "x-real-ip": "a".repeat(500) }), VERCEL)).toHaveLength(100);
   });
 });

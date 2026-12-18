@@ -278,6 +278,20 @@ export interface RedisStoreClient {
   expire(key: string, seconds: number): Promise<unknown>;
 }
 
+/**
+ * Writes the session only while the lock still holds our token, in one step. A request that
+ * stalled past the lock's 5 s (a slow network, a cold start) must not overwrite what the
+ * request that took the lock over has saved since: it gets 0 and saves nothing.
+ * KEYS: lock, session. ARGV: token, session JSON, TTL in seconds.
+ */
+export const WRITE_SESSION_IF_LOCK_HELD_SCRIPT = `
+if redis.call("GET", KEYS[1]) == ARGV[1] then
+  redis.call("SET", KEYS[2], ARGV[2], "EX", ARGV[3])
+  return 1
+end
+return 0
+`;
+
 /** Deletes the lock only if it still holds our token (it may have expired and been taken by someone else). */
 export const RELEASE_SESSION_LOCK_SCRIPT = `
 if redis.call("GET", KEYS[1]) == ARGV[1] then
@@ -362,7 +376,9 @@ class RedisStore implements Store {
       const nowIso = new Date(this.now()).toISOString();
       const current = (await this.readJson<SessionState>(key)) ?? emptySession(id, nowIso);
       const next = applySessionMutation(id, current, mutate, nowIso);
-      await this.writeJson(key, next, SESSION_TTL_SEC);
+      const written = await this.redis.eval(WRITE_SESSION_IF_LOCK_HELD_SCRIPT, [lockKey, key], [token, JSON.stringify(next), String(SESSION_TTL_SEC)]);
+      // Our lock expired and someone else holds it: their newer state stands, the browser retries.
+      if (Number(written) !== 1) throw new SessionBusyError();
       return next;
     } finally {
       await this.releaseSessionLock(lockKey, token);

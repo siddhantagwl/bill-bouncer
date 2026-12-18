@@ -2,61 +2,30 @@
  * Replaying a seeded bill's latest live run (budget-aware replay, design section 3). OWNER: UI module.
  *
  * A replayed run was recorded in someone else's session, so its payment draft (if any) can't be
- * reused: drafts are HMAC-bound to the session. For a replayed 'ready' run we create a fresh draft
- * for THIS session under the same rules the agent's gated payment tool enforces: the lane is
- * 'ready', the payee is a vendor on file, the amount is the verified bill total, and the account is
- * the vendor's account on file (and the bill's own account, if it printed one, is that account too).
+ * reused: drafts are HMAC-bound to the session. The route asks the payments module for a fresh
+ * draft (`buildDraftForVerifiedRun`, the same gate as the agent's payment tool); this file only
+ * relabels the run and writes the audit events.
  */
-import { randomBytes } from "node:crypto";
-import type { AuditEvent, BillRun, PaymentDraft, Vendor } from "@/lib/domain/types";
-import { signDraft } from "@/lib/platform/signing";
+import type { AuditEvent, BillRun, PaymentDraft } from "@/lib/domain/types";
+
+/**
+ * A live run may be stored for other sessions to replay only when nothing in THIS session could
+ * have shaped it: no payment (waiting or scheduled, for any bill) to the same supplier. Those
+ * payments make the checks hold or block the bill (the same invoice, about the same amount, an
+ * order already used up, one regular bill too many) and make the payment gate refuse a draft, so
+ * a run made beside them would replay a false hold, with a false reason, everywhere else.
+ * Replays are re-checked against each session's own payments instead.
+ */
+export function canStoreRunForReplay(run: BillRun, sessionDrafts: readonly PaymentDraft[]): boolean {
+  if (run.status !== "done") return false;
+  const vendorId = run.report.vendorId;
+  if (vendorId === null) return true;
+  return !sessionDrafts.some((draft) => draft.status !== "rejected" && draft.vendorId === vendorId);
+}
 
 /** The stored live run, relabelled as a replay for this session. */
 export function relabelRunAsReplay(storedRun: BillRun, nowIso: string): BillRun {
   return { ...storedRun, mode: "replay", startedAt: nowIso };
-}
-
-/** Why a replayed run gets no draft, or null when it qualifies for one. */
-export function explainWhyReplayGetsNoDraft(run: BillRun, vendor: Vendor | null): string | null {
-  const { report } = run;
-  if (run.status !== "done") return "the earlier check didn't finish";
-  if (report.decision.lane !== "ready" || report.decision.signTier === null) return "the bill isn't ready to sign";
-  if (vendor === null || report.vendorId !== vendor.id) return "the supplier isn't on file";
-  if (report.accountFingerprint !== null && report.accountFingerprint !== vendor.bankOnFile.fingerprint) {
-    return "the bill asks to be paid into an account that isn't the one on file";
-  }
-  if (!Number.isSafeInteger(report.amountCents) || report.amountCents <= 0) return "the amount isn't a valid total";
-  return null;
-}
-
-export function createDraftForReplayedRun(opts: {
-  sessionId: string;
-  run: BillRun;
-  vendor: Vendor | null;
-  nowIso: string;
-  draftId?: string;
-}): PaymentDraft | null {
-  const { run, vendor, sessionId, nowIso } = opts;
-  if (explainWhyReplayGetsNoDraft(run, vendor) !== null || vendor === null) return null;
-  const signTier = run.report.decision.signTier;
-  if (signTier === null) return null;
-
-  const binding = {
-    id: opts.draftId ?? `draft-${run.billId}-${randomBytes(4).toString("hex")}`,
-    billId: run.billId,
-    vendorId: vendor.id,
-    amountCents: run.report.amountCents,
-    accountFingerprint: vendor.bankOnFile.fingerprint,
-  };
-  return {
-    ...binding,
-    vendorName: vendor.name,
-    accountLast4: vendor.bankOnFile.accountLast4,
-    signTier,
-    createdAt: nowIso,
-    status: "awaiting-signature",
-    token: signDraft(sessionId, binding),
-  };
 }
 
 export function replayAuditEvents(run: BillRun, draft: PaymentDraft | null, nowIso: string): AuditEvent[] {

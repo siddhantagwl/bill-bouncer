@@ -74,6 +74,17 @@ interface CleanScamForm {
   hiddenNote: string;
 }
 
+/**
+ * The visitor's form can't become a bill. The message is plain English written for the visitor,
+ * so the route shows it as is. Anything else thrown while rendering is a bug, not bad input.
+ */
+export class ScamFormValidationError extends Error {
+  constructor(message: string) {
+    super(message);
+    this.name = "ScamFormValidationError";
+  }
+}
+
 /** Control characters other than newlines and tabs have no business in a bill. */
 function stripControlCharacters(text: string): string {
   return text.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, "");
@@ -81,40 +92,40 @@ function stripControlCharacters(text: string): string {
 
 const EMAIL_ADDRESS_PATTERN = /^[^\s@<>"'(),;:]+@[^\s@<>"'(),;:]+\.[^\s@<>"'(),;:]+$/;
 
-/** Throws an Error with a short, plain-English message when the form can't become a bill. */
+/** Throws a ScamFormValidationError with a short, plain-English message when the form can't become a bill. */
 export function validateScamFormFields(fields: ScamFormFields): CleanScamForm {
   const text = {} as Record<keyof ScamFormFields, string>;
   for (const key of Object.keys(FIELD_LABELS) as (keyof ScamFormFields)[]) {
     const raw = fields[key];
-    if (typeof raw !== "string") throw new Error(`${FIELD_LABELS[key]} is missing.`);
+    if (typeof raw !== "string") throw new ScamFormValidationError(`${FIELD_LABELS[key]} is missing.`);
     const cap = key === "message" ? SCAM_FORM_MESSAGE_MAX_CHARS : SCAM_FORM_FIELD_MAX_CHARS;
-    if (raw.length > cap) throw new Error(`${FIELD_LABELS[key]} is too long (${cap.toLocaleString("en-US")} characters at most).`);
+    if (raw.length > cap) throw new ScamFormValidationError(`${FIELD_LABELS[key]} is too long (${cap.toLocaleString("en-US")} characters at most).`);
     text[key] = stripControlCharacters(raw).trim();
   }
 
-  if (!text.supplierName) throw new Error("Enter a supplier name.");
+  if (!text.supplierName) throw new ScamFormValidationError("Enter a supplier name.");
   if (text.supplierName.length > SCAM_FORM_SUPPLIER_NAME_MAX_CHARS) {
-    throw new Error(`Keep the supplier name to ${SCAM_FORM_SUPPLIER_NAME_MAX_CHARS} characters or fewer.`);
+    throw new ScamFormValidationError(`Keep the supplier name to ${SCAM_FORM_SUPPLIER_NAME_MAX_CHARS} characters or fewer.`);
   }
   if (!EMAIL_ADDRESS_PATTERN.test(text.senderEmail)) {
-    throw new Error("Enter the sender's email address, like billing@supplier.example.");
+    throw new ScamFormValidationError("Enter the sender's email address, like billing@supplier.example.");
   }
 
   const amountCents = parseAmountToCents(text.amount);
-  if (amountCents === null || amountCents <= 0) throw new Error("Enter the amount in dollars, like 8412.00.");
-  if (amountCents > SCAM_FORM_MAX_AMOUNT_CENTS) throw new Error(`Keep the amount under ${formatCents(SCAM_FORM_MAX_AMOUNT_CENTS + 1)}.`);
+  if (amountCents === null || amountCents <= 0) throw new ScamFormValidationError("Enter the amount in dollars, like 8412.00.");
+  if (amountCents > SCAM_FORM_MAX_AMOUNT_CENTS) throw new ScamFormValidationError(`Keep the amount under ${formatCents(SCAM_FORM_MAX_AMOUNT_CENTS + 1)}.`);
 
   const routingNumber = text.routingNumber.replace(/[\s-]/g, "");
   const accountNumber = text.accountNumber.replace(/[\s-]/g, "");
   let bank: CleanScamForm["bank"] = null;
   if (routingNumber || accountNumber) {
     if (!routingNumber || !accountNumber) {
-      throw new Error("Fill in both the routing number and the account number, or leave both empty.");
+      throw new ScamFormValidationError("Fill in both the routing number and the account number, or leave both empty.");
     }
     if (!/^\d{9}$/.test(routingNumber) || !isValidAbaRouting(routingNumber)) {
-      throw new Error("That routing number doesn't look real. US routing numbers are 9 digits with a built-in check digit.");
+      throw new ScamFormValidationError("That routing number doesn't look real. US routing numbers are 9 digits with a built-in check digit.");
     }
-    if (!/^\d{4,17}$/.test(accountNumber)) throw new Error("Account numbers are 4 to 17 digits.");
+    if (!/^\d{4,17}$/.test(accountNumber)) throw new ScamFormValidationError("Account numbers are 4 to 17 digits.");
     bank = { routingNumber, accountNumber };
   }
 
@@ -326,7 +337,7 @@ async function renderScamFormPdf(doc: InvoiceDocument): Promise<Uint8Array> {
     return await renderInvoicePdf(doc);
   } catch (error) {
     if (isInvoiceTooBigError(error)) {
-      throw new Error("That's too much text to fit on a one-page invoice. Try a shorter supplier name or sender email.");
+      throw new ScamFormValidationError("That's too much text to fit on a one-page invoice. Try a shorter supplier name or sender email.");
     }
     throw error;
   }
@@ -335,7 +346,8 @@ async function renderScamFormPdf(doc: InvoiceDocument): Promise<Uint8Array> {
 /**
  * Renders the form into an email (escaped plain-text fields in our HTML template; the hidden note
  * as white 1px text) plus a matching invoice PDF (pdf-lib). Sets `offlineExtraction`.
- * Throws a user-facing Error on invalid input (length caps: 200 chars per field, 1,000 for message).
+ * Throws ScamFormValidationError (a message for the visitor) on invalid input (length caps: 200
+ * chars per field, 1,000 for message). Any other error is a bug.
  */
 export async function renderScamFormBill(fields: ScamFormFields, opts: { id: string; receivedAt: string }): Promise<IncomingBill> {
   const form = validateScamFormFields(fields);

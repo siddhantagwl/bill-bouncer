@@ -9,8 +9,8 @@ import { centsToDollars, dollarsToCents, formatCents } from "@/lib/domain/money"
 import { LANE_META } from "@/lib/domain/lanes";
 import type { Lane, PaymentDraft, PastBill, PoMatchProposal, Vendor } from "@/lib/domain/types";
 import { verifyPoMatch } from "@/lib/checks";
-import { signDraft } from "@/lib/platform/signing";
 import { findSupplierOnFileToContact } from "@/lib/payments/contact";
+import { createSignedPaymentDraft, describePaymentBillFacts } from "@/lib/payments/payment-drafts";
 import { lookupVendor, searchPastBills, searchPurchaseOrders, type PoSearchHit } from "@/lib/seed/queries";
 import { decidePaymentApproval, type QueuePaymentInput } from "./policy";
 import { recomputeRunReport, type AgentRunState } from "./run-state";
@@ -146,23 +146,16 @@ export const QueuePaymentInputSchema = z.object({
 
 /** Creates the draft the owner will sign: always the account on file, the checked amount. */
 export function createPaymentDraft(state: AgentRunState, vendor: Vendor): PaymentDraft {
-  const decision = state.report.decision;
-  const binding = {
-    id: `draft-${state.runId}`,
+  return createSignedPaymentDraft({
+    sessionId: state.sessionId,
+    draftId: `draft-${state.runId}`,
     billId: state.bill.id,
-    vendorId: vendor.id,
+    vendor,
     amountCents: state.report.amountCents,
-    accountFingerprint: vendor.bankOnFile.fingerprint,
-  };
-  return {
-    ...binding,
-    vendorName: vendor.name,
-    accountLast4: vendor.bankOnFile.accountLast4,
-    signTier: decision.signTier ?? "individual",
+    signTier: state.report.decision.signTier ?? "individual",
     createdAt: state.now().toISOString(),
-    status: "awaiting-signature",
-    token: signDraft(state.sessionId, binding),
-  };
+    billFacts: describePaymentBillFacts({ extracted: state.extracted, report: state.report, poMatch: state.poMatch }),
+  });
 }
 
 function convertProposalToCents(input: z.infer<typeof ProposePoMatchInputSchema>): PoMatchProposal {
@@ -246,7 +239,13 @@ export function createBillTools(state: AgentRunState) {
           return { verified: false, mismatches: ["We couldn't read the bill's lines, so it can't be matched to an order."], newLane: state.report.decision.lane };
         }
         const proposal = convertProposalToCents(input);
-        const verdict = verifyPoMatch(proposal, { extracted: state.extracted, vendorId: state.report.vendorId });
+        // What other bills in the session already line up against the PO isn't available to this one.
+        const verdict = verifyPoMatch(proposal, {
+          extracted: state.extracted,
+          vendorId: state.report.vendorId,
+          billId: state.bill.id,
+          sessionDrafts: state.sessionDrafts,
+        });
         if (verdict.verified || !state.poMatch?.verified) state.poMatch = { ...proposal, ...verdict };
         if (verdict.verified) state.report = recomputeRunReport(state);
         return {

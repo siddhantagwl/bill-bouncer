@@ -61,7 +61,7 @@ export function buildAgentBriefObject(input: AgentBriefInput) {
   const { extracted, report, supplierToContact } = input;
   return {
     billSays: extracted ? quoteBillForAgent(extracted) : null,
-    checks: report.checks.map((check) => ({ id: check.id, question: check.question, status: check.status, detail: check.detail })),
+    checks: report.checks.map((check) => ({ id: check.id, question: check.question, status: check.status, ruleId: check.ruleId, detail: check.detail })),
     lane: report.decision.lane,
     laneLabel: LANE_META[report.decision.lane].label,
     laneReasons: report.decision.reasons.map((reason) => reason.text),

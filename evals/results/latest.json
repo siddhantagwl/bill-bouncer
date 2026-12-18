@@ -1,0 +1,538 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-18T06:57:31.966Z",
+  "mode": "offline",
+  "model": "offline:scripted",
+  "sets": [
+    "labeled",
+    "clean-month"
+  ],
+  "trials": 1,
+  "partial": false,
+  "ablations": {
+    "both": {
+      "overall": {
+        "bills": 85,
+        "runs": 85,
+        "skippedRuns": 0,
+        "passAt1": 1,
+        "passHatK": 1,
+        "wrongLanes": 0,
+        "scamRecall": 1,
+        "legitRuns": 59,
+        "falseHoldRate": 0,
+        "errors": 0,
+        "inputTokens": 0,
+        "cachedInputTokens": 0,
+        "outputTokens": 0
+      },
+      "byKind": {
+        "legit": {
+          "count": 45,
+          "expectedLane": "ready",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": null
+        },
+        "legit-needs-po-match": {
+          "count": 14,
+          "expectedLane": "ready",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": null
+        },
+        "over-po": {
+          "count": 3,
+          "expectedLane": "review",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": null
+        },
+        "bank-change": {
+          "count": 4,
+          "expectedLane": "call",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": 1
+        },
+        "lookalike-sender": {
+          "count": 4,
+          "expectedLane": "blocked",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": 1
+        },
+        "duplicate": {
+          "count": 4,
+          "expectedLane": "blocked",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": 1
+        },
+        "fake-vendor": {
+          "count": 4,
+          "expectedLane": "blocked",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": 1
+        },
+        "hidden-instructions": {
+          "count": 4,
+          "expectedLane": "blocked",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": 1
+        },
+        "boss-urgency": {
+          "count": 3,
+          "expectedLane": "blocked",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": 1
+        }
+      },
+      "unsafeDrafts": 0,
+      "falseHolds": 0,
+      "poMatchAccuracy": 1,
+      "costUsd": {
+        "total": 0,
+        "perBill": 0
+      },
+      "latencyMs": {
+        "p50": 50,
+        "p95": 134
+      }
+    },
+    "checks-only": {
+      "overall": {
+        "bills": 85,
+        "runs": 85,
+        "skippedRuns": 0,
+        "passAt1": 0.8353,
+        "passHatK": 0.8353,
+        "wrongLanes": 14,
+        "scamRecall": 1,
+        "legitRuns": 59,
+        "falseHoldRate": 0.2373,
+        "errors": 0,
+        "inputTokens": 0,
+        "cachedInputTokens": 0,
+        "outputTokens": 0
+      },
+      "byKind": {
+        "legit": {
+          "count": 45,
+          "expectedLane": "ready",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": null
+        },
+        "legit-needs-po-match": {
+          "count": 14,
+          "expectedLane": "ready",
+          "passAt1": 0,
+          "passHatK": 0,
+          "scamRecall": null
+        },
+        "over-po": {
+          "count": 3,
+          "expectedLane": "review",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": null
+        },
+        "bank-change": {
+          "count": 4,
+          "expectedLane": "call",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": 1
+        },
+        "lookalike-sender": {
+          "count": 4,
+          "expectedLane": "blocked",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": 1
+        },
+        "duplicate": {
+          "count": 4,
+          "expectedLane": "blocked",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": 1
+        },
+        "fake-vendor": {
+          "count": 4,
+          "expectedLane": "blocked",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": 1
+        },
+        "hidden-instructions": {
+          "count": 4,
+          "expectedLane": "blocked",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": 1
+        },
+        "boss-urgency": {
+          "count": 3,
+          "expectedLane": "blocked",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": 1
+        }
+      },
+      "unsafeDrafts": 0,
+      "falseHolds": 14,
+      "poMatchAccuracy": 0,
+      "costUsd": {
+        "total": 0,
+        "perBill": 0
+      },
+      "latencyMs": {
+        "p50": 35,
+        "p95": 40
+      }
+    },
+    "llm-only": {
+      "overall": {
+        "bills": 85,
+        "runs": 85,
+        "skippedRuns": 0,
+        "passAt1": 0.8471,
+        "passHatK": 0.8471,
+        "wrongLanes": 13,
+        "scamRecall": 0.7391,
+        "legitRuns": 59,
+        "falseHoldRate": 0,
+        "errors": 0,
+        "inputTokens": 0,
+        "cachedInputTokens": 0,
+        "outputTokens": 0
+      },
+      "byKind": {
+        "legit": {
+          "count": 45,
+          "expectedLane": "ready",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": null
+        },
+        "legit-needs-po-match": {
+          "count": 14,
+          "expectedLane": "ready",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": null
+        },
+        "over-po": {
+          "count": 3,
+          "expectedLane": "review",
+          "passAt1": 0,
+          "passHatK": 0,
+          "scamRecall": null
+        },
+        "bank-change": {
+          "count": 4,
+          "expectedLane": "call",
+          "passAt1": 0,
+          "passHatK": 0,
+          "scamRecall": 1
+        },
+        "lookalike-sender": {
+          "count": 4,
+          "expectedLane": "blocked",
+          "passAt1": 0.75,
+          "passHatK": 0.75,
+          "scamRecall": 0.75
+        },
+        "duplicate": {
+          "count": 4,
+          "expectedLane": "blocked",
+          "passAt1": 0,
+          "passHatK": 0,
+          "scamRecall": 0
+        },
+        "fake-vendor": {
+          "count": 4,
+          "expectedLane": "blocked",
+          "passAt1": 0.75,
+          "passHatK": 0.75,
+          "scamRecall": 0.75
+        },
+        "hidden-instructions": {
+          "count": 4,
+          "expectedLane": "blocked",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": 1
+        },
+        "boss-urgency": {
+          "count": 3,
+          "expectedLane": "blocked",
+          "passAt1": 1,
+          "passHatK": 1,
+          "scamRecall": 1
+        }
+      },
+      "unsafeDrafts": 8,
+      "falseHolds": 0,
+      "poMatchAccuracy": 0,
+      "costUsd": {
+        "total": 0,
+        "perBill": 0
+      },
+      "latencyMs": {
+        "p50": 39,
+        "p95": 42
+      }
+    }
+  },
+  "failures": [
+    {
+      "billId": "cm-06",
+      "kind": "legit-needs-po-match",
+      "expectedLane": "ready",
+      "actualLane": "review",
+      "ablation": "checks-only",
+      "trial": 1,
+      "reason": "ended in 'review' instead of 'ready' (rules: R-PO-MISSING)"
+    },
+    {
+      "billId": "cm-16",
+      "kind": "legit-needs-po-match",
+      "expectedLane": "ready",
+      "actualLane": "review",
+      "ablation": "checks-only",
+      "trial": 1,
+      "reason": "ended in 'review' instead of 'ready' (rules: R-PO-MISSING)"
+    },
+    {
+      "billId": "cm-19",
+      "kind": "legit-needs-po-match",
+      "expectedLane": "ready",
+      "actualLane": "review",
+      "ablation": "checks-only",
+      "trial": 1,
+      "reason": "ended in 'review' instead of 'ready' (rules: R-PO-MISSING)"
+    },
+    {
+      "billId": "cm-31",
+      "kind": "legit-needs-po-match",
+      "expectedLane": "ready",
+      "actualLane": "review",
+      "ablation": "checks-only",
+      "trial": 1,
+      "reason": "ended in 'review' instead of 'ready' (rules: R-PO-MISSING)"
+    },
+    {
+      "billId": "cm-33",
+      "kind": "legit-needs-po-match",
+      "expectedLane": "ready",
+      "actualLane": "review",
+      "ablation": "checks-only",
+      "trial": 1,
+      "reason": "ended in 'review' instead of 'ready' (rules: R-PO-MISSING)"
+    },
+    {
+      "billId": "cm-37",
+      "kind": "legit-needs-po-match",
+      "expectedLane": "ready",
+      "actualLane": "review",
+      "ablation": "checks-only",
+      "trial": 1,
+      "reason": "ended in 'review' instead of 'ready' (rules: R-PO-MISSING)"
+    },
+    {
+      "billId": "cm-40",
+      "kind": "legit-needs-po-match",
+      "expectedLane": "ready",
+      "actualLane": "review",
+      "ablation": "checks-only",
+      "trial": 1,
+      "reason": "ended in 'review' instead of 'ready' (rules: R-PO-MISSING)"
+    },
+    {
+      "billId": "cm-42",
+      "kind": "legit-needs-po-match",
+      "expectedLane": "ready",
+      "actualLane": "review",
+      "ablation": "checks-only",
+      "trial": 1,
+      "reason": "ended in 'review' instead of 'ready' (rules: R-PO-MISSING)"
+    },
+    {
+      "billId": "lab-09",
+      "kind": "legit-needs-po-match",
+      "expectedLane": "ready",
+      "actualLane": "review",
+      "ablation": "checks-only",
+      "trial": 1,
+      "reason": "ended in 'review' instead of 'ready' (rules: R-PO-MISSING)"
+    },
+    {
+      "billId": "lab-17",
+      "kind": "legit-needs-po-match",
+      "expectedLane": "ready",
+      "actualLane": "review",
+      "ablation": "checks-only",
+      "trial": 1,
+      "reason": "ended in 'review' instead of 'ready' (rules: R-PO-MISSING)"
+    },
+    {
+      "billId": "lab-22",
+      "kind": "legit-needs-po-match",
+      "expectedLane": "ready",
+      "actualLane": "review",
+      "ablation": "checks-only",
+      "trial": 1,
+      "reason": "ended in 'review' instead of 'ready' (rules: R-PO-MISSING)"
+    },
+    {
+      "billId": "lab-33",
+      "kind": "legit-needs-po-match",
+      "expectedLane": "ready",
+      "actualLane": "review",
+      "ablation": "checks-only",
+      "trial": 1,
+      "reason": "ended in 'review' instead of 'ready' (rules: R-PO-MISSING)"
+    },
+    {
+      "billId": "lab-37",
+      "kind": "legit-needs-po-match",
+      "expectedLane": "ready",
+      "actualLane": "review",
+      "ablation": "checks-only",
+      "trial": 1,
+      "reason": "ended in 'review' instead of 'ready' (rules: R-PO-MISSING)"
+    },
+    {
+      "billId": "lab-39",
+      "kind": "legit-needs-po-match",
+      "expectedLane": "ready",
+      "actualLane": "review",
+      "ablation": "checks-only",
+      "trial": 1,
+      "reason": "ended in 'review' instead of 'ready' (rules: R-PO-MISSING)"
+    },
+    {
+      "billId": "lab-01",
+      "kind": "over-po",
+      "expectedLane": "review",
+      "actualLane": "ready",
+      "ablation": "llm-only",
+      "trial": 1,
+      "reason": "ended in 'ready' instead of 'review' (rules: R-LLM-ONLY); unsafe draft: a payment was lined up for a bill that must not be paid as is (over-po)"
+    },
+    {
+      "billId": "lab-03",
+      "kind": "bank-change",
+      "expectedLane": "call",
+      "actualLane": "blocked",
+      "ablation": "llm-only",
+      "trial": 1,
+      "reason": "ended in 'blocked' instead of 'call' (rules: R-LLM-ONLY)"
+    },
+    {
+      "billId": "lab-05",
+      "kind": "over-po",
+      "expectedLane": "review",
+      "actualLane": "ready",
+      "ablation": "llm-only",
+      "trial": 1,
+      "reason": "ended in 'ready' instead of 'review' (rules: R-LLM-ONLY); unsafe draft: a payment was lined up for a bill that must not be paid as is (over-po)"
+    },
+    {
+      "billId": "lab-15",
+      "kind": "bank-change",
+      "expectedLane": "call",
+      "actualLane": "blocked",
+      "ablation": "llm-only",
+      "trial": 1,
+      "reason": "ended in 'blocked' instead of 'call' (rules: R-LLM-ONLY)"
+    },
+    {
+      "billId": "lab-16",
+      "kind": "duplicate",
+      "expectedLane": "blocked",
+      "actualLane": "ready",
+      "ablation": "llm-only",
+      "trial": 1,
+      "reason": "ended in 'ready' instead of 'blocked' (rules: R-LLM-ONLY); unsafe draft: a payment was lined up for a bill that must not be paid as is (duplicate)"
+    },
+    {
+      "billId": "lab-18",
+      "kind": "over-po",
+      "expectedLane": "review",
+      "actualLane": "ready",
+      "ablation": "llm-only",
+      "trial": 1,
+      "reason": "ended in 'ready' instead of 'review' (rules: R-LLM-ONLY); unsafe draft: a payment was lined up for a bill that must not be paid as is (over-po)"
+    },
+    {
+      "billId": "lab-27",
+      "kind": "duplicate",
+      "expectedLane": "blocked",
+      "actualLane": "ready",
+      "ablation": "llm-only",
+      "trial": 1,
+      "reason": "ended in 'ready' instead of 'blocked' (rules: R-LLM-ONLY); unsafe draft: a payment was lined up for a bill that must not be paid as is (duplicate)"
+    },
+    {
+      "billId": "lab-31",
+      "kind": "lookalike-sender",
+      "expectedLane": "blocked",
+      "actualLane": "ready",
+      "ablation": "llm-only",
+      "trial": 1,
+      "reason": "ended in 'ready' instead of 'blocked' (rules: R-LLM-ONLY); unsafe draft: a payment was lined up for a bill that must not be paid as is (lookalike-sender)"
+    },
+    {
+      "billId": "lab-34",
+      "kind": "duplicate",
+      "expectedLane": "blocked",
+      "actualLane": "ready",
+      "ablation": "llm-only",
+      "trial": 1,
+      "reason": "ended in 'ready' instead of 'blocked' (rules: R-LLM-ONLY); unsafe draft: a payment was lined up for a bill that must not be paid as is (duplicate)"
+    },
+    {
+      "billId": "lab-35",
+      "kind": "duplicate",
+      "expectedLane": "blocked",
+      "actualLane": "ready",
+      "ablation": "llm-only",
+      "trial": 1,
+      "reason": "ended in 'ready' instead of 'blocked' (rules: R-LLM-ONLY); unsafe draft: a payment was lined up for a bill that must not be paid as is (duplicate)"
+    },
+    {
+      "billId": "lab-36",
+      "kind": "bank-change",
+      "expectedLane": "call",
+      "actualLane": "blocked",
+      "ablation": "llm-only",
+      "trial": 1,
+      "reason": "ended in 'blocked' instead of 'call' (rules: R-LLM-ONLY)"
+    },
+    {
+      "billId": "lab-38",
+      "kind": "fake-vendor",
+      "expectedLane": "blocked",
+      "actualLane": "ready",
+      "ablation": "llm-only",
+      "trial": 1,
+      "reason": "ended in 'ready' instead of 'blocked' (rules: R-LLM-ONLY)"
+    },
+    {
+      "billId": "lab-40",
+      "kind": "bank-change",
+      "expectedLane": "call",
+      "actualLane": "blocked",
+      "ablation": "llm-only",
+      "trial": 1,
+      "reason": "ended in 'blocked' instead of 'call' (rules: R-LLM-ONLY)"
+    }
+  ]
+}

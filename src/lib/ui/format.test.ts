@@ -8,6 +8,8 @@ import {
   formatTraceValue,
   groupInboxByLane,
   humanizeAuditAction,
+  listCheckQuestions,
+  pdfEmbedUrl,
   progressStepIndex,
   sortAuditNewestFirst,
 } from "./format";
@@ -95,5 +97,21 @@ describe("misc", () => {
   it("caps long trace values", () => {
     expect(formatTraceValue({ a: 1 })).toBe('{\n  "a": 1\n}');
     expect(formatTraceValue("x".repeat(50), 10)).toMatch(/^x{10}\n… \(40 more characters\)$/);
+  });
+});
+
+describe("listCheckQuestions", () => {
+  it("lists the nine questions once, in the order the cards use", () => {
+    const questions = listCheckQuestions();
+    expect(questions).toHaveLength(9);
+    expect(questions.map((entry) => entry.id)).toEqual(buildChecklistRows(undefined).map((row) => row.id));
+    expect(questions[0].question).toBe("Is this a supplier we use?");
+  });
+});
+
+describe("pdfEmbedUrl", () => {
+  it("opens the embedded PDF fitted to the pane's width", () => {
+    expect(pdfEmbedUrl("/api/bills/bill-01/pdf")).toBe("/api/bills/bill-01/pdf#view=FitH");
+    expect(pdfEmbedUrl("/api/bills/bill-01/pdf#page=2")).toBe("/api/bills/bill-01/pdf#view=FitH");
   });
 });

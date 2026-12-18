@@ -11,7 +11,7 @@ import { cookies } from "next/headers";
 import type { AuditEvent, CustomBillRef, SessionState } from "@/lib/domain/types";
 import { getConfig } from "./config";
 import { signSessionCookie, verifySessionCookie } from "./signing";
-import { getStore } from "./store";
+import { emptySession, getStore } from "./store";
 
 export const SESSION_COOKIE_NAME = "bb_sid";
 export const SESSION_COOKIE_MAX_AGE_SEC = 24 * 60 * 60;
@@ -116,16 +116,19 @@ export function pruneExpiredVisitorBills(state: SessionState, now: Date): Visito
 }
 
 /**
- * Loads the session (creating it if missing) and prunes visitor bills older than 1 hour,
- * together with their runs and drafts, and deletes their stored bill keys.
+ * Loads the session and prunes visitor bills older than 1 hour, together with their runs and
+ * drafts, and deletes their stored bill keys. A session that doesn't exist yet is returned empty
+ * WITHOUT being saved: it is saved by its first real change (store.updateSession creates it), so
+ * a stream of cookieless requests costs no storage and no writes.
  */
 export async function loadSession(id: string): Promise<SessionState> {
   const store = getStore();
   const now = new Date();
   const existing = await store.getSession(id);
-  if (existing && findExpiredVisitorBillIds(existing, now).length === 0) return existing;
+  if (!existing) return emptySession(id, now.toISOString());
+  if (findExpiredVisitorBillIds(existing, now).length === 0) return existing;
 
-  // Missing session or something to prune: write under the session's lock.
+  // Something to prune: write under the session's lock.
   let removedBillIds: string[] = [];
   const saved = await store.updateSession(id, (current) => {
     const pruned = pruneExpiredVisitorBills(current, now);

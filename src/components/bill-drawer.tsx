@@ -10,7 +10,7 @@ import { useState } from "react";
 import { LANE_META } from "@/lib/domain/lanes";
 import { formatCents } from "@/lib/domain/money";
 import type { BillRun, CallOutcome, InboxItem, PaymentDraft, SessionView } from "@/lib/domain/types";
-import { buildChecklistRows, CHECK_PROGRESS_LABEL, formatDateTime, laneWasRaised, toneClassesForLane } from "@/lib/ui/format";
+import { buildChecklistRows, CHECK_PROGRESS_LABEL, formatDateTime, laneWasRaised, pdfEmbedUrl, toneClassesForLane } from "@/lib/ui/format";
 import { DownloadIcon, EyeOffIcon, PenIcon, PhoneIcon, SparkIcon } from "./icons";
 import { Modal } from "./modal";
 import { useSession } from "./session-provider";
@@ -47,7 +47,13 @@ function OriginalBill({ item }: { item: InboxItem }) {
               Open the PDF
             </a>
           </div>
-          <object data={item.pdfUrl} type="application/pdf" className="h-[560px] w-full bg-slate-100" aria-label={`PDF bill from ${item.fromName}`}>
+          {/* Fit to the pane's width, and tall enough to read a whole invoice page. */}
+          <object
+            data={pdfEmbedUrl(item.pdfUrl)}
+            type="application/pdf"
+            className="h-[min(85dvh,900px)] min-h-[520px] w-full bg-slate-100"
+            aria-label={`PDF bill from ${item.fromName}`}
+          >
             <div className="flex h-full flex-col items-center justify-center gap-2 p-6 text-center text-sm text-slate-600">
               <p>Your browser can&apos;t show the PDF here.</p>
               <a href={item.pdfUrl} className="font-medium text-teal-800 underline">

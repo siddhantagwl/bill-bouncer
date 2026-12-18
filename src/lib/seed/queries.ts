@@ -37,15 +37,24 @@ export const PO_AMOUNT_SEARCH_TOLERANCE_PERCENT = 20;
 // Normalizers
 // ---------------------------------------------------------------------------
 
-/** Uppercase, drop spaces, dashes, dots, '#', and a leading 'INV' / 'INVOICE'. 'INV-7781' and 'inv 7781' -> '7781'. */
+/**
+ * The invoice number with its formatting taken out, so a reformatted copy of a paid bill still
+ * matches: Unicode-normalized (NFKC), uppercased, every character that isn't a letter or digit
+ * dropped (spaces, any kind of dash, '_', '/', ':', '.', '#'), a leading 'INVOICE' / 'INV' and
+ * 'NO' / 'NUMBER' label dropped, and leading zeros dropped from each run of digits.
+ * 'INV-7781', 'inv 7781', 'INV-07781', 'INV_7781', 'INV/7781', 'Invoice: 7781' and 'INV\u20117781' -> '7781'.
+ */
 export function normalizeInvoiceNumber(s: string): string {
   return (
     s
+      .normalize("NFKC")
       .toUpperCase()
-      .replace(/[\s.#-]/g, "")
+      .replace(/[^A-Z0-9]/g, "")
       .replace(/^(?:INVOICE|INV)/, "")
       // 'Invoice No. 7781' -> 'NO7781' after the step above; the 'NO' is a label, not part of the number.
       .replace(/^(?:NUMBER|NO)(?=\d)/, "")
+      // '07781' and '7781' are the same number; 'HM-020931' and 'HM-20931' too.
+      .replace(/(^|[A-Z])0+(?=\d)/g, "$1")
   );
 }
 

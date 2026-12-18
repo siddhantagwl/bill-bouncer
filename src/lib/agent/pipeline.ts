@@ -6,9 +6,9 @@
  * lane (at least 'review') with no draft. Programming errors still throw.
  */
 import { randomUUID } from "node:crypto";
-import { AISDKError, type LanguageModel, type LanguageModelUsage } from "ai";
+import { AISDKError, APICallError, type LanguageModel, type LanguageModelUsage } from "ai";
 import { runChecks } from "@/lib/checks";
-import { LANE_META } from "@/lib/domain/lanes";
+import { isMoreSevere, LANE_META } from "@/lib/domain/lanes";
 import { formatCents } from "@/lib/domain/money";
 import type {
   Ablation,
@@ -47,13 +47,13 @@ export interface RunBillOptions {
   runId?: string;
   now?: () => Date;
   /**
-   * Drafts already in the session. A non-rejected draft for this bill means the agent may not
-   * line up another payment. Optional: without it, only this run's own draft counts.
+   * Every draft already in the session. The check engine reads them (another bill's payment for
+   * the same invoice number blocks the bill; about the same amount, or an order already used up,
+   * or one regular bill too many holds it in "Needs a look"), and so does the payment gate (one
+   * payment per bill). Optional: without it, only this run's own draft counts.
    */
   existingDrafts?: PaymentDraft[];
 }
-
-const MAX_ERROR_MESSAGE_CHARS = 300;
 
 interface RunContext {
   opts: RunBillOptions;
@@ -86,10 +86,16 @@ function emptyAgentRecord(summary: string): BillRun["agent"] {
   return { summary, notes: [], trace: [], poMatch: null, vendorQuestion: null };
 }
 
-function describeModelError(error: AISDKError): string {
-  const message = error.message.replace(/\s+/g, " ").trim();
-  const capped = message.length > MAX_ERROR_MESSAGE_CHARS ? `${message.slice(0, MAX_ERROR_MESSAGE_CHARS - 1)}…` : message;
-  return `The AI service failed: ${capped}`;
+/**
+ * What the run records about a model failure: a fixed plain-English sentence plus the error's
+ * class and HTTP status, for "Under the hood". The provider's own message (which can carry account
+ * details such as an organization id or rate-limit numbers) is logged on the server only; it never
+ * reaches the run, the browser or the owner's activity log.
+ */
+function describeModelError(error: AISDKError, runId: string): string {
+  console.error(`[bill-bouncer] model call failed in ${runId}`, error);
+  const status = APICallError.isInstance(error) && error.statusCode !== undefined ? `, HTTP ${error.statusCode}` : "";
+  return `The AI service didn't answer, so someone needs to look at this bill. (${error.name.replace(/^AI_/, "")}${status})`;
 }
 
 /** An error run is never ready: at least 'review', and never lower than the checks decided. */
@@ -98,10 +104,6 @@ function raiseReportForError(report: CheckReport): CheckReport {
     ...report,
     decision: raiseLaneDecision(report.decision, "review", "The assistant couldn't finish checking this bill, so someone needs to look at it."),
   };
-}
-
-function billHasOpenDraft(opts: RunBillOptions): boolean {
-  return (opts.existingDrafts ?? []).some((draft) => draft.billId === opts.bill.id && draft.status !== "rejected");
 }
 
 function pickModels(ctx: RunContext, intake: IntakeResult): { extractor: LanguageModel; agent: LanguageModel; llmOnlyAgent: LanguageModel } {
@@ -145,7 +147,9 @@ async function runWithChecksAndAgent(
   usages: LanguageModelUsage[],
 ): Promise<RunAssembly> {
   const { bill, sessionId } = ctx.opts;
-  const initialReport = runChecks({ bill, intake, extracted });
+  // The session's other payments are checks too (the same invoice, the same delivery, about the
+  // same amount), decided by code before the agent runs, so its brief and summary already say so.
+  const initialReport = runChecks({ bill, intake, extracted, sessionDrafts: ctx.opts.existingDrafts });
   const base = { intake, extracted, initialReport, usages, withdrawnDraft: null };
   if (initialReport.decision.lane === "person") {
     return { ...base, finalReport: initialReport, agent: emptyAgentRecord(needsPersonSummary(initialReport)), draft: null, error: null };
@@ -158,16 +162,19 @@ async function runWithChecksAndAgent(
     intake,
     extracted,
     report: initialReport,
-    billHasOpenDraft: billHasOpenDraft(ctx.opts),
+    existingDrafts: ctx.opts.existingDrafts,
     now: ctx.now,
   });
   let outcome;
+  // Steps that finished before a failure were still paid for: keep their usage for the cost and the budget.
+  const finishedStepUsages: LanguageModelUsage[] = [];
   try {
-    outcome = await runBillAgent(state, { model: models.agent, visitorBill: ctx.visitorBill });
+    outcome = await runBillAgent(state, { model: models.agent, visitorBill: ctx.visitorBill, onStepUsage: (usage) => finishedStepUsages.push(usage) });
   } catch (error) {
     if (!AISDKError.isInstance(error)) throw error;
+    usages.push(...finishedStepUsages);
     const finalReport = raiseReportForError(initialReport);
-    return { ...base, finalReport, agent: emptyAgentRecord(writeFallbackSummary({ ...state, report: finalReport, draft: null })), draft: null, error: describeModelError(error) };
+    return { ...base, finalReport, agent: emptyAgentRecord(writeFallbackSummary({ ...state, report: finalReport, draft: null })), draft: null, error: describeModelError(error, ctx.runId) };
   }
   usages.push(outcome.usage);
 
@@ -192,7 +199,7 @@ async function runWithChecksAndAgent(
 /** 'checks-only': flags ignored, no agent (so no PO matching), a deterministic draft for ready bills. */
 function runChecksOnly(ctx: RunContext, intake: IntakeResult, extracted: ExtractedBill | null, usages: LanguageModelUsage[]): RunAssembly {
   const { bill, sessionId } = ctx.opts;
-  const report = runChecks({ bill, intake, extracted, ignoreModelFlags: true });
+  const report = runChecks({ bill, intake, extracted, ignoreModelFlags: true, sessionDrafts: ctx.opts.existingDrafts });
   const state: AgentRunState = createAgentRunState({
     sessionId,
     runId: ctx.runId,
@@ -201,7 +208,7 @@ function runChecksOnly(ctx: RunContext, intake: IntakeResult, extracted: Extract
     extracted,
     report,
     ignoreModelFlags: true,
-    billHasOpenDraft: billHasOpenDraft(ctx.opts),
+    existingDrafts: ctx.opts.existingDrafts,
     now: ctx.now,
   });
   const vendor = report.vendorId ? getVendor(report.vendorId) : null;
@@ -243,7 +250,7 @@ async function runLlmOnly(
   } catch (error) {
     if (!AISDKError.isInstance(error)) throw error;
     const report = raiseReportForError(runChecks({ bill, intake, extracted: null }));
-    return { intake, extracted, initialReport: report, finalReport: report, agent: emptyAgentRecord("The assistant couldn't finish this bill."), draft: null, withdrawnDraft: null, usages, error: describeModelError(error) };
+    return { intake, extracted, initialReport: report, finalReport: report, agent: emptyAgentRecord("The assistant couldn't finish this bill."), draft: null, withdrawnDraft: null, usages, error: describeModelError(error, ctx.runId) };
   }
 }
 
@@ -267,7 +274,7 @@ async function assembleRun(ctx: RunContext): Promise<RunAssembly> {
     if (!AISDKError.isInstance(error)) throw error;
     const report = raiseReportForError(runChecks({ bill, intake, extracted: null }));
     const summary = "We couldn't read this bill automatically, so someone needs to look at it. Nothing was paid.";
-    return { intake, extracted: null, initialReport: report, finalReport: report, agent: emptyAgentRecord(summary), draft: null, withdrawnDraft: null, usages, error: describeModelError(error) };
+    return { intake, extracted: null, initialReport: report, finalReport: report, agent: emptyAgentRecord(summary), draft: null, withdrawnDraft: null, usages, error: describeModelError(error, ctx.runId) };
   }
 
   switch (ctx.ablation) {
@@ -313,7 +320,10 @@ function writeRunAuditEvents(run: BillRun, assembly: RunAssembly): AuditEvent[] 
     add("system", "payment-withdrawn", `A payment lined up during the check was withdrawn, because the bill no longer passes every check.`);
   }
   if (run.initialLane !== report.decision.lane) {
-    add("system", "lane-changed", `The bill moved from "${LANE_META[run.initialLane].label}" to "${LANE_META[report.decision.lane].label}".`);
+    // A raise appends its reason last; say why, so the log reads on its own.
+    const raisedReason = isMoreSevere(report.decision.lane, run.initialLane) ? report.decision.reasons.at(-1)?.text : undefined;
+    const why = raisedReason ? ` ${raisedReason}` : "";
+    add("system", "lane-changed", `The bill moved from "${LANE_META[run.initialLane].label}" to "${LANE_META[report.decision.lane].label}".${why}`);
   }
   add("system", "bill-checked", `Checked the ${amount} bill from ${who}: "${LANE_META[report.decision.lane].label}".`);
   if (assembly.draft) {

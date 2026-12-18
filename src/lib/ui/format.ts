@@ -129,7 +129,7 @@ export interface ChecklistRow {
   ruleId: string | null;
 }
 
-/** Always nine rows in the same order, so a card keeps its height while it is being checked. */
+/** Always nine rows in the same order, so a checked card keeps its height while it is checked again. */
 export function buildChecklistRows(run: BillRun | undefined): ChecklistRow[] {
   const byId = new Map<CheckId, CheckResult>((run?.report.checks ?? []).map((check) => [check.id, check]));
   return CHECK_ORDER.map((id) => {
@@ -137,6 +137,11 @@ export function buildChecklistRows(run: BillRun | undefined): ChecklistRow[] {
     if (!check) return { id, question: CHECK_QUESTIONS[id], status: "pending", detail: "", ruleId: null };
     return { id, question: check.question, status: check.status, detail: check.detail, ruleId: check.ruleId };
   });
+}
+
+/** The nine questions, in card order, for the "What Bill Bouncer checks on every bill" explainer. */
+export function listCheckQuestions(): { id: CheckId; question: string }[] {
+  return CHECK_ORDER.map((id) => ({ id, question: CHECK_QUESTIONS[id] }));
 }
 
 export const CHECK_STATUS_LABEL: Record<ChecklistStatus, string> = {
@@ -247,4 +252,13 @@ export function describeBillSource(item: InboxItem): string | null {
   if (item.source === "custom-form") return "Your test bill";
   if (item.source === "custom-pdf") return "Your PDF";
   return null;
+}
+
+/**
+ * The URL for the embedded PDF viewer: the PDF open parameter `view=FitH` makes the page fill the
+ * pane's width instead of opening at the viewer's default zoom. Any existing fragment is replaced.
+ */
+export function pdfEmbedUrl(pdfUrl: string): string {
+  const withoutFragment = pdfUrl.split("#", 1)[0];
+  return `${withoutFragment}#view=FitH`;
 }

@@ -24,6 +24,7 @@ const harbor: Vendor = {
   since: "2020-01-01",
   timesPaid: 14,
   typicalBill: { minCents: 100_000, maxCents: 1_200_000 },
+  billsWithoutPo: null,
 };
 
 vi.mock("@/lib/seed", () => ({

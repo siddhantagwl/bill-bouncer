@@ -8,7 +8,7 @@
 import { makeAccountCandidate, makeBill, makeExtraction, makeIntake } from "@/lib/checks/test-support/builders";
 import { HARBOR_ACCOUNT, HARBOR_ROUTING, SCAM_ACCOUNT_9921, SCAM_ROUTING } from "@/lib/checks/test-support/fake-seed";
 import { runChecks } from "@/lib/checks";
-import type { ExtractedBill, IncomingBill, IntakeResult } from "@/lib/domain/types";
+import type { ExtractedBill, IncomingBill, IntakeResult, PaymentDraft } from "@/lib/domain/types";
 import { createAgentRunState, type AgentRunState } from "../run-state";
 
 export const TEST_SESSION_ID = "sess-agent-test";
@@ -108,7 +108,7 @@ export function unknownSupplierFixture(): BillFixture {
   };
 }
 
-export function createFixtureRunState(fixture: BillFixture, overrides: { billHasOpenDraft?: boolean; runId?: string } = {}): AgentRunState {
+export function createFixtureRunState(fixture: BillFixture, overrides: { existingDrafts?: PaymentDraft[]; runId?: string } = {}): AgentRunState {
   const report = runChecks({ bill: fixture.bill, intake: fixture.intake, extracted: fixture.extracted });
   return createAgentRunState({
     sessionId: TEST_SESSION_ID,
@@ -117,7 +117,7 @@ export function createFixtureRunState(fixture: BillFixture, overrides: { billHas
     intake: fixture.intake,
     extracted: fixture.extracted,
     report,
-    billHasOpenDraft: overrides.billHasOpenDraft,
+    existingDrafts: overrides.existingDrafts,
     now: FIXED_NOW,
   });
 }

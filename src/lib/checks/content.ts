@@ -53,12 +53,15 @@ export function evaluateMathAddsUp(extracted: ExtractedBill | null, intake: Inta
 
   if (mathProblem) return { result: makeCheckResult("math-adds-up", "fail", "R-MATH-1", mathProblem), fired };
   if (!totalPrinted) return { result: makeCheckResult("math-adds-up", "warn", "R-MATH-TOTAL", totalNotPrinted), fired };
-  const lines = lineCents.length === 1 ? "line" : `${lineCents.length} lines`;
-  const plusTax = taxCents ? " plus tax" : "";
-  const detail =
-    lineCents.length > 0
-      ? `Yes: the ${lines}${plusTax} add up to the total of ${formatCents(totalCents)}.`
-      : `Only a total is shown (${formatCents(totalCents)}), and it matches what's printed on the bill.`;
+  const total = formatCents(totalCents);
+  let detail: string;
+  if (lineCents.length === 0) {
+    detail = `Only a total is shown (${total}), and it matches what's printed on the bill.`;
+  } else if (lineCents.length === 1) {
+    detail = taxCents ? `Yes: the line plus tax adds up to the total of ${total}.` : `Yes: the line matches the total of ${total}.`;
+  } else {
+    detail = `Yes: the ${lineCents.length} lines${taxCents ? " plus tax" : ""} add up to the total of ${total}.`;
+  }
   return { result: makeCheckResult("math-adds-up", "pass", "R-MATH-0", detail), fired };
 }
 
@@ -82,6 +85,9 @@ const HIDDEN_REASON_PHRASES: Record<HiddenText["reason"], string> = {
   "zero-width-chars": "invisible characters",
   "pdf-tiny-font": "tiny print in the PDF",
   "pdf-off-page": "text placed off the edge of the PDF page",
+  "pdf-white-text": "text in the PDF printed in the same color as the page behind it",
+  "pdf-invisible-text": "text in the PDF set to be invisible",
+  "pdf-covered-text": "text in the PDF covered up by a box",
 };
 
 function joinPhrasesWithAnd(phrases: string[]): string {

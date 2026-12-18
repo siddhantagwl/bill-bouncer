@@ -5,6 +5,8 @@
  */
 import type { LanguageModelUsage } from "ai";
 import type { RunCost } from "@/lib/domain/types";
+import { AGENT_MAX_OUTPUT_TOKENS, AGENT_MAX_STEPS } from "./agent";
+import { EXTRACTOR_MAX_OUTPUT_TOKENS } from "./extractor";
 
 export interface ModelPriceUsdPerMillionTokens {
   input: number;
@@ -70,4 +72,23 @@ export function summarizeRunCost(usages: LanguageModelUsage[], opts: { modelId: 
     outputTokens,
     usd: opts.offline ? 0 : computeRunCostUsd(usages, opts.modelId),
   };
+}
+
+/**
+ * A generous upper bound on the input one model call of a run reads, in tokens: the extractor
+ * reads at most 8,000 characters of bill text plus its instructions, and each agent step reads
+ * the capped brief plus the capped tool results so far.
+ */
+export const MAX_INPUT_TOKENS_PER_MODEL_CALL = 16_000;
+
+/**
+ * The most one live run can cost: one extractor call and AGENT_MAX_STEPS agent steps, each with
+ * MAX_INPUT_TOKENS_PER_MODEL_CALL uncached input tokens and its output-token cap. The check route
+ * reserves this much of the daily budget before a live run and settles to the real cost after.
+ */
+export function estimateWorstCaseRunUsd(modelId: string = PRICED_DEFAULT_MODEL_ID): number {
+  const price = priceForModel(modelId);
+  const extractorMicroUsd = MAX_INPUT_TOKENS_PER_MODEL_CALL * price.input + EXTRACTOR_MAX_OUTPUT_TOKENS * price.output;
+  const agentStepMicroUsd = MAX_INPUT_TOKENS_PER_MODEL_CALL * price.input + AGENT_MAX_OUTPUT_TOKENS * price.output;
+  return (extractorMicroUsd + AGENT_MAX_STEPS * agentStepMicroUsd) / 1e6;
 }

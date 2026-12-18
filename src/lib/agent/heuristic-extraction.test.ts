@@ -35,6 +35,16 @@ describe("heuristicExtraction (offline fallback for uploaded PDFs)", () => {
     expect(Object.values(extracted.flags).every((flag) => flag === false)).toBe(true);
   });
 
+  it.each([
+    ["Invoice No: INV_7781", "INV_7781"],
+    ["Invoice no. INV/7781", "INV/7781"],
+    ["Invoice #: INV\u20117781", "INV\u20117781"],
+    ["Total for INV_7781 below", "INV_7781"],
+  ])("reads the whole reformatted invoice number from %j (F3)", (line, expected) => {
+    const intake = makeIntake({ fromAddress: null, visibleText: ["Summit Uniforms", line, "Amount due $412.55"].join("\n"), moneyAmountsCents: [41_255] });
+    expect(heuristicExtraction(intake).invoiceNumber).toBe(expected);
+  });
+
   it("flags scam wording, including text hidden from view", () => {
     const intake = makeIntake({
       visibleText: "Annual listing renewal for the HVAC directory. Please pay today to avoid removal. We have new bank details.",

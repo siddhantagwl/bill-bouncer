@@ -24,7 +24,8 @@
     "typicalBill": {
       "minCents": 28000,
       "maxCents": 955000
-    }
+    },
+    "billsWithoutPo": null
   },
   {
     "id": "v-ridgeline",
@@ -51,6 +52,10 @@
     "typicalBill": {
       "minCents": 30000,
       "maxCents": 45000
+    },
+    "billsWithoutPo": {
+      "cadence": "monthly",
+      "maxPerWeek": 2
     }
   },
   {
@@ -78,7 +83,8 @@
     "typicalBill": {
       "minCents": 2000,
       "maxCents": 265000
-    }
+    },
+    "billsWithoutPo": null
   },
   {
     "id": "v-allied",
@@ -105,7 +111,8 @@
     "typicalBill": {
       "minCents": 3000,
       "maxCents": 897000
-    }
+    },
+    "billsWithoutPo": null
   },
   {
     "id": "v-summit",
@@ -132,6 +139,10 @@
     "typicalBill": {
       "minCents": 38000,
       "maxCents": 45000
+    },
+    "billsWithoutPo": {
+      "cadence": "biweekly",
+      "maxPerWeek": 1
     }
   },
   {
@@ -159,7 +170,8 @@
     "typicalBill": {
       "minCents": 12000,
       "maxCents": 368000
-    }
+    },
+    "billsWithoutPo": null
   },
   {
     "id": "v-tallgrass",
@@ -186,7 +198,8 @@
     "typicalBill": {
       "minCents": 8000,
       "maxCents": 120000
-    }
+    },
+    "billsWithoutPo": null
   },
   {
     "id": "v-bramblecrest",
@@ -213,7 +226,8 @@
     "typicalBill": {
       "minCents": 2000,
       "maxCents": 104000
-    }
+    },
+    "billsWithoutPo": null
   },
   {
     "id": "v-copperwick",
@@ -240,7 +254,8 @@
     "typicalBill": {
       "minCents": 23000,
       "maxCents": 271000
-    }
+    },
+    "billsWithoutPo": null
   },
   {
     "id": "v-quarrylane",
@@ -267,7 +282,8 @@
     "typicalBill": {
       "minCents": 3000,
       "maxCents": 98000
-    }
+    },
+    "billsWithoutPo": null
   },
   {
     "id": "v-sablecrest",
@@ -294,7 +310,8 @@
     "typicalBill": {
       "minCents": 24000,
       "maxCents": 123000
-    }
+    },
+    "billsWithoutPo": null
   },
   {
     "id": "v-windlass",
@@ -321,7 +338,8 @@
     "typicalBill": {
       "minCents": 209000,
       "maxCents": 234000
-    }
+    },
+    "billsWithoutPo": null
   },
   {
     "id": "v-lakemont",
@@ -348,7 +366,8 @@
     "typicalBill": {
       "minCents": 6000,
       "maxCents": 171000
-    }
+    },
+    "billsWithoutPo": null
   },
   {
     "id": "v-fernhill",
@@ -375,6 +394,10 @@
     "typicalBill": {
       "minCents": 6000,
       "maxCents": 48000
+    },
+    "billsWithoutPo": {
+      "cadence": "as-needed",
+      "maxPerWeek": 2
     }
   },
   {
@@ -402,6 +425,10 @@
     "typicalBill": {
       "minCents": 25000,
       "maxCents": 48000
+    },
+    "billsWithoutPo": {
+      "cadence": "as-needed",
+      "maxPerWeek": 2
     }
   },
   {
@@ -429,6 +456,10 @@
     "typicalBill": {
       "minCents": 14000,
       "maxCents": 223000
+    },
+    "billsWithoutPo": {
+      "cadence": "as-needed",
+      "maxPerWeek": 3
     }
   },
   {
@@ -456,6 +487,10 @@
     "typicalBill": {
       "minCents": 18000,
       "maxCents": 26000
+    },
+    "billsWithoutPo": {
+      "cadence": "weekly",
+      "maxPerWeek": 1
     }
   },
   {
@@ -483,6 +518,10 @@
     "typicalBill": {
       "minCents": 4000,
       "maxCents": 35000
+    },
+    "billsWithoutPo": {
+      "cadence": "as-needed",
+      "maxPerWeek": 3
     }
   },
   {
@@ -510,6 +549,10 @@
     "typicalBill": {
       "minCents": 28000,
       "maxCents": 33000
+    },
+    "billsWithoutPo": {
+      "cadence": "monthly",
+      "maxPerWeek": 1
     }
   },
   {
@@ -537,6 +580,10 @@
     "typicalBill": {
       "minCents": 34000,
       "maxCents": 36000
+    },
+    "billsWithoutPo": {
+      "cadence": "monthly",
+      "maxPerWeek": 1
     }
   },
   {
@@ -564,6 +611,10 @@
     "typicalBill": {
       "minCents": 12000,
       "maxCents": 48000
+    },
+    "billsWithoutPo": {
+      "cadence": "as-needed",
+      "maxPerWeek": 2
     }
   },
   {
@@ -591,6 +642,10 @@
     "typicalBill": {
       "minCents": 9000,
       "maxCents": 45000
+    },
+    "billsWithoutPo": {
+      "cadence": "as-needed",
+      "maxPerWeek": 2
     }
   }
 ]

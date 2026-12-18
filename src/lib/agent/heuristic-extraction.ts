@@ -54,11 +54,15 @@ function findVendorName(lines: string[], intake: IntakeResult): string {
   return heading?.trim() ?? "Unknown supplier";
 }
 
+/**
+ * Invoice numbers keep every separator people use ('-', '_', '/', Unicode dashes), so a
+ * reformatted copy reads in full ('INV_7781', not 'INV'); the duplicate check normalizes them.
+ */
 function findInvoiceNumber(text: string): string | null {
-  const labeled = text.match(/\binv(?:oice)?\.?\s*(?:no\.?|number|num|#)\s*[:.]?\s*([A-Z0-9][A-Z0-9-]{2,24})/i);
-  if (labeled) return labeled[1];
-  const prefixed = text.match(/\b(INV-[A-Z0-9-]{2,24})\b/i);
-  return prefixed ? prefixed[1] : null;
+  const labeled = text.match(/\binv(?:oice)?\.?\s*(?:no\.?|number|num|#)\s*[:.]?\s*([A-Z0-9][A-Z0-9_/\u2010-\u2015-]{2,24})/i);
+  if (labeled) return labeled[1].replace(/[_/\u2010-\u2015-]+$/, "");
+  const prefixed = text.match(/\b(INV[_/\u2010-\u2015-][A-Z0-9_/\u2010-\u2015-]{2,24})/i);
+  return prefixed ? prefixed[1].replace(/[_/\u2010-\u2015-]+$/, "") : null;
 }
 
 function findPoNumber(text: string): string | null {

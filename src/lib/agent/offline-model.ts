@@ -259,8 +259,11 @@ function scriptedSummary(brief: AgentBrief, conversation: ScriptedConversation):
   switch (lane) {
     case "ready": {
       const matched = match?.output?.verified === true ? ` It had no order number, so I matched it to ${(match.input as { poId?: string }).poId ?? "the order"} and the match checked out.` : "";
+      // Say which order rule passed: a regular no-PO bill wasn't matched to anything we ordered.
+      const regularBill = brief.checks.find((check) => check.id === "matches-order")?.ruleId === "R-PO-RECURRING";
+      const orderPart = regularBill ? "it's one of their regular bills, inside the usual amount" : "it matches what we ordered";
       return queued
-        ? `The ${amount} bill from ${who} checks out: a known supplier, the same bank account, and it matches what we ordered.${matched} A payment is lined up for your signature.`
+        ? `The ${amount} bill from ${who} checks out: a known supplier, the same bank account, and ${orderPart}.${matched} A payment is lined up for your signature.`
         : `The ${amount} bill from ${who} checks out, but no payment was lined up. Please take a look before paying.`;
     }
     case "review": {
